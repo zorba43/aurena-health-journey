@@ -34,3 +34,18 @@ export function seeded(seed) {
   for (const c of String(seed)) s = (s * 31 + c.charCodeAt(0)) >>> 0;
   return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
 }
+
+/**
+ * Scroll so that `el` sits fully between the sticky header/journey map and the sticky action bar.
+ * Prefers showing the element's top when it is taller than the free area.
+ */
+export function revealSafely(el) {
+  if (!el) return;
+  const top = (document.querySelector('.jmap')?.getBoundingClientRect().bottom || 64) + 12;
+  const bottom = window.innerHeight - (document.querySelector('.step__bar')?.offsetHeight || 80) - 12;
+  const r = el.getBoundingClientRect();
+  let delta = 0;
+  if (r.height > bottom - top || r.top < top) delta = r.top - top;
+  else if (r.bottom > bottom) delta = r.bottom - bottom;
+  if (Math.abs(delta) > 2) window.scrollBy({ top: delta, behavior: reducedMotion() ? 'auto' : 'smooth' });
+}

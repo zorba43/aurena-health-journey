@@ -3,7 +3,7 @@
    ========================================================================== */
 .stay-badge {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: fit-content; margin: 0 auto 14px;
-  padding: 10px 18px; border-radius: var(--r-pill); background: var(--paper); border: 1px solid var(--line); box-shadow: var(--sh-1);
+  padding: 10px 18px; border-radius: 22px; background: var(--paper); text-align: center; justify-content: center; border: 1px solid var(--line); box-shadow: var(--sh-1);
   font-size: var(--fs-sm); color: var(--ink-3);
 }
 .stay-badge svg { color: var(--gold); }
@@ -68,4 +68,8 @@
 .transfer__icon { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--cream); color: var(--gold-deep); flex: none; }
 .transfer__text { flex: 1; }
 .transfer__price { font-weight: 600; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
-@media (max-width: 600px) { .transfer { flex-wrap: wrap; } .transfer__price { order: 3; } }
+@media (max-width: 600px) {
+  .transfer { display: grid; grid-template-columns: auto 1fr auto; gap: 10px 14px; }
+  .transfer__text { grid-column: 2 / -1; }
+  .transfer__price { grid-column: 1 / 3; }
+}

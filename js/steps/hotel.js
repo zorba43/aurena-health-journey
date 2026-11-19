@@ -4,7 +4,7 @@ import { store } from '../store.js';
 import { db, getHotel, getRoom, nights, roomsNeeded } from '../data.js';
 import { stepShell } from '../components/stepShell.js';
 import { carouselMarkup, initCarousel } from '../components/carousel.js';
-import { $, $$, icon, dur, esc, seeded } from '../utils.js';
+import { $, $$, icon, dur, esc, seeded, revealSafely } from '../utils.js';
 
 const FEATURE_ICON = {
   quietRoom: 'i-moon', roomService: 'i-clock', nurseOnCall: 'i-shield', elevator: 'i-arrow', blackout: 'i-moon',
@@ -139,7 +139,7 @@ export function render(ctx) {
       gsap.fromTo(panel, { yPercent: 100 }, { yPercent: 0, duration: dur(0.6), ease: 'power3.out' });
       gsap.fromTo($$('.room', panel), { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: dur(0.4), stagger: 0.07, delay: dur(0.2) });
     }
-    if (open) setTimeout(() => $('[data-pick-room]', panel)?.focus({ preventScroll: true }), 50);
+    if (open) { revealSafely(c); setTimeout(() => $('[data-pick-room]', panel)?.focus({ preventScroll: true }), 50); }
   }
   function closeRooms(c) {
     const panel = $('.hcard__rooms', c);

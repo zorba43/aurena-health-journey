@@ -4,7 +4,7 @@ import { store } from '../store.js';
 import { db, getTreatment, getDoctor } from '../data.js';
 import { stepShell } from '../components/stepShell.js';
 import { carouselMarkup, initCarousel } from '../components/carousel.js';
-import { $, $$, icon, dur, esc } from '../utils.js';
+import { $, $$, icon, dur, esc, revealSafely } from '../utils.js';
 import { applyTint } from '../app.js';
 
 const veins = `<svg class="pcard__veins" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
@@ -124,8 +124,8 @@ export function render(ctx) {
       gsap.fromTo(panel.firstElementChild, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: dur(0.7), ease: 'power3.out' });
       gsap.fromTo($$('.chip-card', panel), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: dur(0.5), stagger: 0.07, delay: dur(0.15) });
     }
-    const r = panel.getBoundingClientRect();
-    if (r.top > window.innerHeight - 160) panel.scrollIntoView({ behavior: dur(1) > 0.1 ? 'smooth' : 'auto', block: 'center' });
+    // Bring the whole panel above the sticky action bar (important on phones).
+    revealSafely(panel.firstElementChild);
   }
 
   panel.addEventListener('click', (e) => {
