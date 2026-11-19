@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="css/steps.css">
   <link rel="stylesheet" href="css/dates.css">
   <link rel="stylesheet" href="css/hotel.css">
+  <link rel="stylesheet" href="css/activities.css">
   <link rel="stylesheet" href="css/summary.css">
 </head>
 <body class="is-loading" data-view="welcome">
@@ -217,6 +218,20 @@
     <symbol id="i-minus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 12h12"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 12h12M12 6v12"/></symbol>
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.6-.5-1-1.1-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3 4.6 3.7.5.2 1 .4 1.5.5.6.2 1.2.1 1.7-.1.6-.3 1-.8 1.2-1.4.1-.3.1-.6 0-.9-.1-.1-.3-.2-.6-.3z"/></symbol>
+
+
+    <!-- Activity line-art -->
+    <symbol id="a-oldtown" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 42V22h32v20"/><path d="M8 22l4-6h24l4 6"/><path d="M18 42V32a6 6 0 0 1 12 0v10"/><path d="M14 16V8h4v8M30 16V8h4v8"/><path d="M4 42h40"/></g></symbol>
+    <symbol id="a-wine" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 6h12l1 10a7 7 0 0 1-14 0z"/><path d="M22 23v13M16 40h12"/><path d="M34 18c3 0 6 2 6 6M36 10c2-2 5-2 6 0-1 2-4 2-6 0z"/><circle cx="36" cy="28" r="2"/><circle cx="40" cy="31" r="2"/><circle cx="36" cy="33" r="2"/></g></symbol>
+    <symbol id="a-city" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M20 42V12l4-6 4 6v30"/><circle cx="24" cy="16" r="3"/><path d="M6 42V26h10v16M32 42V22h10v20M4 42h40"/><path d="M36 28h2M36 34h2M10 32h2"/></g></symbol>
+    <symbol id="a-waterfall" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 12c6 0 8-4 14-4h8c6 0 8 4 14 4"/><path d="M18 10v22M24 8v26M30 10v22"/><path d="M8 38c4-3 8-3 12 0s8 3 12 0 8-3 10 0"/><path d="M12 44c4-2 8-2 12 0s8 2 12 0"/></g></symbol>
+    <symbol id="a-boat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30h36l-5 8H11z"/><path d="M24 30V6l12 18H24"/><path d="M22 10L12 24h10"/><path d="M4 44c4-2 8-2 12 0s8 2 12 0 8-2 12 0"/></g></symbol>
+    <symbol id="a-ancient" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16L24 6l18 10z"/><path d="M8 16h32M10 20v16M18 20v16M30 20v16M38 20v16"/><path d="M6 40h36M4 44h40"/></g></symbol>
+    <symbol id="a-cablecar" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l40 10"/><path d="M24 13v7"/><rect x="14" y="20" width="20" height="16" rx="3"/><path d="M14 27h20M24 20v16"/><path d="M4 44l10-8 8 4 10-10 12 14" opacity=".7"/></g></symbol>
+    <symbol id="a-cooking" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24h32v6a10 10 0 0 1-10 10H18A10 10 0 0 1 8 30z"/><path d="M4 24h4M40 24h4"/><path d="M18 18c0-3 3-3 3-6M26 18c0-3 3-3 3-6" opacity=".7"/></g></symbol>
+    <symbol id="a-bazaar" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18l4-10h28l4 10"/><path d="M6 18c0 3 3 5 6 5s6-2 6-5c0 3 3 5 6 5s6-2 6-5c0 3 3 5 6 5s6-2 6-5"/><path d="M10 23v19h28V23"/><path d="M20 42V32h8v10"/></g></symbol>
+    <symbol id="a-hammam" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42V26a16 16 0 0 1 32 0v16"/><path d="M4 42h40"/><circle cx="18" cy="24" r="1.5"/><circle cx="24" cy="20" r="1.5"/><circle cx="30" cy="24" r="1.5"/><path d="M18 34c0-3 3-3 3-6M27 34c0-3 3-3 3-6" opacity=".7"/></g></symbol>
+    <symbol id="a-jeep" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32V22l4-8h18l4 8h8l2 10z"/><path d="M10 22h22"/><circle cx="14" cy="34" r="4"/><circle cx="34" cy="34" r="4"/><path d="M4 14l8-8 6 6 8-8 10 10" opacity=".6"/></g></symbol>
 
     <!-- Treatment line-art (gold) -->
     <symbol id="t-dental" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 26c-8-6-20-8-28-2-9 7-8 21-4 32 3 8 4 16 5 25 1 9 3 17 8 17 6 0 6-11 9-19 2-6 5-9 10-9s8 3 10 9c3 8 3 19 9 19 5 0 7-8 8-17 1-9 2-17 5-25 4-11 5-25-4-32-8-6-20-4-28 2z"/><path d="M44 38c5-3 11-3 16 0" opacity=".55"/><circle cx="92" cy="28" r="1.6"/><path d="M92 20v4M92 32v4M84 28h4M96 28h4" opacity=".7"/></g></symbol>

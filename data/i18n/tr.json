@@ -1,5 +1,7 @@
 {
-  "a11y": { "skipToContent": "İçeriğe geç" },
+  "a11y": {
+    "skipToContent": "İçeriğe geç"
+  },
   "common": {
     "back": "Geri",
     "continue": "Devam",
@@ -44,7 +46,8 @@
     "hotel": "Otel",
     "summary": "Pasaport",
     "clinic": "Klinik",
-    "nightsShort": "{n} gece"
+    "nightsShort": "{n} gece",
+    "activities": "Aktiviteler"
   },
   "treatment": {
     "title": "Neyle <em>başlamak</em> istersiniz?",
@@ -158,7 +161,12 @@
     "estimate": "Tahmini paket",
     "estimateNote": "Kesin fiyat ücretsiz online ön görüşmeden sonra netleşir.",
     "estimateHidden": "Bazı kalemler yalnızca görüşmeden sonra fiyatlandırılır ve dahil edilmemiştir.",
-    "part": { "treatment": "Tedavi", "hotel": "Otel", "transfer": "VIP transfer" },
+    "part": {
+      "treatment": "Tedavi",
+      "hotel": "Otel",
+      "transfer": "VIP transfer",
+      "activities": "Aktiviteler"
+    },
     "included": "Dahil",
     "requestTitle": "Ücretsiz ön görüşme talep edin",
     "requestLead": "Pasaportunuzu bir hasta koordinatörüne gönderin. Bir iş günü içinde yanıt alırsınız.",
@@ -190,10 +198,25 @@
     "editHotel": "Oteli düzenle",
     "companionsShort": "{n} refakatçi",
     "patientsShort": "{n} hasta",
-    "countries": ["Birleşik Krallık", "Almanya", "Avusturya", "İsviçre", "Hollanda", "İrlanda", "Belçika", "Fransa", "Rusya", "Kazakistan", "Türkiye", "Diğer"],
+    "countries": [
+      "Birleşik Krallık",
+      "Almanya",
+      "Avusturya",
+      "İsviçre",
+      "Hollanda",
+      "İrlanda",
+      "Belçika",
+      "Fransa",
+      "Rusya",
+      "Kazakistan",
+      "Türkiye",
+      "Diğer"
+    ],
     "chooseCountry": "Seçin…",
     "noFiles": "Dosya seçilmedi",
-    "filesSelected": "{n} dosya seçildi"
+    "filesSelected": "{n} dosya seçildi",
+    "editActivities": "Aktiviteleri düzenle",
+    "activitiesNone": "Seçilmedi — daha sonra ekleyebilirsiniz"
   },
   "wa": {
     "greeting": "Merhaba AURENA, tedavi planım hakkında bilgi almak istiyorum:",
@@ -240,5 +263,37 @@
         "Gösterilen fiyatlar bağlayıcı olmayan tahminlerdir."
       ]
     }
+  },
+  "activities": {
+    "title": "<em>Antalya</em> için zaman ayırın",
+    "lead": "Sizin ve refakatçileriniz için isteğe bağlı deneyimler — {treatment} için filtrelendi ve işleminize göre planlandı.",
+    "disclaimer": "Yalnızca genel bilgilendirmedir. Her aktiviteyi kontrolünüzde cerrahınız onaylar; planlar iyileşme sürecinize göre değişebilir.",
+    "plan": "Konaklamanıza bir bakış",
+    "filterLabel": "Aktiviteleri filtrele",
+    "filter": {
+      "all": "Tüm aktiviteler",
+      "fits": "Planıma uygun",
+      "before": "İşlemimden önce"
+    },
+    "status": {
+      "any": "Boş günlerde uygun",
+      "after": "İşlemden {n} gün sonra uygun",
+      "before": "Yalnızca işlemden önce",
+      "no": "Bu seyahatte önerilmez",
+      "noFit": "Tarihlerinize uymuyor"
+    },
+    "intensity": {
+      "gentle": "Hafif",
+      "moderate": "Orta",
+      "active": "Aktif"
+    },
+    "perPerson": "kişi başı",
+    "add": "Ekle",
+    "added": "Eklendi",
+    "planned": "Planlanan gün: {date}",
+    "count": "{n} aktivite",
+    "none": "Aktivite yok",
+    "skip": "Bu adımı atla",
+    "continueWith": "Devam · {n}"
   }
 }

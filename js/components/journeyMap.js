@@ -12,8 +12,8 @@ const VB_W = 1000;
 const VB_H = 60;
 const START = { x: 26, y: 34 };
 const END = { x: 974, y: 30 };
-const STOPS_X = [150, 325, 500, 675, 850];
-const STOPS_Y = [24, 40, 24, 40, 24];
+const STOPS_X = [140, 284, 428, 572, 716, 860];
+const STOPS_Y = [24, 40, 24, 40, 24, 40];
 
 let root, pathEl, trailEl, planeEl, stopLengths = [], currentLen = 0, totalLen = 0;
 
@@ -109,6 +109,10 @@ function stopValue(step, s) {
       if (!h) return '';
       const r = getRoom(h, s.room);
       return `${h.name}${r ? ' · ' + t('map.nightsShort', { n: nights(s) }) : ''}`;
+    }
+    case 'activities': {
+      const n = (s.activities || []).length;
+      return s.activitiesDone || n ? (n ? t('activities.count', { n }) : t('activities.none')) : '';
     }
     case 'summary': return '';
   }

@@ -46,7 +46,8 @@
     "hotel": "Hotel",
     "summary": "Passport",
     "clinic": "Clinic",
-    "nightsShort": "{n} {n|night|nights}"
+    "nightsShort": "{n} {n|night|nights}",
+    "activities": "Experiences"
   },
   "treatment": {
     "title": "What would you like to <em>begin</em> with?",
@@ -163,7 +164,8 @@
     "part": {
       "treatment": "Treatment",
       "hotel": "Hotel",
-      "transfer": "VIP transfer"
+      "transfer": "VIP transfer",
+      "activities": "Experiences"
     },
     "included": "Included",
     "requestTitle": "Request your free pre-consultation",
@@ -210,7 +212,9 @@
     ],
     "chooseCountry": "Select…",
     "noFiles": "No files selected",
-    "filesSelected": "{n} {n|file|files} selected"
+    "filesSelected": "{n} {n|file|files} selected",
+    "editActivities": "Edit experiences",
+    "activitiesNone": "None selected — you can add them later"
   },
   "wa": {
     "greeting": "Hello AURENA, I would like information about my treatment plan:",
@@ -257,5 +261,37 @@
         "Prices shown are non-binding estimates."
       ]
     }
+  },
+  "activities": {
+    "title": "Make time for <em>Antalya</em>",
+    "lead": "Optional experiences for you and your companions — filtered for {treatment} and planned around your procedure.",
+    "disclaimer": "General guidance only. Your surgeon confirms every activity at your check-up; plans can change with your recovery.",
+    "plan": "Your stay at a glance",
+    "filterLabel": "Filter experiences",
+    "filter": {
+      "all": "All experiences",
+      "fits": "Fits my plan",
+      "before": "Before my procedure"
+    },
+    "status": {
+      "any": "Suitable on free days",
+      "after": "From day {n} after the procedure",
+      "before": "Before the procedure only",
+      "no": "Not recommended on this trip",
+      "noFit": "Does not fit your dates"
+    },
+    "intensity": {
+      "gentle": "Gentle",
+      "moderate": "Moderate",
+      "active": "Active"
+    },
+    "perPerson": "per person",
+    "add": "Add",
+    "added": "Added",
+    "planned": "Planned for {date}",
+    "count": "{n} {n|experience|experiences}",
+    "none": "No experiences",
+    "skip": "Skip this step",
+    "continueWith": "Continue · {n}"
   }
 }

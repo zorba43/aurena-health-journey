@@ -1,7 +1,7 @@
 // Step 5 — "Treatment Passport" summary, estimated package, edit modals and request form.
 import { t, L, formatMoney, formatDate } from '../i18n.js';
 import { store } from '../store.js';
-import { db, getTreatment, getSub, getDoctor, doctorsFor, getHotel, getRoom, nights, estimate, timeline, isTwoVisit } from '../data.js';
+import { db, getTreatment, getSub, getDoctor, doctorsFor, getHotel, getRoom, nights, estimate, timeline, isTwoVisit, getActivity, activityStatus, scheduleActivities } from '../data.js';
 import { stepShell } from '../components/stepShell.js';
 import { openModal } from '../components/modal.js';
 import { createCalendar } from '../components/calendar.js';
@@ -36,6 +36,14 @@ function field(key, label, value, sub = '', editKey = key) {
     ${sub ? `<p class="pp__sub">${sub}</p>` : ''}
     <button type="button" class="pp__edit" data-edit="${editKey}" aria-label="${t('summary.edit' + editKey[0].toUpperCase() + editKey.slice(1))}">${icon('i-edit', 14)}<span>${t('common.edit')}</span></button>
   </div>`;
+}
+
+function activitiesField(s) {
+  const plan = scheduleActivities(s);
+  const acts = (s.activities || []).map(getActivity).filter((a) => a && plan[a.id]);
+  const value = acts.length ? acts.map((a) => L(a.name)).join(' · ') : t('summary.activitiesNone');
+  const sub = acts.map((a) => fmt(plan[a.id].date, { weekday: 'short', day: 'numeric', month: 'short' })).join(' · ');
+  return field('activities', t('map.activities'), `<span class="pp__acts">${value}</span>`, sub);
 }
 
 function passportHtml() {
@@ -74,6 +82,7 @@ function passportHtml() {
         ${field('dates', t('map.dates'), `${fmt(s.dateIn, { day: 'numeric', month: 'short' })} – ${fmt(s.dateOut)}`, `${t('common.nights', { n })} · ${people}${s.secondVisit && isTwoVisit() ? ' · ' + t('dates.secondVisit') : ''}`)}
         ${field('hotel', t('map.hotel'), `${esc(h.name)} <em class="demo-tag">DEMO</em>`, `${L(r.name)} · ${'★'.repeat(h.stars)} · ${t('hotel.minutes', { n: h.minutesToClinic })}`)}
         ${field('transfer', t('hotel.transfer'), s.transfer ? t('common.yes') : t('common.no'), s.transfer ? t('hotel.transferDesc') : '', 'hotel')}
+        ${activitiesField(s)}
       </div>
     </div>
 
@@ -290,6 +299,29 @@ function editHotel(done) {
   });
 }
 
+function editActivities(done) {
+  const s = store.get();
+  const items = db.activities.map((a) => ({ a, st: activityStatus(a, s) }));
+  openModal({
+    title: t('summary.editActivities'), wide: true,
+    html: `<p class="care-banner">${icon('i-shield', 18)}<span>${t('activities.disclaimer')}</span></p>
+      <div class="opt-list">${items.map(({ a, st }) => `
+        <label class="opt ${(s.activities || []).includes(a.id) ? 'is-on' : ''} ${st.fits ? '' : 'is-disabled'}">
+          <input type="checkbox" name="act" value="${a.id}" ${(s.activities || []).includes(a.id) ? 'checked' : ''} ${st.fits ? '' : 'disabled'}>
+          <span class="opt__main"><b>${L(a.name)}</b><small>${st.kind === 'no' ? t('activities.status.no') : !st.fits ? t('activities.status.noFit') : st.kind === 'before' ? t('activities.status.before') : st.kind === 'after' ? t('activities.status.after', { n: st.after }) : t('activities.status.any')}</small></span>
+          <span class="opt__aside">${formatMoney(a.priceFrom)} <small>${t('activities.perPerson')}</small></span>
+        </label>`).join('')}</div>`,
+    footer: `<button class="btn btn--ghost" data-close>${t('common.cancel')}</button><button class="btn btn--gold" data-save>${t('common.save')}</button>`,
+    onMount(m) {
+      m.panel.addEventListener('change', (e) => { if (e.target.name === 'act') e.target.closest('.opt').classList.toggle('is-on', e.target.checked); });
+      $('[data-save]', m.panel).addEventListener('click', () => {
+        store.set({ activities: $$('input[name="act"]:checked', m.panel).map((i) => i.value) });
+        m.close(); done();
+      });
+    }
+  });
+}
+
 /* ------------------------------------------------------------------ */
 export function render(ctx) {
   const el = stepShell({
@@ -329,7 +361,7 @@ export function render(ctx) {
     const b = e.target.closest('[data-edit]');
     if (!b) return;
     const k = b.dataset.edit;
-    ({ treatment: editTreatment, doctor: editDoctor, dates: editDates, hotel: editHotel })[k]?.(refresh, ctx);
+    ({ treatment: editTreatment, doctor: editDoctor, dates: editDates, hotel: editHotel, activities: editActivities })[k]?.(refresh, ctx);
   });
 
   // ----- Form -----

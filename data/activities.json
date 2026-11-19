@@ -1,0 +1,695 @@
+{
+  "_note": "DEMO activities. Suitability rules are conservative, general placeholders and MUST be reviewed by the clinic's physicians. Rule values: \"any\" = suitable on free days, \"before\" or {\"before\": N} = only before the procedure (at least N days before it), {\"after\": N} = from N days after the procedure, \"no\" = not recommended on this trip.",
+  "demo": true,
+  "notes": {
+    "alcohol": {
+      "en": "No alcohol within 48 hours of the procedure or while taking medication.",
+      "de": "Kein Alkohol innerhalb von 48 Stunden vor dem Eingriff oder während der Medikamenteneinnahme.",
+      "tr": "İşlemden önceki 48 saat içinde ve ilaç kullanırken alkol alınmamalıdır.",
+      "ru": "Никакого алкоголя за 48 часов до процедуры и во время приёма лекарств."
+    },
+    "sun": {
+      "en": "Wear a hat and sunglasses; avoid strong midday sun.",
+      "de": "Hut und Sonnenbrille tragen; starke Mittagssonne meiden.",
+      "tr": "Şapka ve güneş gözlüğü kullanın; öğle güneşinden kaçının.",
+      "ru": "Носите головной убор и солнцезащитные очки; избегайте полуденного солнца."
+    },
+    "swim": {
+      "en": "No swimming in the sea or pool until your surgeon approves.",
+      "de": "Kein Baden im Meer oder Pool bis zur Freigabe durch Ihren Chirurgen.",
+      "tr": "Cerrahınız onay verene kadar denizde veya havuzda yüzülmemelidir.",
+      "ru": "Не плавать в море и бассейне до разрешения хирурга."
+    },
+    "heat": {
+      "en": "Heat and steam are not suitable during recovery.",
+      "de": "Hitze und Dampf sind während der Erholung nicht geeignet.",
+      "tr": "Sıcaklık ve buhar iyileşme döneminde uygun değildir.",
+      "ru": "Жара и пар не подходят в период восстановления."
+    },
+    "walking": {
+      "en": "Gentle pace with rest breaks; no lifting or exertion.",
+      "de": "Ruhiges Tempo mit Pausen; kein Heben, keine Anstrengung.",
+      "tr": "Molalı ve sakin tempo; ağır kaldırma ve efor yok.",
+      "ru": "Спокойный темп с перерывами; без подъёма тяжестей и нагрузок."
+    },
+    "food": {
+      "en": "Soft or prescribed diet after the procedure — the menu is adapted.",
+      "de": "Nach dem Eingriff weiche bzw. verordnete Kost – das Menü wird angepasst.",
+      "tr": "İşlem sonrası yumuşak veya önerilen diyet — menü uyarlanır.",
+      "ru": "После процедуры — мягкая или назначенная диета; меню адаптируется."
+    },
+    "motion": {
+      "en": "Bumpy roads and sea motion are not suitable during recovery.",
+      "de": "Holprige Straßen und Seegang sind während der Erholung ungeeignet.",
+      "tr": "Sarsıntılı yollar ve dalga hareketi iyileşme döneminde uygun değildir.",
+      "ru": "Тряские дороги и морская качка не подходят в период восстановления."
+    },
+    "crowds": {
+      "en": "Avoid bumps in crowded places; do not carry heavy bags.",
+      "de": "Gedränge meiden; keine schweren Taschen tragen.",
+      "tr": "Kalabalıkta çarpmalara dikkat edin; ağır çanta taşımayın.",
+      "ru": "Избегайте толкучки; не носите тяжёлые сумки."
+    }
+  },
+  "activities": [
+    {
+      "id": "oldtown",
+      "icon": "a-oldtown",
+      "tint": "#efe3d2",
+      "intensity": "gentle",
+      "priceFrom": 35,
+      "name": {
+        "en": "Kaleiçi old town walk",
+        "de": "Altstadtspaziergang Kaleiçi",
+        "tr": "Kaleiçi tarihi yürüyüş",
+        "ru": "Прогулка по старому городу Калеичи"
+      },
+      "desc": {
+        "en": "Hadrian's Gate, Ottoman houses and the old harbour with a licensed guide, at an easy pace.",
+        "de": "Hadrianstor, osmanische Häuser und der alte Hafen mit lizenziertem Guide – in gemütlichem Tempo.",
+        "tr": "Hadrian Kapısı, Osmanlı evleri ve eski liman; ruhsatlı rehberle, sakin tempoda.",
+        "ru": "Ворота Адриана, османские дома и старая гавань с лицензированным гидом в спокойном темпе."
+      },
+      "duration": {
+        "en": "2–3 h",
+        "de": "2–3 Std.",
+        "tr": "2–3 saat",
+        "ru": "2–3 ч"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": {
+          "after": 1
+        },
+        "breast": {
+          "after": 3
+        },
+        "rhinoplasty": {
+          "after": 2
+        },
+        "eye": {
+          "after": 1
+        },
+        "bariatric": {
+          "after": 3
+        }
+      },
+      "notes": {
+        "hair": [
+          "sun"
+        ],
+        "breast": [
+          "walking"
+        ],
+        "rhinoplasty": [
+          "sun"
+        ],
+        "eye": [
+          "sun"
+        ],
+        "bariatric": [
+          "walking"
+        ]
+      }
+    },
+    {
+      "id": "wine",
+      "icon": "a-wine",
+      "tint": "#eedcdc",
+      "intensity": "gentle",
+      "priceFrom": 75,
+      "name": {
+        "en": "Wine route & tasting",
+        "de": "Weinroute & Verkostung",
+        "tr": "Şarap rotası & tadım",
+        "ru": "Винный маршрут и дегустация"
+      },
+      "desc": {
+        "en": "A visit to a family vineyard in the hinterland with a guided tasting of local grape varieties.",
+        "de": "Besuch eines Familienweinguts im Hinterland mit geführter Verkostung lokaler Rebsorten.",
+        "tr": "İç bölgede bir aile bağına ziyaret ve yerel üzüm çeşitlerinden rehberli tadım.",
+        "ru": "Посещение семейной винодельни с дегустацией местных сортов винограда."
+      },
+      "duration": {
+        "en": "Half day",
+        "de": "Halbtags",
+        "tr": "Yarım gün",
+        "ru": "Полдня"
+      },
+      "rules": {
+        "dental": {
+          "before": 2
+        },
+        "hair": {
+          "before": 2
+        },
+        "breast": {
+          "before": 2
+        },
+        "rhinoplasty": {
+          "before": 2
+        },
+        "eye": {
+          "before": 2
+        },
+        "bariatric": "no"
+      },
+      "notes": {
+        "dental": [
+          "alcohol"
+        ],
+        "hair": [
+          "alcohol"
+        ],
+        "breast": [
+          "alcohol"
+        ],
+        "rhinoplasty": [
+          "alcohol"
+        ],
+        "eye": [
+          "alcohol"
+        ],
+        "bariatric": [
+          "alcohol"
+        ]
+      }
+    },
+    {
+      "id": "city",
+      "icon": "a-city",
+      "tint": "#e6e9e4",
+      "intensity": "gentle",
+      "priceFrom": 45,
+      "name": {
+        "en": "Antalya city tour",
+        "de": "Stadtrundfahrt Antalya",
+        "tr": "Antalya şehir turu",
+        "ru": "Обзорная экскурсия по Анталье"
+      },
+      "desc": {
+        "en": "Comfortable air-conditioned tour: museum, clock tower, Karaalioğlu Park and the cliffs, with short walks only.",
+        "de": "Bequeme Tour im klimatisierten Fahrzeug: Museum, Uhrturm, Karaalioğlu-Park und Steilküste – nur kurze Wege.",
+        "tr": "Klimalı araçla rahat tur: müze, saat kulesi, Karaalioğlu Parkı ve falezler; yalnızca kısa yürüyüşler.",
+        "ru": "Комфортная экскурсия на автомобиле с кондиционером: музей, часовая башня, парк Караалиоглу и скалы — только короткие прогулки."
+      },
+      "duration": {
+        "en": "3–4 h",
+        "de": "3–4 Std.",
+        "tr": "3–4 saat",
+        "ru": "3–4 ч"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": {
+          "after": 1
+        },
+        "breast": {
+          "after": 3
+        },
+        "rhinoplasty": {
+          "after": 2
+        },
+        "eye": {
+          "after": 1
+        },
+        "bariatric": {
+          "after": 3
+        }
+      },
+      "notes": {
+        "hair": [
+          "sun"
+        ],
+        "eye": [
+          "sun"
+        ],
+        "breast": [
+          "walking"
+        ],
+        "bariatric": [
+          "walking"
+        ]
+      }
+    },
+    {
+      "id": "waterfalls",
+      "icon": "a-waterfall",
+      "tint": "#e1ebe8",
+      "intensity": "gentle",
+      "priceFrom": 40,
+      "name": {
+        "en": "Düden & Kurşunlu waterfalls",
+        "de": "Düden- & Kurşunlu-Wasserfälle",
+        "tr": "Düden & Kurşunlu şelaleleri",
+        "ru": "Водопады Дюден и Куршунлу"
+      },
+      "desc": {
+        "en": "Shaded park paths and viewpoints over the waterfalls — cool, green and calm.",
+        "de": "Schattige Parkwege und Aussichtspunkte an den Wasserfällen – kühl, grün und ruhig.",
+        "tr": "Şelalelere bakan gölgeli park yolları ve seyir noktaları — serin, yeşil ve sakin.",
+        "ru": "Тенистые аллеи и смотровые площадки у водопадов — прохладно, зелено и спокойно."
+      },
+      "duration": {
+        "en": "Half day",
+        "de": "Halbtags",
+        "tr": "Yarım gün",
+        "ru": "Полдня"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": {
+          "after": 2
+        },
+        "breast": {
+          "after": 4
+        },
+        "rhinoplasty": {
+          "after": 3
+        },
+        "eye": {
+          "after": 2
+        },
+        "bariatric": {
+          "after": 4
+        }
+      },
+      "notes": {
+        "hair": [
+          "sun"
+        ],
+        "breast": [
+          "walking"
+        ],
+        "rhinoplasty": [
+          "sun"
+        ],
+        "eye": [
+          "sun"
+        ],
+        "bariatric": [
+          "walking"
+        ]
+      }
+    },
+    {
+      "id": "boat",
+      "icon": "a-boat",
+      "tint": "#dfe8ec",
+      "intensity": "gentle",
+      "priceFrom": 45,
+      "name": {
+        "en": "Gulf boat trip",
+        "de": "Bootsfahrt im Golf",
+        "tr": "Körfez tekne turu",
+        "ru": "Морская прогулка по заливу"
+      },
+      "desc": {
+        "en": "A slow cruise along the cliffs to the waterfall that falls into the sea, with lunch on board.",
+        "de": "Gemächliche Fahrt entlang der Steilküste zum Wasserfall, der ins Meer stürzt – mit Mittagessen an Bord.",
+        "tr": "Falezler boyunca denize dökülen şelaleye sakin bir yolculuk; teknede öğle yemeği.",
+        "ru": "Неспешная прогулка вдоль скал к водопаду, падающему в море, с обедом на борту."
+      },
+      "duration": {
+        "en": "4–6 h",
+        "de": "4–6 Std.",
+        "tr": "4–6 saat",
+        "ru": "4–6 ч"
+      },
+      "rules": {
+        "dental": {
+          "after": 2
+        },
+        "hair": "before",
+        "breast": "before",
+        "rhinoplasty": "before",
+        "eye": "before",
+        "bariatric": "before"
+      },
+      "notes": {
+        "dental": [
+          "swim"
+        ],
+        "hair": [
+          "sun",
+          "swim"
+        ],
+        "breast": [
+          "swim"
+        ],
+        "rhinoplasty": [
+          "sun",
+          "swim"
+        ],
+        "eye": [
+          "swim"
+        ],
+        "bariatric": [
+          "motion"
+        ]
+      }
+    },
+    {
+      "id": "ancient",
+      "icon": "a-ancient",
+      "tint": "#efe6d6",
+      "intensity": "moderate",
+      "priceFrom": 65,
+      "name": {
+        "en": "Perge & Aspendos",
+        "de": "Perge & Aspendos",
+        "tr": "Perge & Aspendos",
+        "ru": "Перге и Аспендос"
+      },
+      "desc": {
+        "en": "The Roman theatre of Aspendos and the colonnaded streets of Perge — a full day of history.",
+        "de": "Das römische Theater von Aspendos und die Säulenstraßen von Perge – ein ganzer Tag Geschichte.",
+        "tr": "Aspendos Roma tiyatrosu ve Perge'nin sütunlu caddeleri — tarihle dolu bir gün.",
+        "ru": "Римский театр Аспендоса и колоннады Перге — целый день истории."
+      },
+      "duration": {
+        "en": "Full day",
+        "de": "Ganztags",
+        "tr": "Tam gün",
+        "ru": "Целый день"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": "before",
+        "breast": {
+          "after": 5
+        },
+        "rhinoplasty": {
+          "after": 4
+        },
+        "eye": {
+          "after": 3
+        },
+        "bariatric": {
+          "after": 5
+        }
+      },
+      "notes": {
+        "dental": [
+          "sun"
+        ],
+        "hair": [
+          "sun"
+        ],
+        "breast": [
+          "walking",
+          "sun"
+        ],
+        "rhinoplasty": [
+          "sun"
+        ],
+        "eye": [
+          "sun"
+        ],
+        "bariatric": [
+          "walking"
+        ]
+      }
+    },
+    {
+      "id": "cablecar",
+      "icon": "a-cablecar",
+      "tint": "#e7e8ee",
+      "intensity": "gentle",
+      "priceFrom": 30,
+      "name": {
+        "en": "Tünektepe cable car at sunset",
+        "de": "Seilbahn Tünektepe zum Sonnenuntergang",
+        "tr": "Gün batımında Tünektepe teleferiği",
+        "ru": "Канатная дорога Тюнектепе на закате"
+      },
+      "desc": {
+        "en": "Glide up above Konyaaltı for a panoramic sunset over the bay and the Taurus mountains.",
+        "de": "Mit der Seilbahn über Konyaaltı – Panorama-Sonnenuntergang über Bucht und Taurusgebirge.",
+        "tr": "Konyaaltı'nın üzerine çıkın; körfez ve Toros Dağları üzerinde panoramik gün batımı.",
+        "ru": "Подъём над Коньяалты — панорамный закат над заливом и горами Тавр."
+      },
+      "duration": {
+        "en": "2–3 h",
+        "de": "2–3 Std.",
+        "tr": "2–3 saat",
+        "ru": "2–3 ч"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": {
+          "after": 1
+        },
+        "breast": {
+          "after": 3
+        },
+        "rhinoplasty": {
+          "after": 2
+        },
+        "eye": {
+          "after": 1
+        },
+        "bariatric": {
+          "after": 3
+        }
+      },
+      "notes": {}
+    },
+    {
+      "id": "cooking",
+      "icon": "a-cooking",
+      "tint": "#f0e4d6",
+      "intensity": "gentle",
+      "priceFrom": 55,
+      "name": {
+        "en": "Turkish cooking class",
+        "de": "Türkischer Kochkurs",
+        "tr": "Türk mutfağı atölyesi",
+        "ru": "Мастер-класс турецкой кухни"
+      },
+      "desc": {
+        "en": "Cook mezze and classic dishes with a local chef, then enjoy them together in a garden kitchen.",
+        "de": "Meze und Klassiker mit einer lokalen Köchin zubereiten und gemeinsam in der Gartenküche genießen.",
+        "tr": "Yerel bir şefle meze ve klasik yemekler hazırlayın, ardından bahçe mutfağında birlikte tadın.",
+        "ru": "Готовьте мезе и классические блюда с местным шеф-поваром и пробуйте их в садовой кухне."
+      },
+      "duration": {
+        "en": "3 h",
+        "de": "3 Std.",
+        "tr": "3 saat",
+        "ru": "3 ч"
+      },
+      "rules": {
+        "dental": {
+          "after": 3
+        },
+        "hair": "any",
+        "breast": {
+          "after": 2
+        },
+        "rhinoplasty": {
+          "after": 2
+        },
+        "eye": {
+          "after": 1
+        },
+        "bariatric": "no"
+      },
+      "notes": {
+        "dental": [
+          "food"
+        ],
+        "bariatric": [
+          "food"
+        ]
+      }
+    },
+    {
+      "id": "bazaar",
+      "icon": "a-bazaar",
+      "tint": "#efe0d0",
+      "intensity": "gentle",
+      "priceFrom": 25,
+      "name": {
+        "en": "Bazaar & shopping stroll",
+        "de": "Basar- & Shoppingbummel",
+        "tr": "Çarşı & alışveriş gezisi",
+        "ru": "Базар и шопинг"
+      },
+      "desc": {
+        "en": "Spices, textiles and Turkish delight in the historic bazaar, with a guide who knows fair prices.",
+        "de": "Gewürze, Textilien und Lokum im historischen Basar – mit einem Guide, der faire Preise kennt.",
+        "tr": "Tarihi çarşıda baharat, tekstil ve lokum; adil fiyatları bilen bir rehberle.",
+        "ru": "Специи, текстиль и рахат-лукум на историческом базаре с гидом, который знает честные цены."
+      },
+      "duration": {
+        "en": "3 h",
+        "de": "3 Std.",
+        "tr": "3 saat",
+        "ru": "3 ч"
+      },
+      "rules": {
+        "dental": "any",
+        "hair": {
+          "after": 1
+        },
+        "breast": {
+          "after": 3
+        },
+        "rhinoplasty": {
+          "after": 2
+        },
+        "eye": {
+          "after": 1
+        },
+        "bariatric": {
+          "after": 3
+        }
+      },
+      "notes": {
+        "hair": [
+          "crowds"
+        ],
+        "breast": [
+          "crowds"
+        ],
+        "rhinoplasty": [
+          "crowds"
+        ],
+        "bariatric": [
+          "crowds"
+        ]
+      }
+    },
+    {
+      "id": "hammam",
+      "icon": "a-hammam",
+      "tint": "#ece6e0",
+      "intensity": "gentle",
+      "priceFrom": 50,
+      "name": {
+        "en": "Traditional hammam",
+        "de": "Traditioneller Hamam",
+        "tr": "Geleneksel hamam",
+        "ru": "Традиционный хаммам"
+      },
+      "desc": {
+        "en": "A classic hammam ritual with foam massage — a relaxing way to arrive before treatment begins.",
+        "de": "Klassisches Hamam-Ritual mit Schaummassage – entspannt ankommen, bevor die Behandlung beginnt.",
+        "tr": "Köpük masajıyla klasik hamam ritüeli — tedavi başlamadan önce rahatlamanın güzel bir yolu.",
+        "ru": "Классический ритуал хаммама с пенным массажем — расслабиться до начала лечения."
+      },
+      "duration": {
+        "en": "2 h",
+        "de": "2 Std.",
+        "tr": "2 saat",
+        "ru": "2 ч"
+      },
+      "rules": {
+        "dental": {
+          "before": 1
+        },
+        "hair": {
+          "before": 1
+        },
+        "breast": {
+          "before": 1
+        },
+        "rhinoplasty": {
+          "before": 1
+        },
+        "eye": {
+          "before": 1
+        },
+        "bariatric": {
+          "before": 1
+        }
+      },
+      "notes": {
+        "dental": [
+          "heat"
+        ],
+        "hair": [
+          "heat"
+        ],
+        "breast": [
+          "heat"
+        ],
+        "rhinoplasty": [
+          "heat"
+        ],
+        "eye": [
+          "heat"
+        ],
+        "bariatric": [
+          "heat"
+        ]
+      }
+    },
+    {
+      "id": "jeep",
+      "icon": "a-jeep",
+      "tint": "#e8e5da",
+      "intensity": "active",
+      "priceFrom": 60,
+      "name": {
+        "en": "Taurus mountains jeep safari",
+        "de": "Jeep-Safari im Taurusgebirge",
+        "tr": "Toros Dağları jeep safarisi",
+        "ru": "Джип-сафари в горах Тавр"
+      },
+      "desc": {
+        "en": "Mountain villages, canyons and a riverside lunch on rugged forest roads.",
+        "de": "Bergdörfer, Schluchten und Mittagessen am Fluss auf rauen Waldwegen.",
+        "tr": "Engebeli orman yollarında dağ köyleri, kanyonlar ve nehir kenarında öğle yemeği.",
+        "ru": "Горные деревни, каньоны и обед у реки по неровным лесным дорогам."
+      },
+      "duration": {
+        "en": "Full day",
+        "de": "Ganztags",
+        "tr": "Tam gün",
+        "ru": "Целый день"
+      },
+      "rules": {
+        "dental": {
+          "before": 1
+        },
+        "hair": {
+          "before": 1
+        },
+        "breast": {
+          "before": 1
+        },
+        "rhinoplasty": {
+          "before": 1
+        },
+        "eye": {
+          "before": 1
+        },
+        "bariatric": {
+          "before": 1
+        }
+      },
+      "notes": {
+        "dental": [
+          "motion"
+        ],
+        "hair": [
+          "motion"
+        ],
+        "breast": [
+          "motion"
+        ],
+        "rhinoplasty": [
+          "motion"
+        ],
+        "eye": [
+          "motion"
+        ],
+        "bariatric": [
+          "motion"
+        ]
+      }
+    }
+  ]
+}

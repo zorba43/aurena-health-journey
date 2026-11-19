@@ -1,5 +1,7 @@
 {
-  "a11y": { "skipToContent": "Zum Inhalt springen" },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen"
+  },
   "common": {
     "back": "Zurück",
     "continue": "Weiter",
@@ -44,7 +46,8 @@
     "hotel": "Hotel",
     "summary": "Pass",
     "clinic": "Klinik",
-    "nightsShort": "{n} {n|Nacht|Nächte}"
+    "nightsShort": "{n} {n|Nacht|Nächte}",
+    "activities": "Erlebnisse"
   },
   "treatment": {
     "title": "Womit möchten Sie <em>beginnen</em>?",
@@ -158,7 +161,12 @@
     "estimate": "Geschätztes Paket",
     "estimateNote": "Der endgültige Preis wird nach Ihrem kostenlosen Online-Vorgespräch bestätigt.",
     "estimateHidden": "Einige Posten werden erst nach dem Gespräch kalkuliert und sind nicht enthalten.",
-    "part": { "treatment": "Behandlung", "hotel": "Hotel", "transfer": "VIP-Transfer" },
+    "part": {
+      "treatment": "Behandlung",
+      "hotel": "Hotel",
+      "transfer": "VIP-Transfer",
+      "activities": "Erlebnisse"
+    },
     "included": "Inklusive",
     "requestTitle": "Kostenloses Vorgespräch anfragen",
     "requestLead": "Senden Sie Ihren Pass an eine Patientenkoordinatorin. Sie erhalten innerhalb eines Werktags eine Antwort.",
@@ -190,10 +198,23 @@
     "editHotel": "Hotel ändern",
     "companionsShort": "{n} {n|Begleitperson|Begleitpersonen}",
     "patientsShort": "{n} {n|Patient|Patienten}",
-    "countries": ["Deutschland", "Österreich", "Schweiz", "Vereinigtes Königreich", "Niederlande", "Belgien", "Luxemburg", "Frankreich", "Türkei", "Sonstiges"],
+    "countries": [
+      "Deutschland",
+      "Österreich",
+      "Schweiz",
+      "Vereinigtes Königreich",
+      "Niederlande",
+      "Belgien",
+      "Luxemburg",
+      "Frankreich",
+      "Türkei",
+      "Sonstiges"
+    ],
     "chooseCountry": "Bitte wählen…",
     "noFiles": "Keine Dateien ausgewählt",
-    "filesSelected": "{n} {n|Datei|Dateien} ausgewählt"
+    "filesSelected": "{n} {n|Datei|Dateien} ausgewählt",
+    "editActivities": "Erlebnisse ändern",
+    "activitiesNone": "Keine ausgewählt – später jederzeit möglich"
   },
   "wa": {
     "greeting": "Hallo AURENA, ich hätte gern Informationen zu meinem Behandlungsplan:",
@@ -240,5 +261,37 @@
         "Angezeigte Preise sind unverbindliche Schätzungen."
       ]
     }
+  },
+  "activities": {
+    "title": "Zeit für <em>Antalya</em>",
+    "lead": "Optionale Erlebnisse für Sie und Ihre Begleitung – passend zu {treatment} gefiltert und rund um Ihren Eingriff geplant.",
+    "disclaimer": "Nur allgemeine Hinweise. Ihr Chirurg bestätigt jede Aktivität bei der Kontrolle; Pläne können sich mit Ihrer Erholung ändern.",
+    "plan": "Ihr Aufenthalt im Überblick",
+    "filterLabel": "Erlebnisse filtern",
+    "filter": {
+      "all": "Alle Erlebnisse",
+      "fits": "Passt zu meinem Plan",
+      "before": "Vor meinem Eingriff"
+    },
+    "status": {
+      "any": "An freien Tagen geeignet",
+      "after": "Ab Tag {n} nach dem Eingriff",
+      "before": "Nur vor dem Eingriff",
+      "no": "Auf dieser Reise nicht empfohlen",
+      "noFit": "Passt nicht zu Ihren Daten"
+    },
+    "intensity": {
+      "gentle": "Sanft",
+      "moderate": "Mittel",
+      "active": "Aktiv"
+    },
+    "perPerson": "pro Person",
+    "add": "Hinzufügen",
+    "added": "Hinzugefügt",
+    "planned": "Geplant für {date}",
+    "count": "{n} {n|Erlebnis|Erlebnisse}",
+    "none": "Keine Erlebnisse",
+    "skip": "Überspringen",
+    "continueWith": "Weiter · {n}"
   }
 }

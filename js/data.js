@@ -2,14 +2,16 @@
 import { store } from './store.js';
 import { diffDays, addDays } from './utils.js';
 
-export const db = { treatments: [], doctors: [], hotels: [] };
+export const db = { treatments: [], doctors: [], hotels: [], activities: [], activityNotes: {} };
 
 export async function loadData() {
   const get = (f) => fetch(`data/${f}.json`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
-  const [t, d, h] = await Promise.all([get('treatments'), get('doctors'), get('hotels')]);
+  const [t, d, h, a] = await Promise.all([get('treatments'), get('doctors'), get('hotels'), get('activities')]);
   db.treatments = t.treatments;
   db.doctors = d.doctors;
   db.hotels = h.hotels;
+  db.activities = a.activities;
+  db.activityNotes = a.notes;
 }
 
 export const getTreatment = (id) => db.treatments.find((x) => x.id === id);
@@ -44,6 +46,9 @@ export function estimate(s = store.get()) {
   const n = nights(s);
   if (r && n) parts.push({ key: 'hotel', amount: r.pricePerNight * n * roomsNeeded(s), shown: true });
   if (s.transfer && t) parts.push({ key: 'transfer', amount: cfg.transferPrice, shown: true });
+  const planned = scheduleActivities(s); // only activities that fit the current plan
+  const acts = (s.activities || []).map(getActivity).filter((a) => a && planned[a.id]);
+  if (acts.length) parts.push({ key: 'activities', amount: acts.reduce((a, x) => a + x.priceFrom, 0) * travellerCount(s), shown: true });
   if (!parts.length) return null;
   const low = parts.reduce((a, p) => a + p.amount, 0);
   return { low, high: Math.round((low * cfg.estimateSpread) / 50) * 50, parts, hidden: parts.some((p) => !p.shown) };
@@ -70,4 +75,48 @@ export function isTwoVisit(s = store.get()) {
   const t = getTreatment(s.treatment?.id);
   const sub = getSub(t, s.treatment?.sub);
   return !!(sub && 'twoVisits' in sub ? sub.twoVisits : t?.twoVisits);
+}
+
+/* ------------------------------------------------------------------ */
+/* Activities                                                          */
+/* ------------------------------------------------------------------ */
+export const getActivity = (id) => db.activities.find((x) => x.id === id);
+export const travellerCount = (s = store.get()) => (s.travellers?.patients || 1) + (s.travellers?.companions || 0);
+
+/**
+ * Medical suitability of an activity for the chosen treatment and dates.
+ * Returns { kind: 'any'|'before'|'after'|'no', after, days: [dayIndex…], fits, notes: [key…] }.
+ * Days are stay-day indexes (0 = arrival). The procedure day and departure day are never offered.
+ */
+export function activityStatus(a, s = store.get()) {
+  const tid = s.treatment?.id;
+  const rule = a.rules?.[tid] ?? 'any';
+  const notes = a.notes?.[tid] || [];
+  const tl = timeline(s);
+  const n = nights(s);
+  const op = tl.find((x) => x.key === 'operation')?.day ?? 1;
+  let kind, after = 0, days = [];
+  if (rule === 'no') kind = 'no';
+  else if (rule === 'before' || rule.before !== undefined) {
+    kind = 'before';
+    const gap = Math.max(1, rule.before || 1); // minimum days between activity and procedure
+    for (let d = 0; d <= op - gap; d++) days.push(d);
+  }
+  else if (rule === 'any') { kind = 'any'; for (let d = 1; d < n; d++) if (d !== op) days.push(d); }
+  else { kind = 'after'; after = rule.after; for (let d = op + after; d < n; d++) days.push(d); }
+  return { kind, after, days, fits: kind !== 'no' && days.length > 0, notes };
+}
+
+/** Assigns each selected activity to a stay day (fewest activities per day, earliest first). */
+export function scheduleActivities(s = store.get()) {
+  const load = {};
+  const plan = {};
+  (s.activities || []).map(getActivity).filter(Boolean).forEach((a) => {
+    const st = activityStatus(a, s);
+    if (!st.fits) return;
+    const day = st.days.slice().sort((x, y) => (load[x] || 0) - (load[y] || 0) || x - y)[0];
+    load[day] = (load[day] || 0) + 1;
+    plan[a.id] = { day, date: addDays(s.dateIn, day) };
+  });
+  return plan;
 }

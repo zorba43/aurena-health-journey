@@ -411,6 +411,333 @@
           }
         }
       ]
+    },
+    {
+      "id": "lara-palms",
+      "name": "Demo Hotel · Lara Palms",
+      "area": "Lara",
+      "stars": 4,
+      "minutesToClinic": 14,
+      "scene": {
+        "sky": "#f4e7d2",
+        "sea": "#cde2de",
+        "sun": "#ebc98e",
+        "build": "villa"
+      },
+      "features": [
+        "quietRoom",
+        "roomService",
+        "elevator",
+        "dietMenu"
+      ],
+      "warnings": [
+        "poolRestriction"
+      ],
+      "desc": {
+        "en": "Relaxed four-star hotel among palm gardens, a short walk from Lara beach.",
+        "de": "Entspanntes Vier-Sterne-Hotel inmitten von Palmengärten, nahe dem Lara-Strand.",
+        "tr": "Palmiye bahçeleri arasında, Lara plajına kısa yürüme mesafesinde sakin bir dört yıldızlı otel.",
+        "ru": "Спокойный четырёхзвёздочный отель среди пальмовых садов, недалеко от пляжа Лара."
+      },
+      "rooms": [
+        {
+          "id": "standard",
+          "name": {
+            "en": "Standard room",
+            "de": "Standardzimmer",
+            "tr": "Standart oda",
+            "ru": "Стандартный номер"
+          },
+          "size": 28,
+          "pricePerNight": 90,
+          "beds": {
+            "en": "King or twin",
+            "de": "King oder Twin",
+            "tr": "King veya twin",
+            "ru": "King или две кровати"
+          }
+        },
+        {
+          "id": "garden",
+          "name": {
+            "en": "Garden suite",
+            "de": "Garten-Suite",
+            "tr": "Bahçe süiti",
+            "ru": "Сьют с видом на сад"
+          },
+          "size": 42,
+          "pricePerNight": 135,
+          "beds": {
+            "en": "King + lounge",
+            "de": "King + Lounge",
+            "tr": "King + oturma alanı",
+            "ru": "King + гостиная"
+          }
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "kundu-spa",
+      "name": "Demo Spa Resort · Kundu",
+      "area": "Kundu",
+      "stars": 5,
+      "minutesToClinic": 22,
+      "scene": {
+        "sky": "#f1e5d4",
+        "sea": "#c7dddb",
+        "sun": "#e9c48c",
+        "build": "tower"
+      },
+      "features": [
+        "seaView",
+        "roomService",
+        "nurseOnCall",
+        "elevator",
+        "blackout"
+      ],
+      "warnings": [
+        "noSpa",
+        "poolRestriction"
+      ],
+      "desc": {
+        "en": "Large seafront resort with a calm adults-only wing — ideal for companions who want the beach.",
+        "de": "Großes Strandresort mit ruhigem Adults-only-Flügel – ideal für Begleitpersonen, die den Strand genießen möchten.",
+        "tr": "Sakin, yetişkinlere özel kanadı olan büyük bir sahil oteli — denizden keyif almak isteyen refakatçiler için ideal.",
+        "ru": "Большой курорт на берегу моря с тихим корпусом только для взрослых — идеально для сопровождающих, которые хотят на пляж."
+      },
+      "rooms": [
+        {
+          "id": "deluxe",
+          "name": {
+            "en": "Deluxe sea-view room",
+            "de": "Deluxe-Zimmer mit Meerblick",
+            "tr": "Deniz manzaralı deluxe oda",
+            "ru": "Номер делюкс с видом на море"
+          },
+          "size": 38,
+          "pricePerNight": 185,
+          "beds": {
+            "en": "King or twin",
+            "de": "King oder Twin",
+            "tr": "King veya twin",
+            "ru": "King или две кровати"
+          }
+        },
+        {
+          "id": "suite",
+          "name": {
+            "en": "Adults-only suite",
+            "de": "Adults-only-Suite",
+            "tr": "Yetişkinlere özel süit",
+            "ru": "Сьют только для взрослых"
+          },
+          "size": 58,
+          "pricePerNight": 290,
+          "beds": {
+            "en": "King + lounge",
+            "de": "King + Lounge",
+            "tr": "King + oturma alanı",
+            "ru": "King + гостиная"
+          }
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "marina-view",
+      "name": "Demo Boutique · Marina View",
+      "area": "Kaleiçi",
+      "stars": 4,
+      "minutesToClinic": 16,
+      "scene": {
+        "sky": "#f2e4d5",
+        "sea": "#d0e0e2",
+        "sun": "#e2b887",
+        "build": "old"
+      },
+      "features": [
+        "seaView",
+        "quietRoom",
+        "laundry",
+        "blackout"
+      ],
+      "warnings": [
+        "noElevator"
+      ],
+      "desc": {
+        "en": "Small boutique hotel above the old harbour, with breakfast on a terrace overlooking the marina.",
+        "de": "Kleines Boutiquehotel über dem alten Hafen, Frühstück auf der Terrasse mit Blick auf die Marina.",
+        "tr": "Eski limanın üzerinde küçük bir butik otel; marina manzaralı terasta kahvaltı.",
+        "ru": "Небольшой бутик-отель над старой гаванью, завтрак на террасе с видом на марину."
+      },
+      "rooms": [
+        {
+          "id": "cozy",
+          "name": {
+            "en": "Cosy room",
+            "de": "Gemütliches Zimmer",
+            "tr": "Şirin oda",
+            "ru": "Уютный номер"
+          },
+          "size": 22,
+          "pricePerNight": 80,
+          "beds": {
+            "en": "Queen",
+            "de": "Queen",
+            "tr": "Queen",
+            "ru": "Queen"
+          }
+        },
+        {
+          "id": "terrace",
+          "name": {
+            "en": "Terrace room",
+            "de": "Terrassenzimmer",
+            "tr": "Teraslı oda",
+            "ru": "Номер с террасой"
+          },
+          "size": 30,
+          "pricePerNight": 125,
+          "beds": {
+            "en": "King",
+            "de": "King",
+            "tr": "King",
+            "ru": "King"
+          }
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "konyaalti-wellness",
+      "name": "Demo Wellness Hotel · Konyaaltı Park",
+      "area": "Konyaaltı",
+      "stars": 5,
+      "minutesToClinic": 17,
+      "scene": {
+        "sky": "#eee3d2",
+        "sea": "#cfe0dd",
+        "sun": "#e3c08a",
+        "build": "mountain"
+      },
+      "features": [
+        "quietRoom",
+        "roomService",
+        "nurseOnCall",
+        "dietMenu",
+        "accessible",
+        "elevator"
+      ],
+      "warnings": [
+        "noSpa"
+      ],
+      "desc": {
+        "en": "Wellness-focused hotel by the beach park, with a dietitian-designed menu and quiet recovery floors.",
+        "de": "Wellness-orientiertes Hotel am Strandpark, mit einem von Ernährungsberatern gestalteten Menü und ruhigen Erholungsetagen.",
+        "tr": "Sahil parkının yanında, diyetisyen tasarımlı menüsü ve sessiz iyileşme katları olan sağlıklı yaşam odaklı otel.",
+        "ru": "Wellness-отель у пляжного парка, с меню от диетолога и тихими этажами для восстановления."
+      },
+      "rooms": [
+        {
+          "id": "calm",
+          "name": {
+            "en": "Calm room",
+            "de": "Ruhezimmer",
+            "tr": "Sakin oda",
+            "ru": "Тихий номер"
+          },
+          "size": 32,
+          "pricePerNight": 150,
+          "beds": {
+            "en": "King or twin",
+            "de": "King oder Twin",
+            "tr": "King veya twin",
+            "ru": "King или две кровати"
+          }
+        },
+        {
+          "id": "recovery",
+          "name": {
+            "en": "Recovery suite",
+            "de": "Recovery-Suite",
+            "tr": "İyileşme süiti",
+            "ru": "Сьют для восстановления"
+          },
+          "size": 50,
+          "pricePerNight": 240,
+          "beds": {
+            "en": "King + lounge",
+            "de": "King + Lounge",
+            "tr": "King + oturma alanı",
+            "ru": "King + гостиная"
+          }
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "fener-garden",
+      "name": "Demo Apart · Fener Garden",
+      "area": "Fener",
+      "stars": 3,
+      "minutesToClinic": 9,
+      "scene": {
+        "sky": "#ede5da",
+        "sea": "#d6e0e0",
+        "sun": "#d9b98a",
+        "build": "city"
+      },
+      "features": [
+        "walkToClinic",
+        "laundry",
+        "elevator",
+        "accessible"
+      ],
+      "warnings": [],
+      "desc": {
+        "en": "Simple, spacious apartments with a kitchen — good value for longer stays and families.",
+        "de": "Einfache, geräumige Apartments mit Küche – preiswert für längere Aufenthalte und Familien.",
+        "tr": "Mutfaklı, sade ve ferah daireler — uzun konaklamalar ve aileler için uygun fiyatlı.",
+        "ru": "Простые просторные апартаменты с кухней — выгодно для долгого пребывания и семей."
+      },
+      "rooms": [
+        {
+          "id": "apt1",
+          "name": {
+            "en": "One-bedroom apartment",
+            "de": "Apartment mit 1 Schlafzimmer",
+            "tr": "1+1 daire",
+            "ru": "Апартаменты с 1 спальней"
+          },
+          "size": 48,
+          "pricePerNight": 70,
+          "beds": {
+            "en": "Queen + sofa bed",
+            "de": "Queen + Schlafsofa",
+            "tr": "Queen + çekyat",
+            "ru": "Queen + диван-кровать"
+          }
+        },
+        {
+          "id": "apt2",
+          "name": {
+            "en": "Two-bedroom apartment",
+            "de": "Apartment mit 2 Schlafzimmern",
+            "tr": "2+1 daire",
+            "ru": "Апартаменты с 2 спальнями"
+          },
+          "size": 75,
+          "pricePerNight": 105,
+          "beds": {
+            "en": "2 bedrooms",
+            "de": "2 Schlafzimmer",
+            "tr": "2 yatak odası",
+            "ru": "2 спальни"
+          }
+        }
+      ],
+      "demo": true
     }
   ]
 }

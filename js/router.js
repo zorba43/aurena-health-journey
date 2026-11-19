@@ -1,9 +1,9 @@
-// Hash router: #welcome, #treatment, #doctor, #dates, #hotel, #summary.
+// Hash router: #welcome, #treatment, #doctor, #dates, #hotel, #activities, #summary.
 // Browser back/forward work natively through hashchange.
 import { store } from './store.js';
 import { getTreatment, getDoctor, getHotel, getRoom } from './data.js';
 
-export const STEPS = ['treatment', 'doctor', 'dates', 'hotel', 'summary'];
+export const STEPS = ['treatment', 'doctor', 'dates', 'hotel', 'activities', 'summary'];
 export const VIEWS = ['welcome', ...STEPS];
 
 export function isComplete(step, s = store.get()) {
@@ -18,6 +18,7 @@ export function isComplete(step, s = store.get()) {
     }
     case 'dates': return !!(s.dateIn && s.dateOut && s.dateOut > s.dateIn);
     case 'hotel': return !!getRoom(getHotel(s.hotel), s.room);
+    case 'activities': return !!s.activitiesDone; // optional step — complete once passed
     case 'summary': return false;
   }
   return false;

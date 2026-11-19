@@ -12,6 +12,8 @@ const defaults = () => ({
   hotel: null,          // hotel id
   room: null,           // room id
   transfer: true,       // VIP transfer airport ↔ hotel ↔ clinic
+  activities: [],       // optional experience ids
+  activitiesDone: false,
   travellers: { patients: 1, companions: 0 },
   contact: { name: '', email: '', phone: '', country: '', message: '' },
   lastStep: null

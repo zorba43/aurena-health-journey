@@ -42,8 +42,9 @@
 .pp__field { position: relative; padding: 16px 70px 16px 0; border-bottom: 1px solid var(--line); }
 .pp__field:nth-child(odd) { padding-inline-end: 80px; }
 .pp__field:nth-child(even) { padding-inline-start: 20px; border-inline-start: 1px solid var(--line); }
-.pp__field--transfer { grid-column: 1 / -1; border-bottom: 0; }
-.pp__field--transfer.pp__field { padding-inline-start: 0; border-inline-start: 0; }
+.pp__field--transfer, .pp__field--activities { border-bottom: 0; }
+.pp__acts { font-size: 1.1rem; }
+.opt.is-disabled { opacity: .5; cursor: not-allowed; }
 .pp__edit {
   position: absolute; top: 14px; inset-inline-end: 8px; display: inline-flex; align-items: center; gap: 5px;
   font-size: .7rem; font-weight: 600; letter-spacing: .06em; color: var(--gold-deep);

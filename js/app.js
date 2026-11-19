@@ -1,7 +1,7 @@
 // AURENA — application bootstrap: i18n, data, routing, transitions, global UI.
 import { store, flags } from './store.js';
 import { initI18n, setLang, t, lang, LANG_NAMES, L } from './i18n.js';
-import { loadData, getTreatment, getSub, getDoctor, getHotel, getRoom, nights } from './data.js';
+import { loadData, getTreatment, getSub, getDoctor, getHotel, getRoom, nights, getActivity } from './data.js';
 import { STEPS, currentView, canEnter, firstIncomplete, go, nextStep, prevStep, isComplete } from './router.js';
 import { mountJourneyMap, updateJourneyMap } from './components/journeyMap.js';
 import { openModal } from './components/modal.js';
@@ -11,10 +11,11 @@ import * as treatmentStep from './steps/treatment.js';
 import * as doctorStep from './steps/doctor.js';
 import * as datesStep from './steps/dates.js';
 import * as hotelStep from './steps/hotel.js';
+import * as activitiesStep from './steps/activities.js';
 import * as summaryStep from './steps/summary.js';
 
 const cfg = window.AURENA_CONFIG;
-const MODULES = { treatment: treatmentStep, doctor: doctorStep, dates: datesStep, hotel: hotelStep, summary: summaryStep };
+const MODULES = { treatment: treatmentStep, doctor: doctorStep, dates: datesStep, hotel: hotelStep, activities: activitiesStep, summary: summaryStep };
 const stage = document.getElementById('stage');
 let active = null; // { view, el, api }
 
@@ -157,6 +158,8 @@ export function whatsappSummary() {
   if (h) lines.push(`• ${t('map.hotel')}: ${h.name}${r ? ' — ' + L(r.name) : ''}`);
   if (s.treatment) lines.push(`• ${t('dates.travellers')}: ${s.travellers.patients} + ${s.travellers.companions}`);
   if (s.treatment) lines.push(`• ${t('hotel.transfer')}: ${s.transfer ? t('common.yes') : t('common.no')}`);
+  const acts = (s.activities || []).map(getActivity).filter(Boolean);
+  if (acts.length) lines.push(`• ${t('map.activities')}: ${acts.map((a) => L(a.name)).join(', ')}`);
   return lines.join('\n');
 }
 
