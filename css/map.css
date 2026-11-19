@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Journey map — airport → clinic route (sticky under the header)
+   ========================================================================== */
+.jmap {
+  position: sticky; top: var(--header-h); z-index: 40;
+  margin-top: var(--header-h);
+  background: color-mix(in srgb, var(--ivory) 82%, transparent);
+  backdrop-filter: blur(14px) saturate(1.15);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  border-bottom: 1px solid var(--line);
+  transition: opacity var(--t-med);
+}
+body[data-view="welcome"] .jmap { display: none; }
+
+.jmap__scroller {
+  max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter);
+  overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
+}
+.jmap__scroller::-webkit-scrollbar { display: none; }
+
+.jmap__track {
+  position: relative; height: 44px; margin: 12px 0 48px; min-width: 620px;
+}
+.jmap__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.jmap__route { fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .55; }
+.jmap__trail { fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linecap: round; }
+
+.jmap__end {
+  position: absolute; transform: translate(-50%, -50%);
+  display: grid; justify-items: center; gap: 2px; color: var(--ink-3);
+}
+.jmap__end svg { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--paper); border: 1px solid var(--line-2); }
+.jmap__end small { position: absolute; top: 30px; font-family: var(--f-display); font-size: .6rem; letter-spacing: .18em; white-space: nowrap; }
+.jmap__end--finish svg { color: var(--gold-deep); }
+
+.jmap__plane {
+  position: absolute; z-index: 3; width: 30px; height: 30px; margin: -36px 0 0 -15px;
+  display: grid; place-items: center; color: var(--gold-deep);
+  filter: drop-shadow(0 3px 4px rgba(90, 64, 24, .3));
+  pointer-events: none;
+}
+.jmap__plane svg { transform: rotate(var(--angle, 90deg)); transition: transform .2s linear; }
+
+.jmap__stops { position: absolute; inset: 0; }
+.jstop { position: absolute; top: var(--y); transform: translate(-50%, -50%); z-index: 2; }
+.jstop__btn {
+  display: grid; justify-items: center; position: relative; color: var(--ink-3);
+}
+.jstop__btn:disabled { cursor: default; }
+.jstop__dot {
+  position: relative; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--paper); border: 1.5px solid var(--line-2);
+  font-size: .7rem; font-weight: 700; color: var(--ink-3);
+  transition: background var(--t-med), border-color var(--t-med), transform var(--t-med) var(--ease), box-shadow var(--t-med);
+}
+.jstop__check { display: none; }
+.jstop__label {
+  position: absolute; top: 32px; white-space: nowrap;
+  font-family: var(--f-display); font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3);
+}
+.jstop__value {
+  position: absolute; top: 50px; max-width: 150px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-size: .7rem; color: var(--ink-2); font-weight: 500;
+}
+
+/* States */
+.jstop.is-done .jstop__dot { background: var(--gold); border-color: var(--gold); color: #fff; }
+.jstop.is-done .jstop__num { display: none; }
+.jstop.is-done .jstop__check { display: block; }
+.jstop.is-done .jstop__btn:hover .jstop__dot { transform: scale(1.12); box-shadow: 0 0 0 6px rgba(176, 138, 78, .15); }
+.jstop.is-done .jstop__btn:hover .jstop__label { color: var(--gold-deep); }
+.jstop.is-active .jstop__dot {
+  background: var(--ink); border-color: var(--ink); color: var(--ivory); transform: scale(1.15);
+  box-shadow: 0 0 0 6px rgba(176, 138, 78, .18), 0 0 0 1px var(--gold);
+}
+.jstop.is-active .jstop__label { color: var(--ink); font-weight: 600; }
+.jstop.is-locked { opacity: .55; }
+.jstop:not(.is-active):not(.is-locked) .jstop__btn { cursor: pointer; }
+
+@media (max-width: 720px) {
+  .jmap__track { margin: 10px 0 40px; min-width: 560px; }
+  .jstop__value { max-width: 100px; top: 47px; font-size: .64rem; }
+  .jstop__label { font-size: .6rem; }
+}

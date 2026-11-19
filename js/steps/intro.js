@@ -29,7 +29,8 @@ function prepareCoast() {
 export function playIntro({ force = false } = {}) {
   const intro = $('#intro');
   const seen = flags.get('introSeen') === '1';
-  if (!window.gsap || reducedMotion() || (seen && !force)) {
+  const record = new URLSearchParams(location.search).has('record');
+  if (!record && (!window.gsap || reducedMotion() || (seen && !force))) {
     flags.set('introSeen', '1');
     startBreathing();
     return;
@@ -66,6 +67,13 @@ export function playIntro({ force = false } = {}) {
     .to('.intro__lead', { autoAlpha: 1, y: 0, duration: .8 }, 3.3)
     .to('.intro__cta', { autoAlpha: 1, y: 0, duration: .8 }, 3.5)
     .to('.trust-strip li', { autoAlpha: 1, y: 0, duration: .7, stagger: .08 }, 3.7);
+
+  // ?record — paused, externally seekable timeline for rendering the intro to video.
+  if (new URLSearchParams(location.search).has('record')) {
+    document.body.classList.add('is-record');
+    tl.pause(0);
+    window.__introTL = tl;
+  }
 
   const skip = $('#intro-skip');
   const onSkip = () => tl.progress(1);

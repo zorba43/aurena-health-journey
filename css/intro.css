@@ -86,3 +86,6 @@ body:not([data-view="welcome"]) .intro { display: none; }
 }
 .intro__skip:hover { border-color: var(--gold); color: var(--gold-deep); }
 .intro:not(.intro--play) .intro__skip { display: none; }
+
+/* Video recording mode (?record) */
+.is-record .intro__skip, .is-record .cookie, .is-record .wa-fab, .is-record .toast { display: none !important; }
