@@ -1,5 +1,7 @@
 {
-  "a11y": { "skipToContent": "Skip to content" },
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
   "common": {
     "back": "Back",
     "continue": "Continue",
@@ -142,7 +144,9 @@
     "laundry": "Laundry service",
     "seaView": "Sea view",
     "poolRestriction": "Pool & sea: wait for your surgeon's approval after surgery",
-    "noSpa": "Hammam & sauna not suitable during early recovery"
+    "noSpa": "Hammam & sauna not suitable during early recovery",
+    "noElevator": "Historic building: stairs only, no elevator",
+    "distance": "Longer drive to the clinic — VIP transfer recommended"
   },
   "summary": {
     "title": "Your <em>treatment passport</em>",
@@ -156,7 +160,11 @@
     "estimate": "Estimated package",
     "estimateNote": "The final price is confirmed after your free online pre-consultation.",
     "estimateHidden": "Some items are priced only after the consultation and are not included.",
-    "part": { "treatment": "Treatment", "hotel": "Hotel", "transfer": "VIP transfer" },
+    "part": {
+      "treatment": "Treatment",
+      "hotel": "Hotel",
+      "transfer": "VIP transfer"
+    },
     "included": "Included",
     "requestTitle": "Request your free pre-consultation",
     "requestLead": "Send your passport to a patient coordinator. You will receive a reply within one working day.",
@@ -188,7 +196,18 @@
     "editHotel": "Edit hotel",
     "companionsShort": "{n} {n|companion|companions}",
     "patientsShort": "{n} {n|patient|patients}",
-    "countries": ["United Kingdom", "Germany", "Austria", "Switzerland", "Netherlands", "Ireland", "Belgium", "France", "Türkiye", "Other"],
+    "countries": [
+      "United Kingdom",
+      "Germany",
+      "Austria",
+      "Switzerland",
+      "Netherlands",
+      "Ireland",
+      "Belgium",
+      "France",
+      "Türkiye",
+      "Other"
+    ],
     "chooseCountry": "Select…",
     "noFiles": "No files selected",
     "filesSelected": "{n} {n|file|files} selected"

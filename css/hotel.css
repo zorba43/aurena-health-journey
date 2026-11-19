@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Hotel step
+   ========================================================================== */
+.stay-badge {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: fit-content; margin: 0 auto 14px;
+  padding: 10px 18px; border-radius: var(--r-pill); background: var(--paper); border: 1px solid var(--line); box-shadow: var(--sh-1);
+  font-size: var(--fs-sm); color: var(--ink-3);
+}
+.stay-badge svg { color: var(--gold); }
+.stay-badge b { color: var(--ink); }
+
+.carousel--hotel .swiper-slide { width: clamp(290px, 31vw, 400px); }
+.hcard { overflow: hidden; }
+.hcard__art { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
+.hscene { width: 100%; height: 100%; transform: scale(1.04) translate(calc(var(--px) * -8px), calc(var(--py) * -6px)); transition: transform .3s ease-out; }
+.hscene__build { fill: color-mix(in srgb, var(--gold) 26%, var(--paper)); stroke: var(--gold-deep); stroke-width: 1; stroke-opacity: .5; }
+.hscene__build .win { fill: var(--gold); stroke: none; opacity: .45; }
+.hscene__build .line { fill: none; }
+.hscene__build .mnt { fill: color-mix(in srgb, var(--sage) 22%, var(--paper)); stroke: none; }
+.hscene__build .tree { fill: color-mix(in srgb, var(--sage) 45%, var(--paper)); stroke: none; }
+.hscene__wave { fill: none; stroke: #fff; stroke-width: 1.2; opacity: .8; }
+.hcard__demo { position: absolute; top: 12px; inset-inline-start: 12px; }
+.hcard__dist {
+  position: absolute; bottom: 10px; inset-inline-start: 12px; display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 10px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--paper) 88%, transparent);
+  font-size: var(--fs-xs); font-weight: 600; color: var(--ink-2); backdrop-filter: blur(4px);
+}
+.hcard__dist svg { color: var(--gold-deep); }
+.hcard__top { display: flex; align-items: center; justify-content: space-between; }
+.stars { display: inline-flex; gap: 2px; color: var(--gold); }
+.hcard__area { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .06em; }
+.hcard__feats { display: flex; flex-wrap: wrap; gap: 6px; }
+.hcard__feats li { display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: var(--r-pill); background: var(--sage-pale); color: var(--ink-2); font-size: .72rem; font-weight: 500; }
+.hcard__feats svg { color: var(--sage); }
+.hcard__warn { display: flex; gap: 6px; align-items: flex-start; font-size: .74rem; color: var(--warn); line-height: 1.4; }
+.hcard__warn svg { flex: none; margin-top: 2px; }
+.hcard__from { font-size: var(--fs-xs); color: var(--ink-3); }
+.hcard__from b { font-family: var(--f-serif); font-size: 1.3rem; color: var(--ink); }
+
+/* In-card room drawer */
+.hcard__rooms {
+  position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; gap: 6px;
+  padding: 20px; background: var(--paper); overflow: auto;
+  transform: translateY(100%); visibility: hidden;
+}
+.hcard.is-rooms .hcard__rooms { transform: none; visibility: visible; }
+.hcard__rooms-head { display: flex; justify-content: space-between; align-items: center; }
+.hcard__rooms-head .side__h { margin: 0; }
+.hcard__rooms-close { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--cream); }
+.hcard__rooms-name { font-family: var(--f-serif); font-size: 1.3rem; margin-bottom: 6px; }
+.rooms { display: grid; gap: 10px; }
+.room {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center;
+  padding: 14px; border-radius: var(--r-md); border: 1px solid var(--line-2); background: var(--ivory);
+  transition: border-color var(--t-fast), box-shadow var(--t-med);
+}
+.room.is-on { border-color: var(--gold); box-shadow: var(--sh-gold); background: color-mix(in srgb, var(--gold-pale) 35%, var(--paper)); }
+.room__name { font-weight: 600; }
+.room__meta { font-size: var(--fs-xs); color: var(--ink-3); }
+.room__price { text-align: end; }
+.room__price b { font-family: var(--f-serif); font-size: 1.2rem; }
+.room__price small { font-size: .7rem; color: var(--ink-3); }
+.room__total { font-size: .7rem; color: var(--ink-3); }
+.room .btn { grid-column: 1 / -1; }
+
+/* Transfer */
+.transfer { max-width: 760px; margin: 22px auto 0; align-items: center; }
+.transfer__icon { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--cream); color: var(--gold-deep); flex: none; }
+.transfer__text { flex: 1; }
+.transfer__price { font-weight: 600; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
+@media (max-width: 600px) { .transfer { flex-wrap: wrap; } .transfer__price { order: 3; } }

@@ -1,1 +1,127 @@
-{"demo":true,"hotels":[]}
+{
+  "_note": "DEMO partner hotels — names, prices and features are placeholders. Replace with real partner hotels and confirmed rates.",
+  "demo": true,
+  "hotels": [
+    {
+      "id": "lara-shore",
+      "demo": true,
+      "name": "Demo Hotel · Lara Shore",
+      "area": "Lara",
+      "stars": 5,
+      "minutesToClinic": 12,
+      "scene": { "sky": "#f3e6d3", "sea": "#cfe0dc", "sun": "#e9c88f", "build": "tower" },
+      "features": ["quietRoom", "roomService", "nurseOnCall", "seaView", "elevator"],
+      "warnings": ["poolRestriction"],
+      "desc": {
+        "en": "Beachfront resort with a quiet recovery wing and direct transfers to the clinic.",
+        "de": "Strandresort mit ruhigem Erholungsflügel und direktem Transfer zur Klinik.",
+        "tr": "Sessiz bir iyileşme kanadı ve kliniğe doğrudan transferi olan sahil oteli."
+      },
+      "rooms": [
+        { "id": "deluxe", "name": { "en": "Deluxe room", "de": "Deluxe-Zimmer", "tr": "Deluxe oda" }, "size": 34, "pricePerNight": 145, "beds": { "en": "King or twin", "de": "King oder Twin", "tr": "King veya twin" } },
+        { "id": "recovery", "name": { "en": "Recovery suite", "de": "Recovery-Suite", "tr": "İyileşme süiti" }, "size": 52, "pricePerNight": 230, "beds": { "en": "King + lounge", "de": "King + Lounge", "tr": "King + oturma alanı" } },
+        { "id": "family", "name": { "en": "Family room", "de": "Familienzimmer", "tr": "Aile odası" }, "size": 60, "pricePerNight": 260, "beds": { "en": "King + 2 singles", "de": "King + 2 Einzelbetten", "tr": "King + 2 tek kişilik" } }
+      ]
+    },
+    {
+      "id": "kaleici-house",
+      "demo": true,
+      "name": "Demo Boutique · Kaleiçi House",
+      "area": "Kaleiçi",
+      "stars": 4,
+      "minutesToClinic": 15,
+      "scene": { "sky": "#f1e3d6", "sea": "#d9e2e0", "sun": "#e4b98a", "build": "old" },
+      "features": ["quietRoom", "blackout", "dietMenu", "laundry"],
+      "warnings": ["noElevator"],
+      "desc": {
+        "en": "Restored stone mansion in the old town — calm courtyard, personal service.",
+        "de": "Restauriertes Steinhaus in der Altstadt – ruhiger Innenhof, persönlicher Service.",
+        "tr": "Eski şehirde restore edilmiş taş konak — sakin avlu, kişisel hizmet."
+      },
+      "rooms": [
+        { "id": "classic", "name": { "en": "Classic room", "de": "Klassikzimmer", "tr": "Klasik oda" }, "size": 26, "pricePerNight": 95, "beds": { "en": "Queen", "de": "Queen", "tr": "Queen" } },
+        { "id": "courtyard", "name": { "en": "Courtyard suite", "de": "Innenhof-Suite", "tr": "Avlu süiti" }, "size": 40, "pricePerNight": 150, "beds": { "en": "King", "de": "King", "tr": "King" } }
+      ]
+    },
+    {
+      "id": "clinic-residence",
+      "demo": true,
+      "name": "Demo Residence · Clinic Quarter",
+      "area": "Muratpaşa",
+      "stars": 4,
+      "minutesToClinic": 4,
+      "scene": { "sky": "#eee6db", "sea": "#dde6e3", "sun": "#dcc093", "build": "modern" },
+      "features": ["walkToClinic", "nurseOnCall", "roomService", "accessible", "elevator", "dietMenu"],
+      "warnings": [],
+      "desc": {
+        "en": "Medical residence a short walk from the clinic, designed around post-operative comfort.",
+        "de": "Medizinische Residenz nur wenige Gehminuten von der Klinik, ganz auf postoperativen Komfort ausgelegt.",
+        "tr": "Kliniğe birkaç dakika yürüme mesafesinde, ameliyat sonrası konfor için tasarlanmış rezidans."
+      },
+      "rooms": [
+        { "id": "studio", "name": { "en": "Studio", "de": "Studio", "tr": "Stüdyo" }, "size": 30, "pricePerNight": 85, "beds": { "en": "Queen + kitchenette", "de": "Queen + Kochnische", "tr": "Queen + mini mutfak" } },
+        { "id": "onebed", "name": { "en": "One-bedroom apartment", "de": "Apartment mit 1 Schlafzimmer", "tr": "1+1 daire" }, "size": 55, "pricePerNight": 135, "beds": { "en": "King + sofa bed", "de": "King + Schlafsofa", "tr": "King + çekyat" } }
+      ]
+    },
+    {
+      "id": "konyaalti-bay",
+      "demo": true,
+      "name": "Demo Hotel · Konyaaltı Bay",
+      "area": "Konyaaltı",
+      "stars": 5,
+      "minutesToClinic": 18,
+      "scene": { "sky": "#efe2d0", "sea": "#c9dcdc", "sun": "#e6c287", "build": "mountain" },
+      "features": ["seaView", "roomService", "quietRoom", "elevator", "blackout"],
+      "warnings": ["poolRestriction", "noSpa"],
+      "desc": {
+        "en": "Panoramic sea and mountain views on the western bay, with quiet high-floor rooms.",
+        "de": "Panoramablick auf Meer und Berge an der Westbucht, ruhige Zimmer in den oberen Etagen.",
+        "tr": "Batı koyunda deniz ve dağ manzarası; üst katlarda sessiz odalar."
+      },
+      "rooms": [
+        { "id": "seaview", "name": { "en": "Sea-view room", "de": "Zimmer mit Meerblick", "tr": "Deniz manzaralı oda" }, "size": 32, "pricePerNight": 160, "beds": { "en": "King or twin", "de": "King oder Twin", "tr": "King veya twin" } },
+        { "id": "junior", "name": { "en": "Junior suite", "de": "Junior-Suite", "tr": "Junior süit" }, "size": 45, "pricePerNight": 210, "beds": { "en": "King + lounge", "de": "King + Lounge", "tr": "King + oturma alanı" } }
+      ]
+    },
+    {
+      "id": "belek-gardens",
+      "demo": true,
+      "name": "Demo Resort · Belek Gardens",
+      "area": "Belek",
+      "stars": 5,
+      "minutesToClinic": 35,
+      "scene": { "sky": "#f2e8d8", "sea": "#d4e3d6", "sun": "#e8cd99", "build": "villa" },
+      "features": ["quietRoom", "roomService", "dietMenu", "accessible"],
+      "warnings": ["poolRestriction", "distance"],
+      "desc": {
+        "en": "Garden villas among pine trees for a slower, resort-style recovery.",
+        "de": "Gartenvillen zwischen Pinien für eine ruhigere Erholung im Resort-Stil.",
+        "tr": "Çam ağaçları arasında bahçe villaları; daha yavaş, tatil tarzı bir iyileşme için."
+      },
+      "rooms": [
+        { "id": "garden", "name": { "en": "Garden room", "de": "Gartenzimmer", "tr": "Bahçe odası" }, "size": 38, "pricePerNight": 175, "beds": { "en": "King", "de": "King", "tr": "King" } },
+        { "id": "villa", "name": { "en": "Private villa", "de": "Private Villa", "tr": "Özel villa" }, "size": 90, "pricePerNight": 390, "beds": { "en": "2 bedrooms", "de": "2 Schlafzimmer", "tr": "2 yatak odası" } }
+      ]
+    },
+    {
+      "id": "city-suites",
+      "demo": true,
+      "name": "Demo Suites · City Centre",
+      "area": "Merkez",
+      "stars": 4,
+      "minutesToClinic": 8,
+      "scene": { "sky": "#ece4d9", "sea": "#d8dfe2", "sun": "#d8b98a", "build": "city" },
+      "features": ["roomService", "elevator", "laundry", "blackout", "accessible"],
+      "warnings": [],
+      "desc": {
+        "en": "Practical, modern suites close to shopping streets and the clinic.",
+        "de": "Praktische, moderne Suiten nahe Einkaufsstraßen und Klinik.",
+        "tr": "Alışveriş caddelerine ve kliniğe yakın, pratik ve modern süitler."
+      },
+      "rooms": [
+        { "id": "suite", "name": { "en": "City suite", "de": "City-Suite", "tr": "Şehir süiti" }, "size": 36, "pricePerNight": 110, "beds": { "en": "King", "de": "King", "tr": "King" } },
+        { "id": "twin", "name": { "en": "Twin suite", "de": "Twin-Suite", "tr": "Twin süit" }, "size": 40, "pricePerNight": 120, "beds": { "en": "2 singles", "de": "2 Einzelbetten", "tr": "2 tek kişilik" } }
+      ]
+    }
+  ]
+}

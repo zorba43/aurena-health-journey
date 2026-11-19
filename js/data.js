@@ -1,6 +1,6 @@
 // Content loader — every piece of content comes from /data/*.json.
 import { store } from './store.js';
-import { diffDays } from './utils.js';
+import { diffDays, addDays } from './utils.js';
 
 export const db = { treatments: [], doctors: [], hotels: [] };
 
@@ -47,4 +47,27 @@ export function estimate(s = store.get()) {
   if (!parts.length) return null;
   const low = parts.reduce((a, p) => a + p.amount, 0);
   return { low, high: Math.round((low * cfg.estimateSpread) / 50) * 50, parts, hidden: parts.some((p) => !p.shown) };
+}
+
+/** Treatment timeline milestones for the chosen dates: [{ key, date }]. */
+export function timeline(s = store.get()) {
+  const t = getTreatment(s.treatment?.id);
+  if (!t || !s.dateIn || !s.dateOut) return [];
+  const n = nights(s);
+  const op = Math.min(t.operationDay ?? 1, Math.max(0, n - 1));
+  const items = [
+    { key: 'arrival', day: 0 },
+    { key: 'consultation', day: Math.min(1, n) },
+    { key: 'operation', day: op },
+    { key: 'checkup', day: Math.max(op, n - 1) },
+    { key: 'departure', day: n }
+  ];
+  return items.map((x) => ({ ...x, date: addDays(s.dateIn, x.day) }));
+}
+
+/** Whether the current selection is a two-visit plan (sub-level flag overrides treatment). */
+export function isTwoVisit(s = store.get()) {
+  const t = getTreatment(s.treatment?.id);
+  const sub = getSub(t, s.treatment?.sub);
+  return !!(sub && 'twoVisits' in sub ? sub.twoVisits : t?.twoVisits);
 }
