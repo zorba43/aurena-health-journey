@@ -125,7 +125,7 @@ export function render(ctx) {
   const el = stepShell({
     step: 'doctor',
     title: t('doctor.title'),
-    lead: t('doctor.lead', { treatment: L(tr.name).toLowerCase() }),
+    lead: t('doctor.lead', { treatment: L(tr.name) }),
     body: `<p class="demo-banner">${icon('i-info', 16)}<span>${t('doctor.demoBanner')}</span><em class="demo-tag">DEMO</em></p>
            ${carouselMarkup(list.map((d, i) => card(d, i, s.doctor)).join(''), 'carousel--doctor')}`
   });

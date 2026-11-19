@@ -33,7 +33,7 @@
   --tint: #f3eadf;
 
   /* Typography */
-  --f-display: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --f-display: 'Cinzel', 'Cormorant SC', 'Trajan Pro', Georgia, serif;
   --f-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
   --f-sans: 'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 

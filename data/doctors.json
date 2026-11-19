@@ -14,7 +14,8 @@
       "specialty": {
         "en": "Prosthodontist",
         "de": "Prothetiker",
-        "tr": "Protetik Diş Tedavisi Uzmanı"
+        "tr": "Protetik Diş Tedavisi Uzmanı",
+        "ru": "Стоматолог-ортопед"
       },
       "years": 14,
       "languages": [
@@ -38,7 +39,8 @@
       "bio": {
         "en": "Demo profile D-01. Prosthodontist with 14 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-01. Prothetiker mit 14 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-01. 14 yıllık klinik deneyime sahip Protetik Diş Tedavisi Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-01. 14 yıllık klinik deneyime sahip Protetik Diş Tedavisi Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-01. Стоматолог-ортопед, клинический опыт 14 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -53,7 +55,8 @@
       "specialty": {
         "en": "Oral & Maxillofacial Surgeon",
         "de": "Mund-, Kiefer- und Gesichtschirurg",
-        "tr": "Ağız, Diş ve Çene Cerrahı"
+        "tr": "Ağız, Diş ve Çene Cerrahı",
+        "ru": "Челюстно-лицевой хирург"
       },
       "years": 21,
       "languages": [
@@ -75,7 +78,8 @@
       "bio": {
         "en": "Demo profile D-02. Oral & Maxillofacial Surgeon with 21 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-02. Mund-, Kiefer- und Gesichtschirurg mit 21 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-02. 21 yıllık klinik deneyime sahip Ağız, Diş ve Çene Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-02. 21 yıllık klinik deneyime sahip Ağız, Diş ve Çene Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-02. Челюстно-лицевой хирург, клинический опыт 21 год. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -90,7 +94,8 @@
       "specialty": {
         "en": "Aesthetic Dentist",
         "de": "Ästhetischer Zahnarzt",
-        "tr": "Estetik Diş Hekimi"
+        "tr": "Estetik Diş Hekimi",
+        "ru": "Эстетический стоматолог"
       },
       "years": 9,
       "languages": [
@@ -114,7 +119,8 @@
       "bio": {
         "en": "Demo profile D-03. Aesthetic Dentist with 9 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-03. Ästhetischer Zahnarzt mit 9 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-03. 9 yıllık klinik deneyime sahip Estetik Diş Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-03. 9 yıllık klinik deneyime sahip Estetik Diş Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-03. Эстетический стоматолог, клинический опыт 9 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -129,7 +135,8 @@
       "specialty": {
         "en": "Plastic, Reconstructive & Aesthetic Surgeon",
         "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah"
+        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
+        "ru": "Пластический, реконструктивный и эстетический хирург"
       },
       "years": 17,
       "languages": [
@@ -153,7 +160,8 @@
       "bio": {
         "en": "Demo profile D-04. Plastic, Reconstructive & Aesthetic Surgeon with 17 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-04. Facharzt für Plastische und Ästhetische Chirurgie mit 17 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-04. 17 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-04. 17 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-04. Пластический, реконструктивный и эстетический хирург, клинический опыт 17 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -168,7 +176,8 @@
       "specialty": {
         "en": "Dermatologist",
         "de": "Dermatologe",
-        "tr": "Dermatoloji Uzmanı"
+        "tr": "Dermatoloji Uzmanı",
+        "ru": "Дерматолог"
       },
       "years": 12,
       "languages": [
@@ -192,7 +201,8 @@
       "bio": {
         "en": "Demo profile D-05. Dermatologist with 12 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-05. Dermatologe mit 12 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-05. 12 yıllık klinik deneyime sahip Dermatoloji Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-05. 12 yıllık klinik deneyime sahip Dermatoloji Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-05. Дерматолог, клинический опыт 12 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -207,7 +217,8 @@
       "specialty": {
         "en": "Hair Restoration Physician",
         "de": "Arzt für Haarrestauration",
-        "tr": "Saç Restorasyonu Hekimi"
+        "tr": "Saç Restorasyonu Hekimi",
+        "ru": "Врач по восстановлению волос"
       },
       "years": 25,
       "languages": [
@@ -231,7 +242,8 @@
       "bio": {
         "en": "Demo profile D-06. Hair Restoration Physician with 25 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-06. Arzt für Haarrestauration mit 25 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-06. 25 yıllık klinik deneyime sahip Saç Restorasyonu Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-06. 25 yıllık klinik deneyime sahip Saç Restorasyonu Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-06. Врач по восстановлению волос, клинический опыт 25 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -246,7 +258,8 @@
       "specialty": {
         "en": "Plastic, Reconstructive & Aesthetic Surgeon",
         "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah"
+        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
+        "ru": "Пластический, реконструктивный и эстетический хирург"
       },
       "years": 11,
       "languages": [
@@ -270,7 +283,8 @@
       "bio": {
         "en": "Demo profile D-07. Plastic, Reconstructive & Aesthetic Surgeon with 11 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-07. Facharzt für Plastische und Ästhetische Chirurgie mit 11 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-07. 11 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-07. 11 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-07. Пластический, реконструктивный и эстетический хирург, клинический опыт 11 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -285,7 +299,8 @@
       "specialty": {
         "en": "Plastic, Reconstructive & Aesthetic Surgeon",
         "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah"
+        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
+        "ru": "Пластический, реконструктивный и эстетический хирург"
       },
       "years": 19,
       "languages": [
@@ -308,7 +323,8 @@
       "bio": {
         "en": "Demo profile D-08. Plastic, Reconstructive & Aesthetic Surgeon with 19 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-08. Facharzt für Plastische und Ästhetische Chirurgie mit 19 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-08. 19 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-08. 19 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-08. Пластический, реконструктивный и эстетический хирург, клинический опыт 19 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -323,7 +339,8 @@
       "specialty": {
         "en": "Plastic, Reconstructive & Aesthetic Surgeon",
         "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah"
+        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
+        "ru": "Пластический, реконструктивный и эстетический хирург"
       },
       "years": 8,
       "languages": [
@@ -346,7 +363,8 @@
       "bio": {
         "en": "Demo profile D-09. Plastic, Reconstructive & Aesthetic Surgeon with 8 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-09. Facharzt für Plastische und Ästhetische Chirurgie mit 8 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-09. 8 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-09. 8 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-09. Пластический, реконструктивный и эстетический хирург, клинический опыт 8 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -361,7 +379,8 @@
       "specialty": {
         "en": "ENT & Facial Plastic Surgeon",
         "de": "HNO-Arzt und Gesichtschirurg",
-        "tr": "KBB ve Yüz Plastik Cerrahı"
+        "tr": "KBB ve Yüz Plastik Cerrahı",
+        "ru": "ЛОР-хирург и пластический хирург лица"
       },
       "years": 16,
       "languages": [
@@ -385,7 +404,8 @@
       "bio": {
         "en": "Demo profile D-10. ENT & Facial Plastic Surgeon with 16 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-10. HNO-Arzt und Gesichtschirurg mit 16 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-10. 16 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-10. 16 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-10. ЛОР-хирург и пластический хирург лица, клинический опыт 16 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -400,7 +420,8 @@
       "specialty": {
         "en": "ENT & Facial Plastic Surgeon",
         "de": "HNO-Arzt und Gesichtschirurg",
-        "tr": "KBB ve Yüz Plastik Cerrahı"
+        "tr": "KBB ve Yüz Plastik Cerrahı",
+        "ru": "ЛОР-хирург и пластический хирург лица"
       },
       "years": 23,
       "languages": [
@@ -424,7 +445,8 @@
       "bio": {
         "en": "Demo profile D-11. ENT & Facial Plastic Surgeon with 23 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-11. HNO-Arzt und Gesichtschirurg mit 23 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-11. 23 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-11. 23 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-11. ЛОР-хирург и пластический хирург лица, клинический опыт 23 года. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -439,7 +461,8 @@
       "specialty": {
         "en": "Plastic, Reconstructive & Aesthetic Surgeon",
         "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah"
+        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
+        "ru": "Пластический, реконструктивный и эстетический хирург"
       },
       "years": 10,
       "languages": [
@@ -462,7 +485,8 @@
       "bio": {
         "en": "Demo profile D-12. Plastic, Reconstructive & Aesthetic Surgeon with 10 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-12. Facharzt für Plastische und Ästhetische Chirurgie mit 10 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-12. 10 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-12. 10 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-12. Пластический, реконструктивный и эстетический хирург, клинический опыт 10 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -477,7 +501,8 @@
       "specialty": {
         "en": "Ophthalmologist — Refractive Surgery",
         "de": "Augenarzt – Refraktive Chirurgie",
-        "tr": "Göz Hastalıkları Uzmanı — Refraktif Cerrahi"
+        "tr": "Göz Hastalıkları Uzmanı — Refraktif Cerrahi",
+        "ru": "Офтальмолог — рефракционная хирургия"
       },
       "years": 13,
       "languages": [
@@ -501,7 +526,8 @@
       "bio": {
         "en": "Demo profile D-13. Ophthalmologist — Refractive Surgery with 13 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-13. Augenarzt – Refraktive Chirurgie mit 13 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-13. 13 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Refraktif Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-13. 13 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Refraktif Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-13. Офтальмолог — рефракционная хирургия, клинический опыт 13 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -516,7 +542,8 @@
       "specialty": {
         "en": "Ophthalmologist — Cornea",
         "de": "Augenarzt – Hornhaut",
-        "tr": "Göz Hastalıkları Uzmanı — Kornea"
+        "tr": "Göz Hastalıkları Uzmanı — Kornea",
+        "ru": "Офтальмолог — роговица"
       },
       "years": 20,
       "languages": [
@@ -539,7 +566,8 @@
       "bio": {
         "en": "Demo profile D-14. Ophthalmologist — Cornea with 20 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-14. Augenarzt – Hornhaut mit 20 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-14. 20 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Kornea. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-14. 20 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Kornea. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-14. Офтальмолог — роговица, клинический опыт 20 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -554,7 +582,8 @@
       "specialty": {
         "en": "Ophthalmologist — Cataract & Lens",
         "de": "Augenarzt – Katarakt & Linse",
-        "tr": "Göz Hastalıkları Uzmanı — Katarakt ve Mercek"
+        "tr": "Göz Hastalıkları Uzmanı — Katarakt ve Mercek",
+        "ru": "Офтальмолог — катаракта и хрусталик"
       },
       "years": 7,
       "languages": [
@@ -577,7 +606,8 @@
       "bio": {
         "en": "Demo profile D-15. Ophthalmologist — Cataract & Lens with 7 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-15. Augenarzt – Katarakt & Linse mit 7 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-15. 7 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Katarakt ve Mercek. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-15. 7 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Katarakt ve Mercek. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-15. Офтальмолог — катаракта и хрусталик, клинический опыт 7 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -592,7 +622,8 @@
       "specialty": {
         "en": "General Surgeon — Bariatric & Metabolic",
         "de": "Allgemeinchirurg – Adipositas & Metabolik",
-        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi"
+        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi",
+        "ru": "Общий хирург — бариатрическая и метаболическая хирургия"
       },
       "years": 18,
       "languages": [
@@ -616,7 +647,8 @@
       "bio": {
         "en": "Demo profile D-16. General Surgeon — Bariatric & Metabolic with 18 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-16. Allgemeinchirurg – Adipositas & Metabolik mit 18 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-16. 18 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-16. 18 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-16. Общий хирург — бариатрическая и метаболическая хирургия, клинический опыт 18 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -631,7 +663,8 @@
       "specialty": {
         "en": "General Surgeon — Bariatric & Metabolic",
         "de": "Allgemeinchirurg – Adipositas & Metabolik",
-        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi"
+        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi",
+        "ru": "Общий хирург — бариатрическая и метаболическая хирургия"
       },
       "years": 15,
       "languages": [
@@ -654,7 +687,8 @@
       "bio": {
         "en": "Demo profile D-17. General Surgeon — Bariatric & Metabolic with 15 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-17. Allgemeinchirurg – Adipositas & Metabolik mit 15 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-17. 15 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-17. 15 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-17. Общий хирург — бариатрическая и метаболическая хирургия, клинический опыт 15 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     },
     {
@@ -669,7 +703,8 @@
       "specialty": {
         "en": "Gastroenterologist — Endoscopy",
         "de": "Gastroenterologe – Endoskopie",
-        "tr": "Gastroenteroloji Uzmanı — Endoskopi"
+        "tr": "Gastroenteroloji Uzmanı — Endoskopi",
+        "ru": "Гастроэнтеролог — эндоскопия"
       },
       "years": 22,
       "languages": [
@@ -692,7 +727,8 @@
       "bio": {
         "en": "Demo profile D-18. Gastroenterologist — Endoscopy with 22 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
         "de": "Demo-Profil D-18. Gastroenterologe – Endoskopie mit 22 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-18. 22 yıllık klinik deneyime sahip Gastroenteroloji Uzmanı — Endoskopi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır."
+        "tr": "Demo profil D-18. 22 yıllık klinik deneyime sahip Gastroenteroloji Uzmanı — Endoskopi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
+        "ru": "Демо-профиль D-18. Гастроэнтеролог — эндоскопия, клинический опыт 22 года. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
       }
     }
   ]

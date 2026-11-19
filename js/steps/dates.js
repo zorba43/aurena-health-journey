@@ -59,7 +59,7 @@ export function render(ctx) {
           <label class="card-surface toggle-row">
             <span>
               <span class="side__h">${t('dates.secondVisit')}</span>
-              <span class="toggle-row__hint">${t('dates.secondVisitHint', { treatment: L(tr.name).toLowerCase(), months: tr.secondVisitAfterMonths || 3 })}</span>
+              <span class="toggle-row__hint">${t('dates.secondVisitHint', { treatment: L(tr.name), months: tr.secondVisitAfterMonths || 3 })}</span>
               <span class="toggle-row__date" data-v="second"></span>
             </span>
             <input type="checkbox" class="switch" data-second ${s.secondVisit ? 'checked' : ''}>

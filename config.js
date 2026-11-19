@@ -23,8 +23,8 @@ window.AURENA_CONFIG = {
   // Estimated package range multiplier (lower bound × this = upper bound).
   estimateSpread: 1.25,
 
-  // Supported languages. Add 'ru' or 'ar' here once data/i18n/{ru,ar}.json exist.
-  languages: ['en', 'de', 'tr'],
+  // Supported languages. Add 'ar' (RTL) here once data/i18n/ar.json and content translations exist.
+  languages: ['en', 'de', 'tr', 'ru'],
   rtlLanguages: ['ar'],
   defaultLanguage: 'en',
 

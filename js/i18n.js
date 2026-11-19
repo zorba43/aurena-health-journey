@@ -29,8 +29,15 @@ export function t(key, vars = {}) {
   if (s === undefined) s = lookup(fallback, key);
   if (s === undefined) return key;
   if (typeof s !== 'string') return s;
+  // Plurals: {n|one|other} or, for Slavic languages, {n|one|few|many} (CLDR categories via Intl.PluralRules).
+  const rules = new Intl.PluralRules(LOCALES[current] || 'en');
   return s
-    .replace(/\{(\w+)\|([^|}]*)\|([^}]*)\}/g, (_, v, one, other) => (Number(vars[v]) === 1 ? one : other))
+    .replace(/\{(\w+)\|([^}]*)\}/g, (_, v, forms) => {
+      const f = forms.split('|');
+      const cat = rules.select(Number(vars[v]));
+      if (f.length >= 3) return cat === 'one' ? f[0] : cat === 'few' ? f[1] : f[2];
+      return cat === 'one' ? f[0] : f[1];
+    })
     .replace(/\{(\w+)\}/g, (_, v) => (vars[v] !== undefined ? vars[v] : `{${v}}`));
 }
 
