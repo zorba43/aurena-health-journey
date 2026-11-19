@@ -1,0 +1,2 @@
+import { stepShell } from '../components/stepShell.js';
+export function render(ctx) { return { el: stepShell({ step: 'doctor', title: 'doctor' }) }; }

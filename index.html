@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AURENA — Health Journeys to Antalya</title>
+  <meta name="description" content="AURENA International Beauty and Medical — plan your treatment, specialist, dates and recovery hotel in Antalya and request a free online pre-consultation.">
+  <meta name="theme-color" content="#fbf7f1">
+
+  <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" as="image" href="assets/brand/logo-full-960.webp" imagesrcset="assets/brand/logo-full-960.webp 960w, assets/brand/logo-full.webp 1536w" imagesizes="(max-width: 800px) 92vw, 760px">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/steps.css">
+  <link rel="stylesheet" href="css/summary.css">
+</head>
+<body class="is-loading" data-view="welcome">
+  <a class="skip-link" href="#stage" data-i18n="a11y.skipToContent">Skip to content</a>
+
+  <!-- Ambient marble background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__tint"></div>
+    <svg class="ambient__veins" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <path d="M-40 620 C 180 560, 260 640, 420 520 S 700 420, 860 470 S 1100 380, 1260 300" />
+      <path d="M-20 180 C 140 240, 300 150, 460 210 S 760 330, 980 250 S 1160 160, 1240 190" />
+      <path d="M300 820 C 360 700, 520 690, 600 600 S 820 520, 900 380" />
+      <path d="M760 -20 C 780 90, 900 140, 940 240 S 1080 330, 1220 340" />
+    </svg>
+  </div>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#welcome" aria-label="AURENA — home">
+      <img class="brand__emblem" src="assets/brand/emblem-128.png" width="40" height="40" alt="">
+      <span class="brand__text">
+        <span class="brand__name">AURENA</span>
+        <span class="brand__sub">International Beauty &amp; Medical</span>
+      </span>
+    </a>
+    <div class="header-actions">
+      <span class="header-badge">
+        <svg width="14" height="14" aria-hidden="true"><use href="#i-shield"/></svg>
+        <span data-i18n="trust.freeConsult">Free online pre-consultation</span>
+      </span>
+      <div class="lang" id="lang-switcher">
+        <button class="lang__btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false">
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-globe"/></svg>
+          <span class="lang__current">EN</span>
+          <svg width="10" height="10" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+        </button>
+        <ul class="lang__menu" id="lang-menu" role="listbox" hidden></ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== Intro / Welcome ===================== -->
+  <section class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="intro__veil"></div>
+    <div class="intro__inner">
+      <figure class="intro__logo">
+        <img src="assets/brand/logo-full-960.webp"
+             srcset="assets/brand/logo-full-960.webp 960w, assets/brand/logo-full.webp 1536w"
+             sizes="(max-width: 800px) 92vw, 760px"
+             width="1536" height="1024" alt="AURENA — International Beauty and Medical" fetchpriority="high">
+        <span class="intro__shine" aria-hidden="true"></span>
+      </figure>
+
+      <!-- Stylised Antalya coastline: Kemer → Konyaaltı → Antalya → Lara → Belek → Side -->
+      <svg class="intro__coast" viewBox="0 0 800 150" aria-hidden="true">
+        <defs><linearGradient id="g-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b08a4e" stop-opacity=".14"/><stop offset="1" stop-color="#b08a4e" stop-opacity="0"/></linearGradient></defs>
+        <path class="coast__sea" d="M0 150 L0 132 C 40 120, 70 96, 92 70 C 110 50, 136 42, 168 52 C 200 62, 232 44, 262 34 C 300 22, 336 30, 372 38 C 410 46, 446 40, 486 50 C 530 60, 572 72, 620 80 C 670 88, 720 98, 800 112 L800 150 Z"/>
+        <path class="coast__line" d="M0 132 C 40 120, 70 96, 92 70 C 110 50, 136 42, 168 52 C 200 62, 232 44, 262 34 C 300 22, 336 30, 372 38 C 410 46, 446 40, 486 50 C 530 60, 572 72, 620 80 C 670 88, 720 98, 800 112"/>
+        <path class="coast__flight" d="M372 4 C 330 14, 292 20, 262 34"/>
+        <g class="coast__cities">
+          <g transform="translate(92 70)"><circle r="3"/><text x="8" y="20">Kemer</text></g>
+          <g transform="translate(168 52)"><circle r="3"/><text x="-10" y="20">Konyaaltı</text></g>
+          <g transform="translate(262 34)" class="is-main"><circle r="5"/><circle class="pulse" r="5"/><text x="-14" y="-12">Antalya</text></g>
+          <g transform="translate(372 38)"><circle r="3"/><text x="-8" y="20">AYT ✈</text></g>
+          <g transform="translate(486 50)"><circle r="3"/><text x="-12" y="20">Belek</text></g>
+          <g transform="translate(620 80)"><circle r="3"/><text x="-6" y="20">Side</text></g>
+        </g>
+      </svg>
+
+      <h1 class="intro__tagline" id="intro-title" data-i18n="intro.tagline">Your journey to a new you starts in Antalya.</h1>
+      <p class="intro__lead" data-i18n="intro.lead">Plan your treatment, specialist, dates and recovery stay in five calm steps — then talk to a patient coordinator, free of charge.</p>
+
+      <div class="intro__cta">
+        <a class="btn btn--gold btn--lg" href="#treatment" id="cta-begin">
+          <span data-i18n="intro.begin">Begin your journey</span>
+          <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#treatment" id="cta-continue" hidden>
+          <span data-i18n="intro.continue">Continue where you left off</span>
+        </a>
+      </div>
+
+      <ul class="trust-strip" aria-label="Trust and accreditation (placeholders)">
+        <li><svg aria-hidden="true"><use href="#i-seal"/></svg><span><b data-i18n="trust.ministry">Ministry of Health authorised</b><small data-i18n="trust.ministrySub">Health tourism authorization no. [—]</small></span><em class="demo-tag">DEMO</em></li>
+        <li><svg aria-hidden="true"><use href="#i-award"/></svg><span><b data-i18n="trust.accreditation">International accreditation</b><small data-i18n="trust.accreditationSub">[Accreditation body placeholder]</small></span><em class="demo-tag">DEMO</em></li>
+        <li><svg aria-hidden="true"><use href="#i-users"/></svg><span><b data-i18n="trust.patients">[0,000]+ international patients</b><small data-i18n="trust.patientsSub">Figure to be provided</small></span><em class="demo-tag">DEMO</em></li>
+        <li><svg aria-hidden="true"><use href="#i-headset"/></svg><span><b data-i18n="trust.support">24/7 coordinator &amp; interpreter</b><small data-i18n="trust.supportSub">EN · DE · TR</small></span></li>
+      </ul>
+    </div>
+    <button class="intro__skip" id="intro-skip" type="button">
+      <span data-i18n="intro.skip">Skip intro</span>
+      <svg width="14" height="14" aria-hidden="true"><use href="#i-skip"/></svg>
+    </button>
+  </section>
+
+  <!-- ===================== Journey map ===================== -->
+  <nav class="jmap" id="journey-map" aria-label="Journey map"></nav>
+
+  <!-- ===================== Stage ===================== -->
+  <main class="stage" id="stage" tabindex="-1"></main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer__trust">
+      <span><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="trust.freeConsult">Free online pre-consultation</span></span>
+      <span><svg aria-hidden="true"><use href="#i-scale"/></svg><span data-i18n="trust.transparent">Transparent pricing</span></span>
+      <span><svg aria-hidden="true"><use href="#i-headset"/></svg><span data-i18n="trust.interpreter">24/7 interpreter</span></span>
+      <span><svg aria-hidden="true"><use href="#i-seal"/></svg><span data-i18n="trust.licensed">Licensed facility</span> <em class="demo-tag">DEMO</em></span>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/brand/emblem-128.png" width="56" height="56" alt="" loading="lazy">
+        <div>
+          <p class="brand__name">AURENA</p>
+          <p class="footer__muted">International Beauty &amp; Medical · Antalya</p>
+        </div>
+      </div>
+      <div>
+        <p class="footer__h" data-i18n="footer.legal">Legal</p>
+        <ul class="footer__links">
+          <li><button type="button" data-legal="privacy" data-i18n="footer.privacy">Privacy notice (KVKK / GDPR)</button></li>
+          <li><button type="button" data-legal="cookies" data-i18n="footer.cookies">Cookie policy</button></li>
+          <li><button type="button" data-legal="disclaimer" data-i18n="footer.disclaimerLink">Medical disclaimer</button></li>
+          <li><button type="button" id="cookie-reopen" data-i18n="footer.cookieSettings">Cookie settings</button></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__h" data-i18n="footer.licence">Licence</p>
+        <p class="footer__muted" id="footer-license"></p>
+        <p class="footer__muted" id="footer-company"></p>
+      </div>
+    </div>
+    <p class="footer__disclaimer" data-i18n="footer.disclaimer">This website does not provide medical advice. All information is general and does not replace an individual examination by a physician. Results vary from person to person.</p>
+    <p class="footer__copy">© <span id="year"></span> AURENA · <span data-i18n="footer.demoNote">Doctors, hotels, prices and trust figures shown are demo placeholders.</span></p>
+  </footer>
+
+  <!-- WhatsApp coordinator -->
+  <a class="wa-fab" id="wa-fab" href="#" target="_blank" rel="noopener">
+    <span class="wa-fab__bubble" data-i18n="wa.fab">Questions? Message a patient coordinator</span>
+    <span class="wa-fab__icon"><svg width="26" height="26" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+  </a>
+
+  <div id="modal-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+    <p data-i18n="cookie.text">We use only essential storage to remember your journey. Optional analytics cookies are used only with your consent.</p>
+    <div class="cookie__actions">
+      <button class="btn btn--ghost btn--sm" data-cookie="reject" data-i18n="cookie.reject">Essential only</button>
+      <button class="btn btn--gold btn--sm" data-cookie="accept" data-i18n="cookie.accept">Accept all</button>
+    </div>
+  </div>
+
+  <!-- ===================== Icon sprite ===================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8a6a36"/><stop offset=".45" stop-color="#d4b175"/><stop offset=".6" stop-color="#ecd6a6"/><stop offset="1" stop-color="#9c7a42"/>
+      </linearGradient>
+    </defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></g></symbol>
+    <symbol id="i-skip" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 6l7 6-7 6zM13 6l7 6-7 6"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 15.5v-2l-8-5V3.6c0-.9-.7-1.6-1.5-1.6s-1.5.7-1.5 1.6v4.9l-8 5v2l8-2.5v5.4l-2 1.5V21l3.5-1 3.5 1v-1.1l-2-1.5V13z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></symbol>
+    <symbol id="i-clinic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13z"/><path d="M12 9v6M9 12h6M9 21v-3h6v3"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 3l7 3v5.5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5V6zM8.8 12l2.2 2.2 4.4-4.4"/></symbol>
+    <symbol id="i-seal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M12 2.5l2.1 1.6 2.6-.3 1 2.4 2.4 1-.3 2.6 1.6 2.1-1.6 2.1.3 2.6-2.4 1-1 2.4-2.6-.3L12 21.5l-2.1-1.6-2.6.3-1-2.4-2.4-1 .3-2.6L2.6 12l1.6-2.1-.3-2.6 2.4-1 1-2.4 2.6.3z"/><path d="M8.6 12.2l2.3 2.3 4.6-4.8"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8L7 22l5-3 5 3-1.5-8.2"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.6.1 4.4 1.8 5 4.4"/></g></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.7-2 2.5-5 2.5"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7h6zM19 7l-3 7h6z"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 16v-4l2.2-5h13.6L21 12v4z"/><path d="M3 12h18"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></g></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3.5l9.5 17h-19z"/><path d="M12 10v4.5M12 17.5v.01"/></g></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 12h12"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 12h12M12 6v12"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.6-.5-1-1.1-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3 4.6 3.7.5.2 1 .4 1.5.5.6.2 1.2.1 1.7-.1.6-.3 1-.8 1.2-1.4.1-.3.1-.6 0-.9-.1-.1-.3-.2-.6-.3z"/></symbol>
+
+    <!-- Treatment line-art (gold) -->
+    <symbol id="t-dental" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 26c-8-6-20-8-28-2-9 7-8 21-4 32 3 8 4 16 5 25 1 9 3 17 8 17 6 0 6-11 9-19 2-6 5-9 10-9s8 3 10 9c3 8 3 19 9 19 5 0 7-8 8-17 1-9 2-17 5-25 4-11 5-25-4-32-8-6-20-4-28 2z"/><path d="M44 38c5-3 11-3 16 0" opacity=".55"/><circle cx="92" cy="28" r="1.6"/><path d="M92 20v4M92 32v4M84 28h4M96 28h4" opacity=".7"/></g></symbol>
+    <symbol id="t-hair" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M28 92c-4-26 6-52 32-58 26-6 38 14 36 40"/><path d="M40 60c2-10 8-16 16-18M52 56c2-8 7-12 13-13M64 54c3-6 7-9 12-9M76 56c2-4 5-6 9-6"/><path d="M36 92c0-10 2-18 6-24M48 92c0-12 2-20 6-26M60 92c0-12 1-20 4-26M72 92c0-11 1-18 4-24M84 92c0-8 1-14 3-18"/><path d="M22 96h76" opacity=".5"/></g></symbol>
+    <symbol id="t-breast" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M46 14c-6 8-8 16-6 24"/><path d="M74 14c6 8 8 16 6 24"/><path d="M40 38c-10 6-18 18-18 34 0 18 10 34 38 34s38-16 38-34c0-16-8-28-18-34"/><path d="M34 72c4 10 14 14 22 10M86 72c-4 10-14 14-22 10" opacity=".7"/><path d="M60 54v40" opacity=".35"/></g></symbol>
+    <symbol id="t-rhino" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12c-2 10 0 18 4 24 4 7 6 14 8 22 3 10 12 18 14 24-2 4-7 5-12 4-3 3-2 7 2 10-2 4-5 7-4 12"/><path d="M40 40c4-2 8-2 11 0"/><path d="M82 56c4 2 8 2 12 0" opacity=".5"/><path d="M84 36c6 4 8 10 6 16" opacity=".5"/></g></symbol>
+    <symbol id="t-eye" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 60c12-18 28-28 46-28s34 10 46 28c-12 18-28 28-46 28S26 78 14 60z"/><circle cx="60" cy="60" r="16"/><circle cx="60" cy="60" r="6"/><path d="M60 14v10M38 20l4 9M82 20l-4 9" opacity=".6"/><path d="M95 30l12-12" stroke-dasharray="2 4" opacity=".7"/></g></symbol>
+    <symbol id="t-bariatric" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M54 16c-4 10 2 16 8 20 10 6 22 16 22 34 0 20-14 34-32 34-14 0-22-8-22-18 0-12 10-16 18-16 10 0 14-8 10-16-3-6-8-10-8-18"/><path d="M48 74c4 4 10 6 16 4" opacity=".55"/><path d="M92 26l6 6-6 6M98 32H82" opacity=".6"/></g></symbol>
+  </svg>
+
+  <script src="config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

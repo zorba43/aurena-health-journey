@@ -1,0 +1,145 @@
+{
+  "_note": "DEMO content. Durations, stays and prices are illustrative placeholders and must be confirmed by the clinic. Set showPrice=false to hide the starting price of a category.",
+  "demo": true,
+  "treatments": [
+    {
+      "id": "dental",
+      "icon": "t-dental",
+      "tint": "#e6eee9",
+      "name": { "en": "Dental Aesthetics", "de": "Zahnästhetik", "tr": "Diş Estetiği" },
+      "short": { "en": "Dental", "de": "Zähne", "tr": "Diş" },
+      "desc": {
+        "en": "Implants, smile design and crowns, planned with digital scans and a clear two-stage schedule where needed.",
+        "de": "Implantate, Smile Design und Kronen – geplant mit digitalen Scans und, wo nötig, einem klaren Zwei-Phasen-Ablauf.",
+        "tr": "İmplant, gülüş tasarımı ve kaplamalar; dijital tarama ile ve gerektiğinde iki aşamalı net bir planla."
+      },
+      "duration": { "en": "2–3 h per session", "de": "2–3 Std. pro Sitzung", "tr": "Seans başı 2–3 saat" },
+      "recommendedStayNights": 7,
+      "operationDay": 2,
+      "twoVisits": true,
+      "secondVisitAfterMonths": 3,
+      "showPrice": true,
+      "priceFrom": 1500,
+      "subs": [
+        { "id": "implant", "name": { "en": "Dental implants", "de": "Zahnimplantate", "tr": "İmplant" }, "priceFrom": 1500, "twoVisits": true },
+        { "id": "hollywood", "name": { "en": "Hollywood smile", "de": "Hollywood Smile", "tr": "Hollywood gülüşü" }, "priceFrom": 2900, "twoVisits": false },
+        { "id": "crowns", "name": { "en": "Crowns & veneers", "de": "Kronen & Veneers", "tr": "Kaplama & lamina" }, "priceFrom": 1200, "twoVisits": false }
+      ]
+    },
+    {
+      "id": "hair",
+      "icon": "t-hair",
+      "tint": "#efe5d6",
+      "name": { "en": "Hair Transplant", "de": "Haartransplantation", "tr": "Saç Ekimi" },
+      "short": { "en": "Hair", "de": "Haare", "tr": "Saç" },
+      "desc": {
+        "en": "FUE or DHI techniques under local anaesthesia, with a hairline planned together with your specialist.",
+        "de": "FUE- oder DHI-Technik unter örtlicher Betäubung, mit einer gemeinsam geplanten Haarlinie.",
+        "tr": "Lokal anestezi altında FUE veya DHI tekniği; saç çizgisi uzmanınızla birlikte planlanır."
+      },
+      "duration": { "en": "6–8 h", "de": "6–8 Std.", "tr": "6–8 saat" },
+      "recommendedStayNights": 3,
+      "operationDay": 1,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 1900,
+      "subs": [
+        { "id": "fue", "name": { "en": "FUE", "de": "FUE", "tr": "FUE" }, "priceFrom": 1900 },
+        { "id": "dhi", "name": { "en": "DHI", "de": "DHI", "tr": "DHI" }, "priceFrom": 2400 },
+        { "id": "beard", "name": { "en": "Beard & eyebrow", "de": "Bart & Augenbrauen", "tr": "Sakal & kaş" }, "priceFrom": 1500 }
+      ]
+    },
+    {
+      "id": "breast",
+      "icon": "t-breast",
+      "tint": "#f2e3df",
+      "name": { "en": "Breast Aesthetics", "de": "Brustästhetik", "tr": "Göğüs Estetiği" },
+      "short": { "en": "Breast", "de": "Brust", "tr": "Göğüs" },
+      "desc": {
+        "en": "Augmentation, lift or reduction under general anaesthesia, with a structured recovery and follow-up plan.",
+        "de": "Vergrößerung, Straffung oder Verkleinerung in Vollnarkose, mit strukturierter Erholungs- und Nachsorgeplanung.",
+        "tr": "Genel anestezi altında büyütme, dikleştirme veya küçültme; yapılandırılmış iyileşme ve kontrol planıyla."
+      },
+      "duration": { "en": "1.5–3 h", "de": "1,5–3 Std.", "tr": "1,5–3 saat" },
+      "recommendedStayNights": 7,
+      "operationDay": 2,
+      "twoVisits": false,
+      "showPrice": false,
+      "priceFrom": 3500,
+      "subs": [
+        { "id": "augmentation", "name": { "en": "Augmentation", "de": "Vergrößerung", "tr": "Büyütme" }, "priceFrom": 3500 },
+        { "id": "lift", "name": { "en": "Lift", "de": "Straffung", "tr": "Dikleştirme" }, "priceFrom": 3800 },
+        { "id": "reduction", "name": { "en": "Reduction", "de": "Verkleinerung", "tr": "Küçültme" }, "priceFrom": 3600 }
+      ]
+    },
+    {
+      "id": "rhinoplasty",
+      "icon": "t-rhino",
+      "tint": "#ece6dc",
+      "name": { "en": "Rhinoplasty", "de": "Nasenkorrektur", "tr": "Burun Estetiği" },
+      "short": { "en": "Nose", "de": "Nase", "tr": "Burun" },
+      "desc": {
+        "en": "Aesthetic and functional nose surgery, with splint removal and check-up included in your stay.",
+        "de": "Ästhetische und funktionelle Nasenchirurgie – Schienenentfernung und Kontrolle während Ihres Aufenthalts.",
+        "tr": "Estetik ve fonksiyonel burun cerrahisi; atel çıkarma ve kontrol konaklamanız içinde planlanır."
+      },
+      "duration": { "en": "2–3 h", "de": "2–3 Std.", "tr": "2–3 saat" },
+      "recommendedStayNights": 8,
+      "operationDay": 2,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 2800,
+      "subs": [
+        { "id": "rhino", "name": { "en": "Rhinoplasty", "de": "Rhinoplastik", "tr": "Rinoplasti" }, "priceFrom": 2800 },
+        { "id": "septo", "name": { "en": "Septorhinoplasty", "de": "Septorhinoplastik", "tr": "Septorinoplasti" }, "priceFrom": 3200 },
+        { "id": "revision", "name": { "en": "Revision", "de": "Revision", "tr": "Revizyon" }, "priceFrom": 3900 }
+      ]
+    },
+    {
+      "id": "eye",
+      "icon": "t-eye",
+      "tint": "#e4ebee",
+      "name": { "en": "Laser Eye Care", "de": "Augenlaser", "tr": "Göz Lazer" },
+      "short": { "en": "Eyes", "de": "Augen", "tr": "Göz" },
+      "desc": {
+        "en": "Laser vision correction or lens procedures after a detailed eye examination on the first day.",
+        "de": "Laser-Sehkorrektur oder Linsenverfahren nach einer ausführlichen Augenuntersuchung am ersten Tag.",
+        "tr": "İlk gün yapılan detaylı göz muayenesinin ardından lazer ile görme düzeltme veya mercek işlemleri."
+      },
+      "duration": { "en": "15–30 min", "de": "15–30 Min.", "tr": "15–30 dk" },
+      "recommendedStayNights": 4,
+      "operationDay": 1,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 1100,
+      "subs": [
+        { "id": "lasik", "name": { "en": "LASIK / Femto-LASIK", "de": "LASIK / Femto-LASIK", "tr": "LASIK / Femto-LASIK" }, "priceFrom": 1100 },
+        { "id": "prk", "name": { "en": "PRK / No-touch", "de": "PRK / No-Touch", "tr": "PRK / No-touch" }, "priceFrom": 900 },
+        { "id": "lens", "name": { "en": "Lens replacement", "de": "Linsentausch", "tr": "Mercek değişimi" }, "priceFrom": 2200 }
+      ]
+    },
+    {
+      "id": "bariatric",
+      "icon": "t-bariatric",
+      "tint": "#e9e7dc",
+      "name": { "en": "Obesity Surgery", "de": "Adipositaschirurgie", "tr": "Obezite Cerrahisi" },
+      "short": { "en": "Bariatric", "de": "Adipositas", "tr": "Obezite" },
+      "desc": {
+        "en": "Metabolic and bariatric procedures with pre-operative tests, dietitian support and a guided return home.",
+        "de": "Metabolische und bariatrische Eingriffe mit Voruntersuchungen, Ernährungsberatung und begleiteter Heimreise.",
+        "tr": "Ameliyat öncesi testler, diyetisyen desteği ve rehberli dönüş planıyla metabolik ve bariatrik işlemler."
+      },
+      "duration": { "en": "1–3 h", "de": "1–3 Std.", "tr": "1–3 saat" },
+      "recommendedStayNights": 6,
+      "operationDay": 2,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 3900,
+      "subs": [
+        { "id": "sleeve", "name": { "en": "Gastric sleeve", "de": "Schlauchmagen", "tr": "Tüp mide" }, "priceFrom": 3900 },
+        { "id": "bypass", "name": { "en": "Gastric bypass", "de": "Magenbypass", "tr": "Gastrik bypass" }, "priceFrom": 4600 },
+        { "id": "balloon", "name": { "en": "Gastric balloon", "de": "Magenballon", "tr": "Mide balonu" }, "priceFrom": 2100 }
+      ]
+    }
+  ]
+}
