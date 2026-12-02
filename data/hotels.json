@@ -1,5 +1,5 @@
 {
-  "_note": "Partner hotels from 'отели Аурена.pptx' (Dec 2026). 'agreement' = contract confirmed (La Vita es Bella, Ataer). Room types and areas were checked against public booking listings (Hotels.com/Expedia/Booking, Dec 2026). Room rates are NOT confirmed: pricePerNight values are placeholders shown as 'rate to be confirmed' while ratesConfirmed=false. PHOTOS: put hotel-supplied images in assets/hotels/<hotel-id>/ and list them in photos[] (first = card image) and rooms[].photo; do not copy photos from booking sites (they are licensed to those platforms). Without photos the vector scene is shown. 'source' links are internal references, not shown on the site.",
+  "_note": "Partner hotels from 'отели Аурена.pptx' (Dec 2026); the owner confirmed agreements with all four and permission to use their photos. Room types, sizes, photos and pricePerNight come from the public Hotels.com listings (de.hotels.com, EUR, 1 night 14–15 Dec 2026, 2 adults) — replace pricePerNight with the contracted Aurena rates when available. Photos live in assets/hotels/<hotel-id>/ (photos[0] = card image). 'source' links are internal references, not shown on the site.",
   "demo": false,
   "hotels": [
     {
@@ -28,14 +28,26 @@
         {
           "id": "comfort",
           "name": {
-            "en": "Comfort room · French balcony",
-            "de": "Comfort-Zimmer · französischer Balkon",
-            "tr": "Comfort oda · Fransız balkon",
-            "ru": "Номер Comfort · французский балкон"
+            "en": "Comfort room",
+            "de": "Comfort-Zimmer",
+            "tr": "Comfort oda",
+            "ru": "Номер Comfort"
           },
-          "pricePerNight": 90,
-          "photo": null,
-          "size": 17
+          "pricePerNight": 63,
+          "size": 17,
+          "photo": "assets/hotels/la-vita-es-bella/room-comfort.webp"
+        },
+        {
+          "id": "comfort-garden",
+          "name": {
+            "en": "Comfort room · balcony, garden side",
+            "de": "Comfort-Zimmer · Balkon, Gartenseite",
+            "tr": "Comfort oda · balkonlu, bahçe tarafı",
+            "ru": "Номер Comfort · балкон, вид на сад"
+          },
+          "pricePerNight": 75,
+          "size": 15,
+          "photo": "assets/hotels/la-vita-es-bella/room-comfort-garden.webp"
         },
         {
           "id": "deluxe",
@@ -45,12 +57,53 @@
             "tr": "Deluxe oda · balkonlu",
             "ru": "Номер Deluxe · балкон"
           },
-          "pricePerNight": 110,
-          "photo": null
+          "pricePerNight": 75,
+          "size": 15,
+          "photo": "assets/hotels/la-vita-es-bella/room-deluxe.webp"
+        },
+        {
+          "id": "family",
+          "name": {
+            "en": "Family room · balcony",
+            "de": "Familienzimmer · Balkon",
+            "tr": "Aile odası · balkonlu",
+            "ru": "Семейный номер · балкон"
+          },
+          "pricePerNight": 86,
+          "size": 22,
+          "photo": "assets/hotels/la-vita-es-bella/room-family.webp"
+        },
+        {
+          "id": "family-triple",
+          "name": {
+            "en": "Family triple room · balcony, garden side",
+            "de": "Familien-Dreibettzimmer · Balkon, Gartenseite",
+            "tr": "Üç kişilik aile odası · balkonlu, bahçe tarafı",
+            "ru": "Семейный трёхместный номер · балкон, вид на сад"
+          },
+          "pricePerNight": 86,
+          "size": 15,
+          "photo": "assets/hotels/la-vita-es-bella/room-family-triple.webp"
+        },
+        {
+          "id": "luxury",
+          "name": {
+            "en": "Luxury room · queen bed, jacuzzi",
+            "de": "Luxury-Zimmer · Queen-Bett, Whirlpool",
+            "tr": "Luxury oda · queen yatak, jakuzi",
+            "ru": "Номер Luxury · кровать queen, джакузи"
+          },
+          "pricePerNight": 144,
+          "size": 15,
+          "photo": "assets/hotels/la-vita-es-bella/room-luxury.webp"
         }
       ],
       "source": "https://www.hotels.com/ho3832799072",
-      "photos": []
+      "photos": [
+        "assets/hotels/la-vita-es-bella/hotel-1.webp",
+        "assets/hotels/la-vita-es-bella/hotel-2.webp",
+        "assets/hotels/la-vita-es-bella/hotel-3.webp"
+      ]
     },
     {
       "id": "ataer-hotel",
@@ -77,24 +130,28 @@
       },
       "rooms": [
         {
-          "id": "double",
+          "id": "standard",
           "name": {
-            "en": "Double room · balcony",
-            "de": "Doppelzimmer · Balkon",
-            "tr": "Çift kişilik oda · balkonlu",
-            "ru": "Двухместный номер · балкон"
+            "en": "Standard double or twin room",
+            "de": "Standard-Doppel- oder Zweibettzimmer",
+            "tr": "Standart çift veya iki yataklı oda",
+            "ru": "Стандартный номер с двуспальной или двумя кроватями"
           },
-          "pricePerNight": 90,
-          "photo": null
+          "pricePerNight": 62,
+          "size": 19,
+          "photo": "assets/hotels/ataer-hotel/room-standard.webp"
         }
       ],
-      "photos": []
+      "photos": [
+        "assets/hotels/ataer-hotel/hotel-3.webp",
+        "assets/hotels/ataer-hotel/hotel-2.webp"
+      ]
     },
     {
       "id": "the-marni",
       "name": "The Marni Hotel & Spa",
       "area": "Lara, Antalya",
-      "agreement": false,
+      "agreement": true,
       "ratesConfirmed": false,
       "source": "https://www.hotels.com/ho4016064736/",
       "scene": {
@@ -118,24 +175,78 @@
       },
       "rooms": [
         {
-          "id": "double",
+          "id": "deluxe-double",
           "name": {
-            "en": "Double room",
-            "de": "Doppelzimmer",
-            "tr": "Çift kişilik oda",
-            "ru": "Двухместный номер"
+            "en": "Deluxe double room",
+            "de": "Deluxe-Doppelzimmer",
+            "tr": "Deluxe çift kişilik oda",
+            "ru": "Номер Deluxe с двуспальной кроватью"
           },
-          "pricePerNight": 110,
-          "photo": null
+          "pricePerNight": 64,
+          "size": 18,
+          "photo": "assets/hotels/the-marni/room-deluxe-double.webp"
+        },
+        {
+          "id": "deluxe-twin",
+          "name": {
+            "en": "Deluxe twin room · balcony",
+            "de": "Deluxe-Zweibettzimmer · Balkon",
+            "tr": "Deluxe iki yataklı oda · balkonlu",
+            "ru": "Номер Deluxe с двумя кроватями · балкон"
+          },
+          "pricePerNight": 67,
+          "size": 20,
+          "photo": "assets/hotels/the-marni/room-deluxe-twin.webp"
+        },
+        {
+          "id": "superior",
+          "name": {
+            "en": "Superior double room · balcony",
+            "de": "Superior-Doppelzimmer · Balkon",
+            "tr": "Superior çift kişilik oda · balkonlu",
+            "ru": "Номер Superior · балкон"
+          },
+          "pricePerNight": 70,
+          "size": 20,
+          "photo": "assets/hotels/the-marni/room-superior.webp"
+        },
+        {
+          "id": "junior-suite",
+          "name": {
+            "en": "Junior suite",
+            "de": "Junior Suite",
+            "tr": "Junior suit",
+            "ru": "Джуниор-сьют"
+          },
+          "pricePerNight": 80,
+          "size": 25,
+          "photo": "assets/hotels/the-marni/room-junior-suite.webp"
+        },
+        {
+          "id": "suite",
+          "name": {
+            "en": "Suite · 1 bedroom",
+            "de": "Suite · 1 Schlafzimmer",
+            "tr": "Suit · 1 yatak odası",
+            "ru": "Сьют · 1 спальня"
+          },
+          "pricePerNight": 83,
+          "size": 49,
+          "photo": "assets/hotels/the-marni/room-suite.webp"
         }
       ],
-      "photos": []
+      "photos": [
+        "assets/hotels/the-marni/hotel-3.webp",
+        "assets/hotels/the-marni/hotel-2.webp",
+        "assets/hotels/the-marni/hotel-1.webp",
+        "assets/hotels/the-marni/hotel-4.webp"
+      ]
     },
     {
       "id": "elysium-green-suites",
       "name": "Elysium Green Suites",
       "area": "Lara, Antalya",
-      "agreement": false,
+      "agreement": true,
       "ratesConfirmed": false,
       "source": "https://www.hotels.com/ho2071640576/",
       "scene": {
@@ -157,29 +268,70 @@
       },
       "rooms": [
         {
-          "id": "junior",
+          "id": "economy",
+          "name": {
+            "en": "Economy room · queen bed",
+            "de": "Economy-Zimmer · Queen-Bett",
+            "tr": "Economy oda · queen yatak",
+            "ru": "Номер Economy · кровать queen"
+          },
+          "pricePerNight": 36,
+          "size": 30,
+          "photo": "assets/hotels/elysium-green-suites/room-economy.webp"
+        },
+        {
+          "id": "standard-suite",
+          "name": {
+            "en": "Standard suite",
+            "de": "Standard-Suite",
+            "tr": "Standart suit",
+            "ru": "Стандартный сьют"
+          },
+          "pricePerNight": 41,
+          "size": 39,
+          "photo": "assets/hotels/elysium-green-suites/room-standard-suite.webp"
+        },
+        {
+          "id": "superior-suite",
+          "name": {
+            "en": "Superior suite",
+            "de": "Superior-Suite",
+            "tr": "Superior suit",
+            "ru": "Сьют Superior"
+          },
+          "pricePerNight": 45,
+          "size": 55,
+          "photo": "assets/hotels/elysium-green-suites/room-superior-suite.webp"
+        },
+        {
+          "id": "junior-suite",
           "name": {
             "en": "Junior suite",
             "de": "Junior Suite",
             "tr": "Junior suit",
             "ru": "Джуниор-сьют"
           },
-          "pricePerNight": 100,
-          "photo": null
+          "pricePerNight": 49,
+          "size": 39,
+          "photo": "assets/hotels/elysium-green-suites/room-junior-suite.webp"
         },
         {
-          "id": "superior",
+          "id": "luxury-suite",
           "name": {
-            "en": "Superior suite",
-            "de": "Superior Suite",
-            "tr": "Superior suit",
-            "ru": "Сьют Superior"
+            "en": "Luxury suite",
+            "de": "Luxury-Suite",
+            "tr": "Luxury suit",
+            "ru": "Сьют Luxury"
           },
-          "pricePerNight": 130,
-          "photo": null
+          "pricePerNight": 53,
+          "photo": "assets/hotels/elysium-green-suites/room-luxury-suite.webp"
         }
       ],
-      "photos": []
+      "photos": [
+        "assets/hotels/elysium-green-suites/hotel-1.webp",
+        "assets/hotels/elysium-green-suites/hotel-3.webp",
+        "assets/hotels/elysium-green-suites/hotel-4.webp"
+      ]
     }
   ]
 }

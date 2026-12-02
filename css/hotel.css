@@ -80,6 +80,6 @@
 
 /* Hotel-supplied photos (data/hotels.json: photos[] and rooms[].photo); the vector scene stays as fallback. */
 .hcard__photo { display: block; width: 100%; height: 100%; object-fit: cover; }
-.room.has-photo { grid-template-columns: 84px 1fr auto; }
-.room__photo { width: 84px; height: 64px; object-fit: cover; border-radius: var(--r-sm); }
-@media (max-width: 520px) { .room.has-photo { grid-template-columns: 64px 1fr; } .room.has-photo .room__photo { width: 64px; height: 56px; } .room.has-photo .room__price { grid-column: 1 / -1; } }
+.room.has-photo { grid-template-columns: 84px 1fr; align-items: start; }
+.room__photo { grid-row: span 2; width: 84px; height: 84px; object-fit: cover; border-radius: var(--r-sm); }
+.room.has-photo .room__price { text-align: start; }
