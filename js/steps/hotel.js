@@ -124,7 +124,7 @@ export function render(ctx) {
           <span class="side__h">${t('hotel.transfer')}</span>
           <span class="toggle-row__hint">${t('hotel.transferDesc')}</span>
         </span>
-        <span class="transfer__price">${formatMoney(window.AURENA_CONFIG.transferPrice)} <em class="demo-tag">DEMO</em></span>
+        <span class="transfer__price">${formatMoney(window.AURENA_CONFIG.transferPrice)}</span>
         <input type="checkbox" class="switch" data-transfer ${s.transfer ? 'checked' : ''}>
       </label>`
   });

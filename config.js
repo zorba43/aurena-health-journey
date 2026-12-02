@@ -17,7 +17,7 @@ window.AURENA_CONFIG = {
   // Currency used for the estimated package.
   currency: 'EUR',
 
-  // Flat demo price for VIP transfers (airport ↔ hotel ↔ clinic, full stay).
+  // Flat price for VIP transfers (airport ↔ hotel ↔ clinic, full stay), shown on the hotel step.
   transferPrice: 180,
 
   // Supported languages. Add 'ar' (RTL) here once data/i18n/ar.json and content translations exist.
