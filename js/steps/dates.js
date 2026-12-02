@@ -89,6 +89,35 @@ export function render(ctx) {
     }
   });
 
+  /** Same-day milestones share one node (e.g. consultation + procedure on day 1). */
+  function groupByDay(items) {
+    const out = [];
+    items.forEach((x) => {
+      const last = out[out.length - 1];
+      if (last && last.day === x.day) last.keys.push(x.key);
+      else out.push({ day: x.day, date: x.date, keys: [x.key] });
+    });
+    return out;
+  }
+
+  /**
+   * Horizontal positions (0–1): proportional to the stay day, but never closer than one
+   * label width, so long stays (arrival/consultation on adjacent days) don't collide.
+   */
+  function positions(nodes, n, width) {
+    if (nodes.length < 2) return nodes.map(() => 0.5);
+    const even = 1 / (nodes.length - 1);
+    const gap = width ? Math.min(even, 122 / width) : even;
+    const p = nodes.map((x) => x.day / n);
+    for (let i = 1; i < p.length; i++) p[i] = Math.max(p[i], p[i - 1] + gap);
+    p[p.length - 1] = 1;
+    for (let i = p.length - 2; i >= 0; i--) p[i] = Math.min(p[i], p[i + 1] - gap);
+    return p.map((v) => Math.max(0, v));
+  }
+
+  let resizeT;
+  const onResize = () => { clearTimeout(resizeT); resizeT = setTimeout(() => syncTimeline(false), 150); };
+
   function syncTimeline(animate) {
     const items = timeline();
     const track = $('.tline__track', el);
@@ -97,12 +126,18 @@ export function render(ctx) {
       return;
     }
     const n = Math.max(1, nights());
-    track.innerHTML = `<span class="tline__rail"><span class="tline__fill"></span></span>` + items.map((x) => `
-      <li class="tline__node tline__node--${x.key}" style="--pos:${(x.day / n) * 100}%">
-        <span class="tline__dot">${icon(TL_ICON[x.key], 16, x.key === 'departure' ? 'is-flip' : '')}</span>
-        <span class="tline__label">${t('dates.tl.' + x.key)}</span>
+    const nodes = groupByDay(items);
+    const pos = positions(nodes, n, track.clientWidth);
+    track.innerHTML = `<span class="tline__rail"><span class="tline__fill"></span></span>` + nodes.map((x, i) => {
+      // The procedure is the milestone that matters most, so a shared node shows its icon and style.
+      const main = x.keys.includes('operation') ? 'operation' : x.keys[0];
+      return `
+      <li class="tline__node tline__node--${main}" style="--pos:${pos[i] * 100}%">
+        <span class="tline__dot">${icon(TL_ICON[main], 16, main === 'departure' ? 'is-flip' : '')}</span>
+        <span class="tline__label">${x.keys.map((k) => t('dates.tl.' + k)).join(' · ')}</span>
         <span class="tline__date">${formatDate(x.date, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
-      </li>`).join('');
+      </li>`;
+    }).join('');
     if (animate && window.gsap && !reducedMotion()) {
       gsap.fromTo($('.tline__fill', track), { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: 'power2.inOut' });
       gsap.fromTo($$('.tline__node', track), { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.12, delay: 0.2 });
@@ -172,7 +207,8 @@ export function render(ctx) {
       if (!window.gsap) return;
       gsap.fromTo($$('.dates .card-surface', el), { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: dur(0.8), stagger: 0.1, ease: 'power3.out', delay: dur(0.1) });
       syncTimeline(true);
+      window.addEventListener('resize', onResize);
     },
-    destroy() { cal.destroy(); }
+    destroy() { cal.destroy(); window.removeEventListener('resize', onResize); clearTimeout(resizeT); }
   };
 }

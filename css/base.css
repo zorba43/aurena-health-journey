@@ -196,6 +196,9 @@ body[data-view="welcome"] .site-footer { margin-top: 0; }
 .wa-fab:hover .wa-fab__icon { transform: scale(1.06); }
 .wa-fab:hover .wa-fab__bubble, .wa-fab:focus-visible .wa-fab__bubble, .wa-fab.is-hinting .wa-fab__bubble { opacity: 1; transform: none; }
 @media (max-width: 600px) { .wa-fab__bubble { display: none; } .wa-fab__icon { width: 52px; height: 52px; } }
+/* On step pages sit above the sticky "Continue" bar so the two never overlap. */
+body:has(.step__bar) .wa-fab { bottom: calc(104px + env(safe-area-inset-bottom)); transition: bottom var(--t-med) var(--ease); }
+@media (max-width: 600px) { body:has(.step__bar) .wa-fab { bottom: calc(92px + env(safe-area-inset-bottom)); } }
 
 /* ---------- Toast ---------- */
 .toast {
