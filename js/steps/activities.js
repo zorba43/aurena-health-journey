@@ -24,7 +24,7 @@ function card(a, s, plan) {
   return `
   <article class="acard ${on ? 'is-on' : ''} ${st.fits ? '' : 'is-off'}" data-id="${a.id}" data-kind="${st.fits ? st.kind : 'off'}" style="--card-tint:${a.tint}">
     <div class="acard__art">
-      <svg class="acard__glyph" aria-hidden="true"><use href="#${a.icon}"/></svg>
+      ${a.photo ? `<img class="acard__photo" src="${esc(a.photo)}" alt="${esc(L(a.name))}" loading="lazy" decoding="async">` : `<svg class="acard__glyph" aria-hidden="true"><use href="#${a.icon}"/></svg>`}
       ${badge(st)}
       <span class="pcard__check">${icon('i-check', 16)}</span>
     </div>

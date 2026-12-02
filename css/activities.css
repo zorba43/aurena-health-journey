@@ -84,3 +84,10 @@
 .acard__price b { font-family: var(--f-serif); font-size: 1.25rem; color: var(--ink); }
 .acard__total { width: 100%; }
 .acard__plan { display: flex; align-items: center; gap: 6px; font-size: var(--fs-xs); font-weight: 600; color: var(--sage); }
+
+/* Activity photos (data/activities.json: photo) replace the line-art glyph. */
+.acard__art:has(.acard__photo) { height: 160px; overflow: hidden; }
+.acard__photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow) var(--ease); }
+.acard:not(.is-off):hover .acard__photo { transform: scale(1.05); }
+.acard__art:has(.acard__photo)::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20, 14, 8, .28), transparent 45%); pointer-events: none; }
+.acard__art:has(.acard__photo) > :not(.acard__photo) { z-index: 1; }

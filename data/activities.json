@@ -1,5 +1,5 @@
 {
-  "_note": "DEMO activities. Suitability rules are conservative, general placeholders and MUST be reviewed by the clinic's physicians. Rule values: \"any\" = suitable on free days, \"before\" or {\"before\": N} = only before the procedure (at least N days before it), {\"after\": N} = from N days after the procedure, \"no\" = not recommended on this trip.",
+  "_note": "DEMO activities. Suitability rules are conservative, general placeholders and MUST be reviewed by the clinic's physicians. Rule values: \"any\" = suitable on free days, \"before\" or {\"before\": N} = only before the procedure (at least N days before it), {\"after\": N} = from N days after the procedure, \"no\" = not recommended on this trip. Photos: Unsplash License (free commercial use); photoCredit records the photographer.",
   "demo": true,
   "notes": {
     "alcohol": {
@@ -134,7 +134,9 @@
         "gynecology": [
           "walking"
         ]
-      }
+      },
+      "photo": "assets/activities/oldtown.webp",
+      "photoCredit": "Igor Sporynin / Unsplash"
     },
     {
       "id": "wine",
@@ -221,7 +223,9 @@
         "gynecology": [
           "alcohol"
         ]
-      }
+      },
+      "photo": "assets/activities/wine.webp",
+      "photoCredit": "Lukáš Kulla / Unsplash"
     },
     {
       "id": "city",
@@ -296,7 +300,9 @@
         "gynecology": [
           "walking"
         ]
-      }
+      },
+      "photo": "assets/activities/city.webp",
+      "photoCredit": "Igor Sporynin / Unsplash"
     },
     {
       "id": "waterfalls",
@@ -380,7 +386,9 @@
         "gynecology": [
           "walking"
         ]
-      }
+      },
+      "photo": "assets/activities/waterfalls.webp",
+      "photoCredit": "lauren barton / Unsplash"
     },
     {
       "id": "boat",
@@ -455,7 +463,9 @@
         "gynecology": [
           "swim"
         ]
-      }
+      },
+      "photo": "assets/activities/boat.webp",
+      "photoCredit": "Igor Sporynin / Unsplash"
     },
     {
       "id": "ancient",
@@ -544,7 +554,9 @@
           "walking",
           "sun"
         ]
-      }
+      },
+      "photo": "assets/activities/ancient.webp",
+      "photoCredit": "Hafizul Hafiz / Unsplash"
     },
     {
       "id": "cablecar",
@@ -600,7 +612,9 @@
           "after": 3
         }
       },
-      "notes": {}
+      "notes": {},
+      "photo": "assets/activities/cablecar.webp",
+      "photoCredit": "Igor Sporynin / Unsplash"
     },
     {
       "id": "cooking",
@@ -661,7 +675,9 @@
         "bariatric": [
           "food"
         ]
-      }
+      },
+      "photo": "assets/activities/cooking.webp",
+      "photoCredit": "Igor Sporynin / Unsplash"
     },
     {
       "id": "bazaar",
@@ -745,7 +761,9 @@
         "gynecology": [
           "crowds"
         ]
-      }
+      },
+      "photo": "assets/activities/bazaar.webp",
+      "photoCredit": "Taeyoon Moon / Unsplash"
     },
     {
       "id": "hammam",
@@ -834,7 +852,9 @@
         "gynecology": [
           "heat"
         ]
-      }
+      },
+      "photo": "assets/activities/hammam.webp",
+      "photoCredit": "Mario La Pergola / Unsplash"
     },
     {
       "id": "jeep",
@@ -923,7 +943,9 @@
         "gynecology": [
           "motion"
         ]
-      }
+      },
+      "photo": "assets/activities/jeep.webp",
+      "photoCredit": "Blake Carpenter / Unsplash"
     }
   ]
 }
