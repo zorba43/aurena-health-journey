@@ -11,8 +11,8 @@ const FEATURE_ICON = {
   dietMenu: 'i-check', walkToClinic: 'i-pin', accessible: 'i-check', laundry: 'i-check', seaView: 'i-globe', adultsOnly: 'i-users'
 };
 
-/** Placeholder rates are flagged until the hotel's contracted rates are in. */
-const rateTag = (h) => (h.demo ? '<em class="demo-tag">DEMO</em>' : h.ratesConfirmed === false ? `<em class="demo-tag">${t('hotel.rateTbc')}</em>` : '');
+/** Only demo hotels are tagged; partner rates are shown as plain prices. */
+const rateTag = (h) => (h.demo ? '<em class="demo-tag">DEMO</em>' : '');
 
 /** Generated vector "postcard" for each hotel — calm Antalya coast, no stock photos. */
 function scene(h) {
