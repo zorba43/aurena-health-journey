@@ -99,8 +99,7 @@
 .sum-grid { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(0, 1.9fr); gap: 20px; margin-top: 24px; align-items: start; }
 @media (max-width: 900px) { .sum-grid { grid-template-columns: 1fr; } }
 .est { position: sticky; top: calc(var(--header-h) + var(--map-h) + 16px); }
-.est__range { font-family: var(--f-serif); font-size: clamp(1.8rem, 3vw, 2.3rem); font-weight: 600; line-height: 1.1; display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
-.est__range i { font-style: normal; color: var(--gold); }
+.est__total { font-family: var(--f-serif); font-size: clamp(1.8rem, 3vw, 2.3rem); font-weight: 600; line-height: 1.1; }
 .est__parts { margin: 14px 0; display: grid; gap: 8px; }
 .est__parts li { display: flex; justify-content: space-between; gap: 10px; font-size: var(--fs-sm); padding-bottom: 8px; border-bottom: 1px dashed var(--line-2); }
 .est__parts span { color: var(--ink-3); }

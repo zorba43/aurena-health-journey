@@ -87,10 +87,22 @@
         "rhinoplasty": {
           "after": 2
         },
-        "eye": {
-          "after": 1
-        },
         "bariatric": {
+          "after": 3
+        },
+        "blepharoplasty": {
+          "after": 2
+        },
+        "facelift": {
+          "after": 3
+        },
+        "abdominoplasty": {
+          "after": 4
+        },
+        "liposuction": {
+          "after": 3
+        },
+        "gynecology": {
           "after": 3
         }
       },
@@ -104,10 +116,22 @@
         "rhinoplasty": [
           "sun"
         ],
-        "eye": [
+        "bariatric": [
+          "walking"
+        ],
+        "blepharoplasty": [
           "sun"
         ],
-        "bariatric": [
+        "facelift": [
+          "sun"
+        ],
+        "abdominoplasty": [
+          "walking"
+        ],
+        "liposuction": [
+          "walking"
+        ],
+        "gynecology": [
           "walking"
         ]
       }
@@ -149,10 +173,22 @@
         "rhinoplasty": {
           "before": 2
         },
-        "eye": {
+        "bariatric": "no",
+        "blepharoplasty": {
           "before": 2
         },
-        "bariatric": "no"
+        "facelift": {
+          "before": 2
+        },
+        "abdominoplasty": {
+          "before": 2
+        },
+        "liposuction": {
+          "before": 2
+        },
+        "gynecology": {
+          "before": 2
+        }
       },
       "notes": {
         "dental": [
@@ -167,10 +203,22 @@
         "rhinoplasty": [
           "alcohol"
         ],
-        "eye": [
+        "bariatric": [
           "alcohol"
         ],
-        "bariatric": [
+        "blepharoplasty": [
+          "alcohol"
+        ],
+        "facelift": [
+          "alcohol"
+        ],
+        "abdominoplasty": [
+          "alcohol"
+        ],
+        "liposuction": [
+          "alcohol"
+        ],
+        "gynecology": [
           "alcohol"
         ]
       }
@@ -210,10 +258,22 @@
         "rhinoplasty": {
           "after": 2
         },
-        "eye": {
-          "after": 1
-        },
         "bariatric": {
+          "after": 3
+        },
+        "blepharoplasty": {
+          "after": 2
+        },
+        "facelift": {
+          "after": 3
+        },
+        "abdominoplasty": {
+          "after": 4
+        },
+        "liposuction": {
+          "after": 3
+        },
+        "gynecology": {
           "after": 3
         }
       },
@@ -221,13 +281,19 @@
         "hair": [
           "sun"
         ],
-        "eye": [
-          "sun"
-        ],
         "breast": [
           "walking"
         ],
         "bariatric": [
+          "walking"
+        ],
+        "abdominoplasty": [
+          "walking"
+        ],
+        "liposuction": [
+          "walking"
+        ],
+        "gynecology": [
           "walking"
         ]
       }
@@ -267,10 +333,22 @@
         "rhinoplasty": {
           "after": 3
         },
-        "eye": {
-          "after": 2
-        },
         "bariatric": {
+          "after": 4
+        },
+        "blepharoplasty": {
+          "after": 3
+        },
+        "facelift": {
+          "after": 4
+        },
+        "abdominoplasty": {
+          "after": 5
+        },
+        "liposuction": {
+          "after": 4
+        },
+        "gynecology": {
           "after": 4
         }
       },
@@ -284,10 +362,22 @@
         "rhinoplasty": [
           "sun"
         ],
-        "eye": [
+        "bariatric": [
+          "walking"
+        ],
+        "blepharoplasty": [
           "sun"
         ],
-        "bariatric": [
+        "facelift": [
+          "sun"
+        ],
+        "abdominoplasty": [
+          "walking"
+        ],
+        "liposuction": [
+          "walking"
+        ],
+        "gynecology": [
           "walking"
         ]
       }
@@ -323,8 +413,12 @@
         "hair": "before",
         "breast": "before",
         "rhinoplasty": "before",
-        "eye": "before",
-        "bariatric": "before"
+        "bariatric": "before",
+        "blepharoplasty": "before",
+        "facelift": "before",
+        "abdominoplasty": "before",
+        "liposuction": "before",
+        "gynecology": "before"
       },
       "notes": {
         "dental": [
@@ -341,11 +435,25 @@
           "sun",
           "swim"
         ],
-        "eye": [
-          "swim"
-        ],
         "bariatric": [
           "motion"
+        ],
+        "blepharoplasty": [
+          "sun",
+          "swim"
+        ],
+        "facelift": [
+          "sun",
+          "swim"
+        ],
+        "abdominoplasty": [
+          "swim"
+        ],
+        "liposuction": [
+          "swim"
+        ],
+        "gynecology": [
+          "swim"
         ]
       }
     },
@@ -382,10 +490,22 @@
         "rhinoplasty": {
           "after": 4
         },
-        "eye": {
-          "after": 3
-        },
         "bariatric": {
+          "after": 5
+        },
+        "blepharoplasty": {
+          "after": 4
+        },
+        "facelift": {
+          "after": 5
+        },
+        "abdominoplasty": {
+          "after": 6
+        },
+        "liposuction": {
+          "after": 5
+        },
+        "gynecology": {
           "after": 5
         }
       },
@@ -403,11 +523,26 @@
         "rhinoplasty": [
           "sun"
         ],
-        "eye": [
-          "sun"
-        ],
         "bariatric": [
           "walking"
+        ],
+        "blepharoplasty": [
+          "sun"
+        ],
+        "facelift": [
+          "sun"
+        ],
+        "abdominoplasty": [
+          "walking",
+          "sun"
+        ],
+        "liposuction": [
+          "walking",
+          "sun"
+        ],
+        "gynecology": [
+          "walking",
+          "sun"
         ]
       }
     },
@@ -446,10 +581,22 @@
         "rhinoplasty": {
           "after": 2
         },
-        "eye": {
-          "after": 1
-        },
         "bariatric": {
+          "after": 3
+        },
+        "blepharoplasty": {
+          "after": 2
+        },
+        "facelift": {
+          "after": 3
+        },
+        "abdominoplasty": {
+          "after": 4
+        },
+        "liposuction": {
+          "after": 3
+        },
+        "gynecology": {
           "after": 3
         }
       },
@@ -490,10 +637,22 @@
         "rhinoplasty": {
           "after": 2
         },
-        "eye": {
-          "after": 1
+        "bariatric": "no",
+        "blepharoplasty": {
+          "after": 2
         },
-        "bariatric": "no"
+        "facelift": {
+          "after": 3
+        },
+        "abdominoplasty": {
+          "after": 3
+        },
+        "liposuction": {
+          "after": 2
+        },
+        "gynecology": {
+          "after": 2
+        }
       },
       "notes": {
         "dental": [
@@ -539,10 +698,22 @@
         "rhinoplasty": {
           "after": 2
         },
-        "eye": {
-          "after": 1
-        },
         "bariatric": {
+          "after": 3
+        },
+        "blepharoplasty": {
+          "after": 2
+        },
+        "facelift": {
+          "after": 3
+        },
+        "abdominoplasty": {
+          "after": 4
+        },
+        "liposuction": {
+          "after": 3
+        },
+        "gynecology": {
           "after": 3
         }
       },
@@ -557,6 +728,21 @@
           "crowds"
         ],
         "bariatric": [
+          "crowds"
+        ],
+        "blepharoplasty": [
+          "crowds"
+        ],
+        "facelift": [
+          "crowds"
+        ],
+        "abdominoplasty": [
+          "crowds"
+        ],
+        "liposuction": [
+          "crowds"
+        ],
+        "gynecology": [
           "crowds"
         ]
       }
@@ -598,10 +784,22 @@
         "rhinoplasty": {
           "before": 1
         },
-        "eye": {
+        "bariatric": {
           "before": 1
         },
-        "bariatric": {
+        "blepharoplasty": {
+          "before": 1
+        },
+        "facelift": {
+          "before": 1
+        },
+        "abdominoplasty": {
+          "before": 1
+        },
+        "liposuction": {
+          "before": 1
+        },
+        "gynecology": {
           "before": 1
         }
       },
@@ -618,10 +816,22 @@
         "rhinoplasty": [
           "heat"
         ],
-        "eye": [
+        "bariatric": [
           "heat"
         ],
-        "bariatric": [
+        "blepharoplasty": [
+          "heat"
+        ],
+        "facelift": [
+          "heat"
+        ],
+        "abdominoplasty": [
+          "heat"
+        ],
+        "liposuction": [
+          "heat"
+        ],
+        "gynecology": [
           "heat"
         ]
       }
@@ -663,10 +873,22 @@
         "rhinoplasty": {
           "before": 1
         },
-        "eye": {
+        "bariatric": {
           "before": 1
         },
-        "bariatric": {
+        "blepharoplasty": {
+          "before": 1
+        },
+        "facelift": {
+          "before": 1
+        },
+        "abdominoplasty": {
+          "before": 1
+        },
+        "liposuction": {
+          "before": 1
+        },
+        "gynecology": {
           "before": 1
         }
       },
@@ -683,10 +905,22 @@
         "rhinoplasty": [
           "motion"
         ],
-        "eye": [
+        "bariatric": [
           "motion"
         ],
-        "bariatric": [
+        "blepharoplasty": [
+          "motion"
+        ],
+        "facelift": [
+          "motion"
+        ],
+        "abdominoplasty": [
+          "motion"
+        ],
+        "liposuction": [
+          "motion"
+        ],
+        "gynecology": [
           "motion"
         ]
       }

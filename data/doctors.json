@@ -1,734 +1,163 @@
 {
-  "_note": "ALL DOCTOR DATA IS DEMO PLACEHOLDER CONTENT. Do not publish. Replace with real, approved profiles (no invented names, photos or reviews).",
-  "demo": true,
+  "_note": "Partner specialists from 'Доктора Аурена.pptx' (Dec 2026). Dr. Arıkan asked not to show a photo. Languages are only those stated by the clinic (Turkish assumed). Treatment assignments for general plastic surgeons are grouped by specialty — confirm with the clinic. The 'team' entry stands in where no named specialist is listed yet.",
+  "demo": false,
   "doctors": [
     {
-      "id": "dental-1",
-      "demo": true,
-      "treatments": [
-        "dental"
-      ],
-      "title": "Dt.",
-      "name": "Dt. A. Demo",
-      "code": "D-01",
-      "specialty": {
-        "en": "Prosthodontist",
-        "de": "Prothetiker",
-        "tr": "Protetik Diş Tedavisi Uzmanı",
-        "ru": "Стоматолог-ортопед"
-      },
-      "years": 14,
-      "languages": [
-        "tr",
-        "en",
-        "de"
-      ],
-      "focus": [
-        "implant",
-        "crowns"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-01. Prosthodontist with 14 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-01. Prothetiker mit 14 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-01. 14 yıllık klinik deneyime sahip Protetik Diş Tedavisi Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-01. Стоматолог-ортопед, клинический опыт 14 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "dental-2",
-      "demo": true,
-      "treatments": [
-        "dental"
-      ],
-      "title": "Dr. Dt.",
-      "name": "Dr. Dt. B. Demo",
-      "code": "D-02",
-      "specialty": {
-        "en": "Oral & Maxillofacial Surgeon",
-        "de": "Mund-, Kiefer- und Gesichtschirurg",
-        "tr": "Ağız, Diş ve Çene Cerrahı",
-        "ru": "Челюстно-лицевой хирург"
-      },
-      "years": 21,
-      "languages": [
-        "tr",
-        "en"
-      ],
-      "focus": [
-        "implant"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-02. Oral & Maxillofacial Surgeon with 21 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-02. Mund-, Kiefer- und Gesichtschirurg mit 21 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-02. 21 yıllık klinik deneyime sahip Ağız, Diş ve Çene Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-02. Челюстно-лицевой хирург, клинический опыт 21 год. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "dental-3",
-      "demo": true,
-      "treatments": [
-        "dental"
-      ],
-      "title": "Dt.",
-      "name": "Dt. C. Demo",
-      "code": "D-03",
-      "specialty": {
-        "en": "Aesthetic Dentist",
-        "de": "Ästhetischer Zahnarzt",
-        "tr": "Estetik Diş Hekimi",
-        "ru": "Эстетический стоматолог"
-      },
-      "years": 9,
-      "languages": [
-        "tr",
-        "en",
-        "ru"
-      ],
-      "focus": [
-        "hollywood",
-        "crowns"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-03. Aesthetic Dentist with 9 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-03. Ästhetischer Zahnarzt mit 9 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-03. 9 yıllık klinik deneyime sahip Estetik Diş Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-03. Эстетический стоматолог, клинический опыт 9 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "hair-1",
-      "demo": true,
-      "treatments": [
-        "hair"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. D. Demo",
-      "code": "D-04",
-      "specialty": {
-        "en": "Plastic, Reconstructive & Aesthetic Surgeon",
-        "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
-        "ru": "Пластический, реконструктивный и эстетический хирург"
-      },
-      "years": 17,
-      "languages": [
-        "tr",
-        "de",
-        "en"
-      ],
-      "focus": [
-        "fue",
-        "dhi"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-04. Plastic, Reconstructive & Aesthetic Surgeon with 17 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-04. Facharzt für Plastische und Ästhetische Chirurgie mit 17 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-04. 17 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-04. Пластический, реконструктивный и эстетический хирург, клинический опыт 17 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "hair-2",
-      "demo": true,
-      "treatments": [
-        "hair"
-      ],
-      "title": "Uzm. Dr.",
-      "name": "Uzm. Dr. E. Demo",
-      "code": "D-05",
-      "specialty": {
-        "en": "Dermatologist",
-        "de": "Dermatologe",
-        "tr": "Dermatoloji Uzmanı",
-        "ru": "Дерматолог"
-      },
-      "years": 12,
-      "languages": [
-        "tr",
-        "en",
-        "ar"
-      ],
-      "focus": [
-        "dhi",
-        "beard"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-05. Dermatologist with 12 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-05. Dermatologe mit 12 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-05. 12 yıllık klinik deneyime sahip Dermatoloji Uzmanı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-05. Дерматолог, клинический опыт 12 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "hair-3",
-      "demo": true,
-      "treatments": [
-        "hair"
-      ],
-      "title": "Dr.",
-      "name": "Dr. F. Demo",
-      "code": "D-06",
-      "specialty": {
-        "en": "Hair Restoration Physician",
-        "de": "Arzt für Haarrestauration",
-        "tr": "Saç Restorasyonu Hekimi",
-        "ru": "Врач по восстановлению волос"
-      },
-      "years": 25,
-      "languages": [
-        "tr",
-        "en",
-        "fr"
-      ],
-      "focus": [
-        "fue",
-        "beard"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-06. Hair Restoration Physician with 25 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-06. Arzt für Haarrestauration mit 25 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-06. 25 yıllık klinik deneyime sahip Saç Restorasyonu Hekimi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-06. Врач по восстановлению волос, клинический опыт 25 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "breast-1",
-      "demo": true,
-      "treatments": [
-        "breast"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. G. Demo",
-      "code": "D-07",
-      "specialty": {
-        "en": "Plastic, Reconstructive & Aesthetic Surgeon",
-        "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
-        "ru": "Пластический, реконструктивный и эстетический хирург"
-      },
-      "years": 11,
-      "languages": [
-        "tr",
-        "en",
-        "de"
-      ],
-      "focus": [
-        "augmentation",
-        "lift"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-07. Plastic, Reconstructive & Aesthetic Surgeon with 11 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-07. Facharzt für Plastische und Ästhetische Chirurgie mit 11 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-07. 11 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-07. Пластический, реконструктивный и эстетический хирург, клинический опыт 11 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "breast-2",
-      "demo": true,
-      "treatments": [
-        "breast"
-      ],
-      "title": "Doç. Dr.",
-      "name": "Doç. Dr. H. Demo",
-      "code": "D-08",
-      "specialty": {
-        "en": "Plastic, Reconstructive & Aesthetic Surgeon",
-        "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
-        "ru": "Пластический, реконструктивный и эстетический хирург"
-      },
-      "years": 19,
-      "languages": [
-        "tr",
-        "en"
-      ],
-      "focus": [
-        "reduction",
-        "lift"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-08. Plastic, Reconstructive & Aesthetic Surgeon with 19 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-08. Facharzt für Plastische und Ästhetische Chirurgie mit 19 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-08. 19 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-08. Пластический, реконструктивный и эстетический хирург, клинический опыт 19 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "breast-3",
-      "demo": true,
-      "treatments": [
-        "breast"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. I. Demo",
-      "code": "D-09",
-      "specialty": {
-        "en": "Plastic, Reconstructive & Aesthetic Surgeon",
-        "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
-        "ru": "Пластический, реконструктивный и эстетический хирург"
-      },
+      "id": "mete-mutlu-erden",
+      "treatments": ["dental"],
+      "name": "Dr. Mete Mutlu Erden",
+      "photo": "assets/doctors/mete-mutlu-erden.webp",
+      "specialty": { "en": "Aesthetic & restorative dentistry", "de": "Ästhetische & restaurative Zahnmedizin", "tr": "Estetik ve restoratif diş hekimliği", "ru": "Эстетическая и реставрационная стоматология" },
       "years": 8,
-      "languages": [
-        "tr",
-        "en",
-        "ru"
-      ],
-      "focus": [
-        "augmentation"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
+      "languages": ["tr", "en"],
+      "focus": ["crowns", "hollywood"],
+      "affiliation": { "en": "Practised in Istanbul and Antalya", "de": "Tätig in Istanbul und Antalya", "tr": "İstanbul ve Antalya'da çalıştı", "ru": "Работал в клиниках Стамбула и Анталии" },
+      "education": ["Istanbul Yeni Yüzyıl University — Faculty of Dentistry"],
+      "memberships": [],
       "bio": {
-        "en": "Demo profile D-09. Plastic, Reconstructive & Aesthetic Surgeon with 8 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-09. Facharzt für Plastische und Ästhetische Chirurgie mit 8 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-09. 8 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-09. Пластический, реконструктивный и эстетический хирург, клинический опыт 8 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Eight years of clinical experience in Istanbul and Antalya. Works in aesthetic and restorative dentistry: smile design, porcelain laminate veneers, zirconia crowns and E.max (pressed glass-ceramic) restorations. Combines modern techniques with aesthetics for a natural look and an individual treatment plan.",
+        "de": "Acht Jahre klinische Erfahrung in Istanbul und Antalya. Schwerpunkte: ästhetische und restaurative Zahnmedizin – Smile Design, Keramik-Veneers, Zirkonkronen und E.max-Restaurationen (Presskeramik). Verbindet moderne Methoden mit Ästhetik für ein natürliches Ergebnis und einen individuellen Behandlungsplan.",
+        "tr": "İstanbul ve Antalya'da sekiz yıllık klinik deneyim. Estetik ve restoratif diş hekimliği: gülüş tasarımı, porselen lamina, zirkonyum kron ve E.max (presleme cam seramik) restorasyonlar. Modern teknikleri estetikle birleştirir; doğal görünüm ve kişiye özel tedavi planı hedefler.",
+        "ru": "Клинический опыт 8 лет, работал в клиниках Стамбула и Анталии. Направления: эстетическая и реставрационная стоматология, дизайн улыбки, керамические виниры, циркониевые коронки и реставрации из E.max (прессованная стеклокерамика). Сочетает современные методики с эстетикой, добиваясь естественного вида, и составляет индивидуальный план лечения."
       }
     },
     {
-      "id": "rhinoplasty-1",
-      "demo": true,
-      "treatments": [
-        "rhinoplasty"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. J. Demo",
-      "code": "D-10",
-      "specialty": {
-        "en": "ENT & Facial Plastic Surgeon",
-        "de": "HNO-Arzt und Gesichtschirurg",
-        "tr": "KBB ve Yüz Plastik Cerrahı",
-        "ru": "ЛОР-хирург и пластический хирург лица"
-      },
-      "years": 16,
-      "languages": [
-        "tr",
-        "de",
-        "en"
-      ],
-      "focus": [
-        "septo",
-        "rhino"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
+      "id": "rehber-marsil",
+      "treatments": ["facelift", "blepharoplasty", "breast", "abdominoplasty", "liposuction"],
+      "name": "Op. Dr. Rehber Marşil",
+      "photo": "assets/doctors/rehber-marsil.webp",
+      "specialty": { "en": "Plastic, reconstructive & aesthetic surgeon", "de": "Facharzt für Plastische, Rekonstruktive & Ästhetische Chirurgie", "tr": "Plastik, rekonstrüktif ve estetik cerrah", "ru": "Пластический, реконструктивный и эстетический хирург" },
+      "years": 12,
+      "languages": ["tr"],
+      "focus": ["endoscopic", "deepplane", "upper", "lower", "circular", "augmentation", "lift", "reduction", "abdo", "lipoabdo", "zone1", "zone23"],
+      "affiliation": { "en": "Additional training at Essen University Hospital, Germany", "de": "Zusatzausbildung am Universitätsklinikum Essen", "tr": "Almanya Essen Üniversite Hastanesi'nde ek eğitim", "ru": "Дополнительное обучение в университетской клинике Essen, Германия" },
+      "education": ["Additional professional training and clinical practice — Essen University Hospital, Germany"],
+      "memberships": [],
       "bio": {
-        "en": "Demo profile D-10. ENT & Facial Plastic Surgeon with 16 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-10. HNO-Arzt und Gesichtschirurg mit 16 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-10. 16 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-10. ЛОР-хирург и пластический хирург лица, клинический опыт 16 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Twelve years of surgical experience in facial and body plastic surgery: endoscopic and deep plane facelifts, facial rejuvenation, blepharoplasty, breast surgery, body contouring and Mommy Makeover. Chooses techniques individually, taking each patient's anatomy, proportions and wishes into account for harmonious, natural results — with particular understanding of the aesthetic preferences of patients from Eastern Europe.",
+        "de": "Zwölf Jahre chirurgische Erfahrung in der plastischen Gesichts- und Körperchirurgie: endoskopisches und Deep-Plane-Facelift, Gesichtsverjüngung, Lidstraffung, Brustchirurgie, Körperkonturierung und Mommy Makeover. Wählt die Methode individuell nach Anatomie, Proportionen und Wünschen – für harmonische, natürliche Ergebnisse.",
+        "tr": "Yüz ve vücut plastik cerrahisinde on iki yıllık deneyim: endoskopik ve deep plane yüz germe, yüz gençleştirme, blefaroplasti, göğüs cerrahisi, vücut şekillendirme ve Mommy Makeover. Tekniği her hastanın anatomisi, oranları ve beklentilerine göre seçer; uyumlu ve doğal sonuçlar hedefler.",
+        "ru": "За 12 лет накопил значительный хирургический опыт. Специализируется на пластической хирургии лица (эндоскопическая подтяжка и Deep Plane) и тела: омоложение лица, блефаропластика, пластика груди, коррекция контуров тела и Mommy Makeover. Подбирает методику индивидуально с учётом анатомии, пропорций и пожеланий пациентки; хорошо понимает особенности славянского типа внешности и эстетические предпочтения пациенток из Восточной Европы."
       }
     },
     {
-      "id": "rhinoplasty-2",
-      "demo": true,
-      "treatments": [
-        "rhinoplasty"
-      ],
-      "title": "Prof. Dr.",
-      "name": "Prof. Dr. K. Demo",
-      "code": "D-11",
-      "specialty": {
-        "en": "ENT & Facial Plastic Surgeon",
-        "de": "HNO-Arzt und Gesichtschirurg",
-        "tr": "KBB ve Yüz Plastik Cerrahı",
-        "ru": "ЛОР-хирург и пластический хирург лица"
-      },
-      "years": 23,
-      "languages": [
-        "tr",
-        "en",
-        "ar"
-      ],
-      "focus": [
-        "revision",
-        "septo"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
+      "id": "cemal-firat",
+      "treatments": ["rhinoplasty", "facelift", "blepharoplasty", "breast", "abdominoplasty", "liposuction"],
+      "name": "Prof. Dr. Cemal Fırat",
+      "photo": "assets/doctors/cemal-firat.webp",
+      "specialty": { "en": "Plastic, reconstructive & aesthetic surgery", "de": "Plastische, Rekonstruktive & Ästhetische Chirurgie", "tr": "Plastik, rekonstrüktif ve estetik cerrahi", "ru": "Пластическая, реконструктивная и эстетическая хирургия" },
+      "years": null,
+      "languages": ["tr", "en"],
+      "focus": [],
+      "affiliation": { "en": "Memorial Antalya Hospital (since 2026)", "de": "Memorial Antalya Hospital (seit 2026)", "tr": "Memorial Antalya Hastanesi (2026'dan beri)", "ru": "Memorial Antalya Hospital (с 2026 г.)" },
       "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
+        "İnönü University — Faculty of Medicine",
+        "İnönü University — Residency in plastic surgery",
+        "Gülhane Military Medical Academy, Ankara — Burn unit"
+      ],
+      "memberships": [
+        "Turkish Society of Plastic, Reconstructive and Aesthetic Surgery",
+        "Reconstructive Microsurgery Association"
       ],
       "bio": {
-        "en": "Demo profile D-11. ENT & Facial Plastic Surgeon with 23 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-11. HNO-Arzt und Gesichtschirurg mit 23 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-11. 23 yıllık klinik deneyime sahip KBB ve Yüz Plastik Cerrahı. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-11. ЛОР-хирург и пластический хирург лица, клинический опыт 23 года. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Plastic surgeon at Memorial Antalya Hospital since 2026; previously at Medical Park Antalya Hospital (2024–2026) and İnönü University, Malatya (2014–2024). Gained additional experience in the burn unit of Gülhane Military Medical Academy, Ankara. Author of scientific publications, including on burn treatment and peripheral nerve regeneration.",
+        "de": "Plastischer Chirurg am Memorial Antalya Hospital seit 2026; zuvor am Medical Park Antalya Hospital (2024–2026) und an der İnönü-Universität in Malatya (2014–2024). Zusätzliche Erfahrung in der Verbrennungsabteilung der Militärmedizinischen Akademie Gülhane, Ankara. Autor wissenschaftlicher Publikationen, u. a. zu Verbrennungen und Nervenregeneration.",
+        "tr": "2026'dan beri Memorial Antalya Hastanesi'nde plastik cerrah; öncesinde Medical Park Antalya Hastanesi (2024–2026) ve Malatya İnönü Üniversitesi (2014–2024). Ankara Gülhane Askeri Tıp Akademisi yanık ünitesinde ek deneyim. Yanık tedavisi ve periferik sinir rejenerasyonu dahil bilimsel yayınları bulunur.",
+        "ru": "С 2026 года — пластический хирург в Memorial Antalya Hospital; ранее работал в Medical Park Antalya Hospital (2024–2026) и в Университете Иненю в Малатье (2014–2024). Дополнительный опыт получил в ожоговом отделении Военно-медицинской академии Гюльхане в Анкаре. Автор научных публикаций, в том числе по лечению ожогов и регенерации периферических нервов."
       }
     },
     {
-      "id": "rhinoplasty-3",
-      "demo": true,
-      "treatments": [
-        "rhinoplasty"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. L. Demo",
-      "code": "D-12",
-      "specialty": {
-        "en": "Plastic, Reconstructive & Aesthetic Surgeon",
-        "de": "Facharzt für Plastische und Ästhetische Chirurgie",
-        "tr": "Plastik, Rekonstrüktif ve Estetik Cerrah",
-        "ru": "Пластический, реконструктивный и эстетический хирург"
-      },
-      "years": 10,
-      "languages": [
-        "tr",
-        "en",
-        "fr"
-      ],
-      "focus": [
-        "rhino"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
+      "id": "ahmet-cosar",
+      "treatments": ["rhinoplasty", "facelift", "blepharoplasty", "breast", "abdominoplasty", "liposuction"],
+      "name": "Op. Dr. Ahmet Coşar",
+      "photo": "assets/doctors/ahmet-cosar.webp",
+      "specialty": { "en": "Plastic, reconstructive & aesthetic surgeon", "de": "Facharzt für Plastische, Rekonstruktive & Ästhetische Chirurgie", "tr": "Plastik, rekonstrüktif ve estetik cerrah", "ru": "Пластический, реконструктивный и эстетический хирург" },
+      "years": null,
+      "languages": ["tr"],
+      "focus": ["rhino", "augmentation", "lift", "zone1", "zone23", "bbl"],
+      "affiliation": { "en": "Medical Park Antalya Hospital", "de": "Medical Park Antalya Hospital", "tr": "Medical Park Antalya Hastanesi", "ru": "Medical Park Antalya Hospital" },
       "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
+        "Istanbul University — Faculty of Medicine (2018)",
+        "Eskişehir Osmangazi University — Residency in plastic, reconstructive & aesthetic surgery (2019–2024)",
+        "Facial aesthetic surgery fellowship with Dr. Mehmet Gencer; EPCD programme"
+      ],
+      "memberships": [
+        "Turkish Society of Plastic, Reconstructive and Aesthetic Surgery (TPRECD)",
+        "International Society of Aesthetic Plastic Surgery (ISAPS)"
       ],
       "bio": {
-        "en": "Demo profile D-12. Plastic, Reconstructive & Aesthetic Surgeon with 10 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-12. Facharzt für Plastische und Ästhetische Chirurgie mit 10 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-12. 10 yıllık klinik deneyime sahip Plastik, Rekonstrüktif ve Estetik Cerrah. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-12. Пластический, реконструктивный и эстетический хирург, клинический опыт 10 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Focuses on facial and breast aesthetic surgery, body contouring and liposuction, breast reconstruction, maxillofacial surgery, microsurgery and non-surgical aesthetic procedures. Regularly attends national congresses and specialist courses, including cadaver facelift and microsurgery courses.",
+        "de": "Schwerpunkte: ästhetische Gesichts- und Brustchirurgie, Körperkonturierung und Fettabsaugung, Brustrekonstruktion, Kiefer-Gesichts-Chirurgie, Mikrochirurgie sowie nicht-operative Ästhetik. Besucht regelmäßig nationale Kongresse und Fachkurse, u. a. zu Facelift und Mikrochirurgie.",
+        "tr": "Yüz ve göğüs estetiği, vücut şekillendirme ve liposuction, meme rekonstrüksiyonu, maksillofasiyal cerrahi, mikrocerrahi ve cerrahi olmayan estetik uygulamalar üzerine çalışır. Kadavra üzerinde yüz germe ve mikrocerrahi kursları dahil ulusal kongre ve kurslara düzenli katılır.",
+        "ru": "Основные направления: эстетическая хирургия лица и груди, контурная пластика тела и липосакция, реконструкция груди, челюстно-лицевая хирургия, микрохирургия и нехирургические эстетические процедуры. Регулярно посещает национальные конгрессы и профильные курсы, в том числе по подтяжке лица на анатомическом материале и микрохирургии."
       }
     },
     {
-      "id": "eye-1",
-      "demo": true,
-      "treatments": [
-        "eye"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. M. Demo",
-      "code": "D-13",
-      "specialty": {
-        "en": "Ophthalmologist — Refractive Surgery",
-        "de": "Augenarzt – Refraktive Chirurgie",
-        "tr": "Göz Hastalıkları Uzmanı — Refraktif Cerrahi",
-        "ru": "Офтальмолог — рефракционная хирургия"
-      },
-      "years": 13,
-      "languages": [
-        "tr",
-        "en",
-        "de"
-      ],
-      "focus": [
-        "lasik",
-        "prk"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
+      "id": "cagri-berk-arikan",
+      "treatments": ["hair", "rhinoplasty", "breast", "abdominoplasty", "liposuction"],
+      "name": "Dr. Çağrı Berk Arıkan",
+      "photo": null,
+      "specialty": { "en": "Plastic surgery & hair transplantation", "de": "Plastische Chirurgie & Haartransplantation", "tr": "Plastik cerrahi ve saç ekimi", "ru": "Пластическая хирургия и пересадка волос" },
+      "years": null,
+      "languages": ["tr"],
+      "focus": ["dhi", "beard"],
+      "affiliation": { "en": "Practising in Antalya", "de": "Tätig in Antalya", "tr": "Antalya'da çalışıyor", "ru": "Практикует в Анталье" },
       "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
+        "Süleyman Demirel University — Faculty of Medicine (2017)",
+        "Selçuk University — Residency in plastic, reconstructive & aesthetic surgery (2017–2023)"
       ],
+      "memberships": ["Turkish Society of Plastic, Reconstructive and Aesthetic Surgery"],
       "bio": {
-        "en": "Demo profile D-13. Ophthalmologist — Refractive Surgery with 13 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-13. Augenarzt – Refraktive Chirurgie mit 13 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-13. 13 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Refraktif Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-13. Офтальмолог — рефракционная хирургия, клинический опыт 13 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Plastic surgeon in Antalya specialising in plastic surgery and hair transplantation. First prize in the experimental category at the 45th National Congress of the Turkish Society of Plastic Surgery. Takes an individual approach: careful surgical planning, detailed consultation and close follow-up after the operation.",
+        "de": "Plastischer Chirurg in Antalya mit Schwerpunkt plastische Chirurgie und Haartransplantation. Erster Preis in der experimentellen Kategorie beim 45. Nationalen Kongress der Türkischen Gesellschaft für Plastische Chirurgie. Individuelles Vorgehen: sorgfältige Planung, ausführliche Beratung und enge Nachsorge.",
+        "tr": "Antalya'da plastik cerrahi ve saç ekimi alanında çalışan plastik cerrah. Türk Plastik Cerrahi Derneği 45. Ulusal Kongresi'nde deneysel kategoride birincilik ödülü. Her hastaya bireysel yaklaşır: dikkatli planlama, ayrıntılı konsültasyon ve ameliyat sonrası yakın takip.",
+        "ru": "Практикует в Анталье, специализируется на пластической хирургии и пересадке волос. Получил первый приз в экспериментальной категории на 45-м Национальном конгрессе Турецкого общества пластической хирургии. К каждому пациенту подходит индивидуально: тщательно планирует операцию, подробно консультирует и наблюдает в послеоперационный период."
       }
     },
     {
-      "id": "eye-2",
-      "demo": true,
-      "treatments": [
-        "eye"
-      ],
-      "title": "Doç. Dr.",
-      "name": "Doç. Dr. N. Demo",
-      "code": "D-14",
-      "specialty": {
-        "en": "Ophthalmologist — Cornea",
-        "de": "Augenarzt – Hornhaut",
-        "tr": "Göz Hastalıkları Uzmanı — Kornea",
-        "ru": "Офтальмолог — роговица"
-      },
-      "years": 20,
-      "languages": [
-        "tr",
-        "en"
-      ],
-      "focus": [
-        "prk",
-        "lasik"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
+      "id": "alihan-gurkan",
+      "treatments": ["bariatric"],
+      "name": "Prof. Dr. Alihan Gürkan",
+      "photo": "assets/doctors/alihan-gurkan.webp",
+      "specialty": { "en": "General surgery · obesity surgery", "de": "Allgemeinchirurgie · Adipositaschirurgie", "tr": "Genel cerrahi · obezite cerrahisi", "ru": "Общая хирургия · хирургия ожирения" },
+      "years": null,
+      "languages": ["tr", "en"],
+      "focus": ["sleeve", "balloon"],
+      "affiliation": { "en": "Head of General Surgery, Antalya clinic", "de": "Leiter der Allgemeinchirurgie, Klinik in Antalya", "tr": "Genel Cerrahi Bölüm Başkanı, Antalya", "ru": "Руководитель отделения общей хирургии, Анталья" },
       "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
+        "Akdeniz University — Faculty of Medicine",
+        "Surgical training in Istanbul",
+        "Fellowships: Mount Sinai (New York), MD Anderson Cancer Center (Texas), Royal Prince Alfred (Sydney)"
+      ],
+      "memberships": [
+        "Turkish Surgical Society",
+        "American Society of Transplant Surgeons (ASTS)",
+        "Mediterranean Society of Surgery"
       ],
       "bio": {
-        "en": "Demo profile D-14. Ophthalmologist — Cornea with 20 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-14. Augenarzt – Hornhaut mit 20 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-14. 20 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Kornea. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-14. Офтальмолог — роговица, клинический опыт 20 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Heads the general surgery department of a clinic in Antalya, performing sleeve gastrectomy and placing intragastric balloons for the treatment of obesity. For more than ten years he taught surgery at Akdeniz and Acıbadem universities, where he chaired the department of general surgery.",
+        "de": "Leitet die Allgemeinchirurgie einer Klinik in Antalya und führt Schlauchmagen-Operationen sowie Magenballon-Behandlungen bei Adipositas durch. Lehrte über zehn Jahre Chirurgie an den Universitäten Akdeniz und Acıbadem und leitete dort die Abteilung für Allgemeinchirurgie.",
+        "tr": "Antalya'da bir kliniğin genel cerrahi bölümünü yönetir; obezite tedavisinde tüp mide ameliyatı ve mide balonu uygulamaları yapar. On yılı aşkın süre Akdeniz ve Acıbadem üniversitelerinde cerrahi dersleri vermiş, genel cerrahi anabilim dalı başkanlığı yapmıştır.",
+        "ru": "Руководит отделением общей хирургии в клинике Анталии. Выполняет рукавную резекцию желудка и устанавливает внутрижелудочные баллоны для лечения ожирения. Более десяти лет преподавал хирургию в университетах Акдениз и Аджыбадем, где возглавлял кафедру общей хирургии."
       }
     },
     {
-      "id": "eye-3",
-      "demo": true,
-      "treatments": [
-        "eye"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. O. Demo",
-      "code": "D-15",
-      "specialty": {
-        "en": "Ophthalmologist — Cataract & Lens",
-        "de": "Augenarzt – Katarakt & Linse",
-        "tr": "Göz Hastalıkları Uzmanı — Katarakt ve Mercek",
-        "ru": "Офтальмолог — катаракта и хрусталик"
-      },
-      "years": 7,
-      "languages": [
-        "tr",
-        "en",
-        "ru"
-      ],
-      "focus": [
-        "lens"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
+      "id": "team-gynecology",
+      "team": true,
+      "treatments": ["gynecology"],
+      "name": { "en": "Aurena gynaecology team", "de": "Aurena Gynäkologie-Team", "tr": "Aurena jinekoloji ekibi", "ru": "Команда гинекологов Aurena" },
+      "photo": null,
+      "specialty": { "en": "Aesthetic gynaecology", "de": "Ästhetische Gynäkologie", "tr": "Estetik jinekoloji", "ru": "Эстетическая гинекология" },
+      "years": null,
+      "languages": ["tr", "en"],
+      "focus": [],
+      "education": [],
+      "memberships": [],
       "bio": {
-        "en": "Demo profile D-15. Ophthalmologist — Cataract & Lens with 7 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-15. Augenarzt – Katarakt & Linse mit 7 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-15. 7 yıllık klinik deneyime sahip Göz Hastalıkları Uzmanı — Katarakt ve Mercek. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-15. Офтальмолог — катаракта и хрусталик, клинический опыт 7 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "bariatric-1",
-      "demo": true,
-      "treatments": [
-        "bariatric"
-      ],
-      "title": "Op. Dr.",
-      "name": "Op. Dr. P. Demo",
-      "code": "D-16",
-      "specialty": {
-        "en": "General Surgeon — Bariatric & Metabolic",
-        "de": "Allgemeinchirurg – Adipositas & Metabolik",
-        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi",
-        "ru": "Общий хирург — бариатрическая и метаболическая хирургия"
-      },
-      "years": 18,
-      "languages": [
-        "tr",
-        "de",
-        "en"
-      ],
-      "focus": [
-        "sleeve",
-        "bypass"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-16. General Surgeon — Bariatric & Metabolic with 18 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-16. Allgemeinchirurg – Adipositas & Metabolik mit 18 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-16. 18 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-16. Общий хирург — бариатрическая и метаболическая хирургия, клинический опыт 18 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "bariatric-2",
-      "demo": true,
-      "treatments": [
-        "bariatric"
-      ],
-      "title": "Prof. Dr.",
-      "name": "Prof. Dr. Q. Demo",
-      "code": "D-17",
-      "specialty": {
-        "en": "General Surgeon — Bariatric & Metabolic",
-        "de": "Allgemeinchirurg – Adipositas & Metabolik",
-        "tr": "Genel Cerrah — Bariatrik ve Metabolik Cerrahi",
-        "ru": "Общий хирург — бариатрическая и метаболическая хирургия"
-      },
-      "years": 15,
-      "languages": [
-        "tr",
-        "en",
-        "ar"
-      ],
-      "focus": [
-        "bypass"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-17. General Surgeon — Bariatric & Metabolic with 15 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-17. Allgemeinchirurg – Adipositas & Metabolik mit 15 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-17. 15 yıllık klinik deneyime sahip Genel Cerrah — Bariatrik ve Metabolik Cerrahi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-17. Общий хирург — бариатрическая и метаболическая хирургия, клинический опыт 15 лет. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
-      }
-    },
-    {
-      "id": "bariatric-3",
-      "demo": true,
-      "treatments": [
-        "bariatric"
-      ],
-      "title": "Uzm. Dr.",
-      "name": "Uzm. Dr. R. Demo",
-      "code": "D-18",
-      "specialty": {
-        "en": "Gastroenterologist — Endoscopy",
-        "de": "Gastroenterologe – Endoskopie",
-        "tr": "Gastroenteroloji Uzmanı — Endoskopi",
-        "ru": "Гастроэнтеролог — эндоскопия"
-      },
-      "years": 22,
-      "languages": [
-        "tr",
-        "en",
-        "fr"
-      ],
-      "focus": [
-        "balloon"
-      ],
-      "certificates": [
-        "[Board certification — placeholder]",
-        "[Professional society membership — placeholder]",
-        "[Advanced training certificate — placeholder]"
-      ],
-      "education": [
-        "[Medical faculty — placeholder]",
-        "[Specialty training — placeholder]"
-      ],
-      "bio": {
-        "en": "Demo profile D-18. Gastroenterologist — Endoscopy with 22 years of clinical experience. Plans each procedure after an individual examination and explains options, benefits and risks in a clear, informative way.",
-        "de": "Demo-Profil D-18. Gastroenterologe – Endoskopie mit 22 Jahren klinischer Erfahrung. Plant jeden Eingriff nach einer individuellen Untersuchung und erläutert Möglichkeiten, Nutzen und Risiken sachlich und verständlich.",
-        "tr": "Demo profil D-18. 22 yıllık klinik deneyime sahip Gastroenteroloji Uzmanı — Endoskopi. Her işlemi bireysel muayene sonrasında planlar; seçenekleri, faydaları ve riskleri açık ve bilgilendirici bir dille anlatır.",
-        "ru": "Демо-профиль D-18. Гастроэнтеролог — эндоскопия, клинический опыт 22 года. Планирует каждую процедуру после индивидуального осмотра и понятно, информативно объясняет варианты, пользу и риски."
+        "en": "Your coordinator matches you with a gynaecology specialist of our partner clinic after the pre-consultation. You will receive the specialist's full profile before you travel.",
+        "de": "Ihr Koordinator stellt Ihnen nach der Vorbesprechung eine Fachärztin bzw. einen Facharzt unserer Partnerklinik zur Seite. Das vollständige Profil erhalten Sie vor der Reise.",
+        "tr": "Ön görüşmenin ardından koordinatörünüz sizi partner kliniğimizin bir jinekoloji uzmanıyla eşleştirir. Uzmanın tam profilini seyahatten önce alırsınız.",
+        "ru": "После предварительной консультации координатор подберёт вам гинеколога нашей партнёрской клиники. Полный профиль специалиста вы получите до поездки."
       }
     }
   ]

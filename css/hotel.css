@@ -73,3 +73,13 @@
   .transfer__text { grid-column: 2 / -1; }
   .transfer__price { grid-column: 1 / 3; }
 }
+
+.stay-note { display: flex; align-items: flex-start; gap: 8px; margin: -6px 0 14px; font-size: var(--fs-sm); color: var(--ink-3, var(--ink)); }
+.stay-note svg { flex: none; margin-top: 2px; color: var(--sage, var(--gold)); }
+.room__price .demo-tag, .hcard__from .demo-tag { margin-inline-start: 4px; letter-spacing: .06em; text-transform: uppercase; }
+
+/* Hotel-supplied photos (data/hotels.json: photos[] and rooms[].photo); the vector scene stays as fallback. */
+.hcard__photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+.room.has-photo { grid-template-columns: 84px 1fr auto; }
+.room__photo { width: 84px; height: 64px; object-fit: cover; border-radius: var(--r-sm); }
+@media (max-width: 520px) { .room.has-photo { grid-template-columns: 64px 1fr; } .room.has-photo .room__photo { width: 64px; height: 56px; } .room.has-photo .room__price { grid-column: 1 / -1; } }

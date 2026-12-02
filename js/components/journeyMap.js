@@ -102,7 +102,7 @@ function stopValue(step, s) {
       const sub = getSub(tr, s.treatment.sub);
       return sub ? `${L(tr.short || tr.name)} · ${L(sub.name)}` : L(tr.name);
     }
-    case 'doctor': return getDoctor(s.doctor)?.name || '';
+    case 'doctor': return L(getDoctor(s.doctor)?.name);
     case 'dates': return s.dateIn && s.dateOut ? `${formatShort(s.dateIn)} – ${formatShort(s.dateOut)}` : '';
     case 'hotel': {
       const h = getHotel(s.hotel);

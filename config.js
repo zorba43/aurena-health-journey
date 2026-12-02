@@ -20,9 +20,6 @@ window.AURENA_CONFIG = {
   // Flat demo price for VIP transfers (airport ↔ hotel ↔ clinic, full stay).
   transferPrice: 180,
 
-  // Estimated package range multiplier (lower bound × this = upper bound).
-  estimateSpread: 1.25,
-
   // Supported languages. Add 'ar' (RTL) here once data/i18n/ar.json and content translations exist.
   languages: ['en', 'de', 'tr', 'ru'],
   rtlLanguages: ['ar'],

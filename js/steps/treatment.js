@@ -13,8 +13,18 @@ const veins = `<svg class="pcard__veins" viewBox="0 0 400 300" preserveAspectRat
 
 function priceLine(tr) {
   if (!tr.showPrice) return `<p class="tcard__price is-muted">${t('treatment.priceOnRequest')}</p>`;
-  return `<p class="tcard__price"><span>${t('treatment.priceFrom')}</span> <b>${formatMoney(tr.priceFrom)}</b> <em class="demo-tag">DEMO</em></p>`;
+  return `<p class="tcard__price"><span>${t('treatment.priceFrom')}</span> <b>${formatMoney(tr.priceFrom)}</b>${tr.demo ? ' <em class="demo-tag">DEMO</em>' : ''}</p>`;
 }
+
+/** "1–2 nights in hospital + 5 in hotel" — only for treatments with a hospital stay. */
+function stayBreakdown(tr) {
+  const [lo, hi] = Array.isArray(tr.hospitalNights) ? tr.hospitalNights : [tr.hospitalNights || 0, tr.hospitalNights || 0];
+  if (!hi) return '';
+  const hospital = lo && lo !== hi ? `${lo}–${hi}` : String(hi);
+  return `<p class="tcard__note tcard__note--stay">${icon('i-clinic', 14)}${t('treatment.stayBreakdown', { hospital, h: hi, o: tr.hotelNights ?? (tr.recommendedStayNights - hi) })}</p>`;
+}
+
+const unitLabel = (s) => (s.unit === 'tooth' ? ` <small>${t('treatment.perTooth')}</small>` : '');
 
 function card(tr, i, selectedId) {
   const sel = tr.id === selectedId;
@@ -34,7 +44,9 @@ function card(tr, i, selectedId) {
           <div>${icon('i-clock', 16)}<dt>${t('treatment.duration')}</dt><dd>${L(tr.duration)}</dd></div>
           <div>${icon('i-moon', 16)}<dt>${t('treatment.stay')}</dt><dd>${t('common.nights', { n: tr.recommendedStayNights })}</dd></div>
         </dl>
-        ${tr.twoVisits ? `<p class="tcard__note">${icon('i-calendar', 14)}${t('treatment.twoVisits')}</p>` : ''}
+        ${stayBreakdown(tr)}
+        ${tr.twoVisits ? `<p class="tcard__note">${icon('i-calendar', 14)}${tr.visitNote ? L(tr.visitNote) : t('treatment.twoVisits')}</p>` : ''}
+        ${tr.perk ? `<p class="tcard__note tcard__note--perk">${icon('i-award', 14)}${L(tr.perk)}</p>` : ''}
         <div class="pcard__foot">
           ${priceLine(tr)}
           <button type="button" class="btn btn--sm ${sel ? 'btn--ink' : 'btn--ghost'} pcard__cta" data-select>
@@ -62,7 +74,7 @@ function subPanel(tr, subId) {
           <button type="button" role="radio" class="chip-card ${s.id === subId ? 'is-on' : ''}" aria-checked="${s.id === subId}" data-sub="${s.id}">
             <span class="chip-card__radio"></span>
             <span class="chip-card__name">${L(s.name)}</span>
-            ${tr.showPrice ? `<span class="chip-card__price">${t('common.from')} ${formatMoney(s.priceFrom)}</span>` : ''}
+            ${tr.showPrice ? `<span class="chip-card__price">${t('common.from')} ${formatMoney(s.priceFrom)}${unitLabel(s)}</span>` : ''}
           </button>`).join('')}
       </div>
       <p class="subpanel__hint">${icon('i-info', 16)}${t('treatment.variantHint')}</p>

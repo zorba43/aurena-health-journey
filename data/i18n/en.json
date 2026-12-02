@@ -63,7 +63,9 @@
     "hint": "Choose a treatment to continue",
     "subHint": "Choose a procedure to continue",
     "twoVisits": "Usually planned in two visits",
-    "demoPrice": "Demo price"
+    "demoPrice": "Demo price",
+    "stayBreakdown": "{hospital} {h|night|nights} in hospital + {o} {o|night|nights} in hotel",
+    "perTooth": "/ tooth"
   },
   "doctor": {
     "title": "Meet the <em>specialists</em>",
@@ -83,7 +85,9 @@
     "demoBanner": "All specialist profiles are demo placeholders — real profiles will be added by the clinic.",
     "hint": "Choose a specialist to continue",
     "noPreference": "No preference — let the coordinator match me",
-    "noPreferenceName": "Coordinator match"
+    "noPreferenceName": "Coordinator match",
+    "affiliation": "Practice",
+    "teamTag": "Matched by your coordinator"
   },
   "dates": {
     "title": "When would you like to <em>travel</em>?",
@@ -131,7 +135,9 @@
     "hint": "Choose a hotel and a room to continue",
     "nightsBadge": "Your stay: {n} {n|night|nights}",
     "warning": "Note",
-    "demo": "Demo hotel"
+    "demo": "Demo hotel",
+    "rateTbc": "Rate to be confirmed",
+    "hospitalNote": "{h} {h|night|nights} in hospital are part of your treatment — the hotel is booked for {o} {o|night|nights}."
   },
   "features": {
     "quietRoom": "Quiet rooms",
@@ -147,7 +153,8 @@
     "poolRestriction": "Pool & sea: wait for your surgeon's approval after surgery",
     "noSpa": "Hammam & sauna not suitable during early recovery",
     "noElevator": "Historic building: stairs only, no elevator",
-    "distance": "Longer drive to the clinic — VIP transfer recommended"
+    "distance": "Longer drive to the clinic — VIP transfer recommended",
+    "adultsOnly": "Adults & ages 12+ only"
   },
   "summary": {
     "title": "Your <em>treatment passport</em>",
@@ -233,7 +240,7 @@
     "cookieSettings": "Cookie settings",
     "licence": "Licence",
     "disclaimer": "This website does not provide medical advice. All information is general and does not replace an individual examination by a physician. Results vary from person to person.",
-    "demoNote": "Doctors, hotels, prices and trust figures shown are demo placeholders."
+    "demoNote": "Treatment prices are starting prices — your final quote follows the consultation. Hotel rates and trust figures are still to be confirmed."
   },
   "legal": {
     "placeholderNote": "Placeholder text — to be replaced by the final legal text reviewed by counsel.",

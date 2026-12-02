@@ -27,27 +27,42 @@ function portrait(seed) {
   </svg>`;
 }
 
+/** Real photo when the clinic supplied one (and the doctor agreed), otherwise the line portrait. */
+function picture(d, seed) {
+  if (d.photo) return `<img class="dportrait dportrait--photo" src="${esc(d.photo)}" alt="${esc(L(d.name))}" loading="lazy" decoding="async">`;
+  return portrait(seed);
+}
+
+const demoTag = (d, extra = '') => (d.demo ? `<em class="demo-tag ${extra}">DEMO${d.code ? ' · ' + d.code : ''}</em>` : '');
+
+/** Short facts row shared by the card and the profile. */
+function facts(d, full) {
+  const out = [];
+  if (d.years) out.push(`<li>${icon('i-award', 16)}${t('doctor.years', { n: d.years })}</li>`);
+  if (d.languages?.length) out.push(`<li>${icon('i-globe', 16)}${full ? `<span>${d.languages.map((l) => `${flag(l)} ${langName(l)}`).join('<br>')}</span>` : flags(d.languages)}</li>`);
+  if (d.team) out.push(`<li>${icon('i-users', 16)}${t('doctor.teamTag')}</li>`);
+  else if (d.affiliation) out.push(`<li>${icon('i-clinic', 16)}<span>${esc(L(d.affiliation))}</span></li>`);
+  if (!full && d.memberships?.length) out.push(`<li>${icon('i-seal', 16)}${t('doctor.memberships')}: ${d.memberships.length}</li>`);
+  return out.join('');
+}
+
 function flags(langs) { return `<span class="flags">${langs.map((l) => flag(l)).join('')}</span>`; }
 
 function card(d, i, selectedId) {
   const sel = d.id === selectedId;
   return `
   <div class="swiper-slide dslide" data-id="${d.id}">
-    <article class="pcard dcard ${sel ? 'is-selected' : ''}" aria-label="${esc(d.name)}">
+    <article class="pcard dcard ${sel ? 'is-selected' : ''}" aria-label="${esc(L(d.name))}">
       <div class="dcard__portrait">
-        ${portrait(i)}
-        <em class="demo-tag dcard__demo">DEMO · ${d.code}</em>
+        ${picture(d, i)}
+        ${demoTag(d, 'dcard__demo')}
         <span class="pcard__check">${icon('i-check', 16)}</span>
         ${sel ? sealSvg() : ''}
       </div>
       <div class="pcard__body">
         <p class="dcard__spec">${L(d.specialty)}</p>
-        <h2 class="pcard__title">${esc(d.name)}</h2>
-        <ul class="dcard__facts">
-          <li>${icon('i-award', 16)}${t('doctor.years', { n: d.years })}</li>
-          <li>${icon('i-globe', 16)}${flags(d.languages)}</li>
-          <li>${icon('i-seal', 16)}${t('doctor.certificates')}: ${d.certificates.length} <em class="demo-tag">DEMO</em></li>
-        </ul>
+        <h2 class="pcard__title">${esc(L(d.name))}</h2>
+        <ul class="dcard__facts">${facts(d, false)}</ul>
         <p class="pcard__desc dcard__bio">${esc(L(d.bio))}</p>
         <div class="pcard__foot">
           <button type="button" class="btn btn--text dcard__profile" data-no-select data-profile="${d.id}">${t('doctor.viewProfile')}</button>
@@ -90,27 +105,25 @@ function stampSeal(article) {
     .fromTo(host, { '--ripple': 0 }, { '--ripple': 1, duration: 0.8, ease: 'power2.out' }, '<');
 }
 
-function profileHtml(d, tr) {
-  const focus = d.focus.map((f) => L(getSub(tr, f)?.name)).filter(Boolean);
+function profileHtml(d, tr, seed) {
+  const focus = (d.focus || []).map((f) => L(getSub(tr, f)?.name)).filter(Boolean);
+  const list = (items) => `<ul class="profile__list">${items.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>`;
+  const tag = d.demo ? ' <em class="demo-tag">DEMO</em>' : '';
   return `
   <div class="profile">
     <div class="profile__side">
-      <div class="profile__portrait">${portrait(Number(d.code.slice(2)) - 1)}<em class="demo-tag dcard__demo">DEMO · ${d.code}</em></div>
-      <ul class="profile__facts">
-        <li>${icon('i-award', 16)}${t('doctor.years', { n: d.years })}</li>
-        <li>${icon('i-globe', 16)}<span>${d.languages.map((l) => `${flag(l)} ${langName(l)}`).join('<br>')}</span></li>
-      </ul>
+      <div class="profile__portrait">${picture(d, seed)}${demoTag(d, 'dcard__demo')}</div>
+      <ul class="profile__facts">${facts(d, true)}</ul>
     </div>
     <div class="profile__main">
       <p class="dcard__spec">${L(d.specialty)}</p>
-      <h3 class="profile__name">${esc(d.name)}</h3>
+      <h3 class="profile__name">${esc(L(d.name))}</h3>
       <h4 class="profile__h">${t('doctor.bio')}</h4>
       <p>${esc(L(d.bio))}</p>
       ${focus.length ? `<h4 class="profile__h">${t('doctor.focus')}</h4><p class="profile__chips">${focus.map((f) => `<span>${f}</span>`).join('')}</p>` : ''}
-      <h4 class="profile__h">${t('doctor.education')} <em class="demo-tag">DEMO</em></h4>
-      <ul class="profile__list">${d.education.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-      <h4 class="profile__h">${t('doctor.certificates')} <em class="demo-tag">DEMO</em></h4>
-      <ul class="profile__list">${d.certificates.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      ${d.education?.length ? `<h4 class="profile__h">${t('doctor.education')}${tag}</h4>${list(d.education)}` : ''}
+      ${d.memberships?.length ? `<h4 class="profile__h">${t('doctor.memberships')}${tag}</h4>${list(d.memberships)}` : ''}
+      ${d.certificates?.length ? `<h4 class="profile__h">${t('doctor.certificates')}${tag}</h4>${list(d.certificates)}` : ''}
       <p class="profile__info">${icon('i-info', 16)}<span>${t('doctor.infoOnly')}</span></p>
     </div>
   </div>`;
@@ -126,7 +139,7 @@ export function render(ctx) {
     step: 'doctor',
     title: t('doctor.title'),
     lead: t('doctor.lead', { treatment: L(tr.name) }),
-    body: `<p class="demo-banner">${icon('i-info', 16)}<span>${t('doctor.demoBanner')}</span><em class="demo-tag">DEMO</em></p>
+    body: `${list.some((d) => d.demo) ? `<p class="demo-banner">${icon('i-info', 16)}<span>${t('doctor.demoBanner')}</span><em class="demo-tag">DEMO</em></p>` : ''}
            ${carouselMarkup(list.map((d, i) => card(d, i, s.doctor)).join(''), 'carousel--doctor')}`
   });
   let swiper;
@@ -158,8 +171,8 @@ export function render(ctx) {
     const d = getDoctor(b.dataset.profile);
     openModal({
       wide: true,
-      label: d.name,
-      html: profileHtml(d, tr),
+      label: L(d.name),
+      html: profileHtml(d, tr, list.indexOf(d)),
       footer: `<button class="btn btn--ghost" data-close>${t('common.close')}</button>
                <button class="btn btn--gold" data-choose="${d.id}">${t('doctor.select')}</button>`,
       onMount: (m) => m.panel.addEventListener('click', (ev) => {

@@ -151,7 +151,7 @@ export function whatsappSummary() {
   const lines = [t('wa.greeting')];
   if (tr) lines.push(`• ${t('map.treatment')}: ${L(tr.name)}${getSub(tr, s.treatment.sub) ? ' — ' + L(getSub(tr, s.treatment.sub).name) : ''}`);
   const d = getDoctor(s.doctor);
-  if (d) lines.push(`• ${t('map.doctor')}: ${d.name} (demo)`);
+  if (d) lines.push(`• ${t('map.doctor')}: ${L(d.name)}`);
   if (s.dateIn && s.dateOut) lines.push(`• ${t('map.dates')}: ${s.dateIn} → ${s.dateOut} (${t('map.nightsShort', { n: nights(s) })})`);
   const h = getHotel(s.hotel);
   const r = getRoom(h, s.room);

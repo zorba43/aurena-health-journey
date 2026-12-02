@@ -190,3 +190,10 @@ body[data-view="welcome"] .stage { display: none; }
 .profile__chips span { padding: 6px 12px; border-radius: var(--r-pill); background: var(--cream); font-size: var(--fs-sm); }
 .profile__info { display: flex; gap: 10px; margin-top: 20px; padding: 12px 14px; border-radius: var(--r-md); background: var(--sage-pale); color: var(--ink-2); font-size: var(--fs-sm); }
 .profile__info svg { flex: none; color: var(--sage); margin-top: 2px; }
+
+/* Real specialist photos (portrait crops shown in landscape frames). */
+.dportrait--photo { display: block; object-position: 50% 16%; background: var(--ivory); }
+.profile__portrait .dportrait--photo { object-position: 50% 12%; }
+.tcard__note--stay { color: var(--ink-3, var(--ink)); }
+.tcard__note--perk { color: var(--gold-deep, var(--gold)); font-weight: 600; }
+.tcard__note + .tcard__note { margin-top: -4px; }

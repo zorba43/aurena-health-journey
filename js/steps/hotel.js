@@ -1,15 +1,18 @@
 // Step 4 — partner hotel carousel, in-card room selection, nights calculation, VIP transfer.
 import { t, L, formatMoney, formatDate } from '../i18n.js';
 import { store } from '../store.js';
-import { db, getHotel, getRoom, nights, roomsNeeded } from '../data.js';
+import { db, getHotel, getRoom, nights, hotelNights, hospitalNights, roomsNeeded } from '../data.js';
 import { stepShell } from '../components/stepShell.js';
 import { carouselMarkup, initCarousel } from '../components/carousel.js';
 import { $, $$, icon, dur, esc, seeded, revealSafely } from '../utils.js';
 
 const FEATURE_ICON = {
   quietRoom: 'i-moon', roomService: 'i-clock', nurseOnCall: 'i-shield', elevator: 'i-arrow', blackout: 'i-moon',
-  dietMenu: 'i-check', walkToClinic: 'i-pin', accessible: 'i-check', laundry: 'i-check', seaView: 'i-globe'
+  dietMenu: 'i-check', walkToClinic: 'i-pin', accessible: 'i-check', laundry: 'i-check', seaView: 'i-globe', adultsOnly: 'i-users'
 };
+
+/** Placeholder rates are flagged until the hotel's contracted rates are in. */
+const rateTag = (h) => (h.demo ? '<em class="demo-tag">DEMO</em>' : h.ratesConfirmed === false ? `<em class="demo-tag">${t('hotel.rateTbc')}</em>` : '');
 
 /** Generated vector "postcard" for each hotel — calm Antalya coast, no stock photos. */
 function scene(h) {
@@ -38,17 +41,18 @@ function scene(h) {
   </svg>`;
 }
 
-function stars(n) { return `<span class="stars" aria-label="${n}★">${icon('i-star', 13).repeat(n)}</span>`; }
+function stars(n) { return n ? `<span class="stars" aria-label="${n}★">${icon('i-star', 13).repeat(n)}</span>` : ''; }
 
 function roomRow(h, room, sel, n, rooms) {
   const total = room.pricePerNight * Math.max(1, n) * rooms;
-  return `<li class="room ${sel ? 'is-on' : ''}" data-room="${room.id}">
+  return `<li class="room ${sel ? 'is-on' : ''} ${room.photo ? 'has-photo' : ''}" data-room="${room.id}">
+    ${room.photo ? `<img class="room__photo" src="${esc(room.photo)}" alt="${esc(L(room.name))}" loading="lazy" decoding="async">` : ''}
     <div class="room__main">
       <p class="room__name">${L(room.name)}</p>
-      <p class="room__meta">${room.size} m² · ${L(room.beds)}</p>
+      ${room.size || room.beds ? `<p class="room__meta">${[room.size ? `${room.size} m²` : '', L(room.beds)].filter(Boolean).join(' · ')}</p>` : ''}
     </div>
     <div class="room__price">
-      <p><b>${formatMoney(room.pricePerNight)}</b> <small>${t('hotel.perNight')}</small></p>
+      <p><b>${formatMoney(room.pricePerNight)}</b> <small>${t('hotel.perNight')}</small> ${rateTag(h)}</p>
       <p class="room__total">${t('hotel.stayFor', { n, r: rooms })} · ${formatMoney(total)}</p>
     </div>
     <button type="button" class="btn btn--sm ${sel ? 'btn--ink' : 'btn--ghost'}" data-pick-room="${room.id}" data-no-select>
@@ -59,15 +63,15 @@ function roomRow(h, room, sel, n, rooms) {
 
 function card(h, s) {
   const sel = h.id === s.hotel;
-  const n = nights(s);
+  const n = hotelNights(s);
   const rooms = roomsNeeded(s);
   return `
   <div class="swiper-slide hslide" data-id="${h.id}">
     <article class="pcard hcard ${sel ? 'is-selected' : ''}" aria-label="${esc(h.name)}">
       <div class="hcard__art">
-        ${scene(h)}
-        <em class="demo-tag hcard__demo">DEMO</em>
-        <span class="hcard__dist">${icon('i-car', 14)}${t('hotel.minutes', { n: h.minutesToClinic })}</span>
+        ${h.photos?.length ? `<img class="hcard__photo" src="${esc(h.photos[0])}" alt="${esc(h.name)}" loading="lazy" decoding="async">` : scene(h)}
+        ${h.demo ? '<em class="demo-tag hcard__demo">DEMO</em>' : ''}
+        ${h.minutesToClinic ? `<span class="hcard__dist">${icon('i-car', 14)}${t('hotel.minutes', { n: h.minutesToClinic })}</span>` : ''}
         <span class="pcard__check">${icon('i-check', 16)}</span>
       </div>
       <div class="pcard__body">
@@ -79,7 +83,7 @@ function card(h, s) {
         </ul>
         ${h.warnings.map((w) => `<p class="hcard__warn">${icon('i-warn', 14)}<span>${t('features.' + w)}</span></p>`).join('')}
         <div class="pcard__foot">
-          <p class="hcard__from"><small>${t('common.from')}</small> <b>${formatMoney(Math.min(...h.rooms.map((r) => r.pricePerNight)))}</b> <small>${t('hotel.perNight')}</small></p>
+          <p class="hcard__from"><small>${t('common.from')}</small> <b>${formatMoney(Math.min(...h.rooms.map((r) => r.pricePerNight)))}</b> <small>${t('hotel.perNight')}</small> ${rateTag(h)}</p>
           <button type="button" class="btn btn--sm ${sel ? 'btn--ink' : 'btn--gold'}" data-select>${t('hotel.chooseRoom')}</button>
         </div>
       </div>
@@ -98,6 +102,8 @@ function card(h, s) {
 export function render(ctx) {
   const s = store.get();
   const n = nights(s);
+  const hn = hotelNights(s);
+  const hosp = hospitalNights(s)[1];
   const initial = Math.max(0, db.hotels.findIndex((h) => h.id === s.hotel));
 
   const el = stepShell({
@@ -110,6 +116,7 @@ export function render(ctx) {
         <span>${formatDate(s.dateIn, { day: 'numeric', month: 'short' })} – ${formatDate(s.dateOut, { day: 'numeric', month: 'short', year: 'numeric' })}</span>
         <span>· ${t('summary.patientsShort', { n: s.travellers.patients })}${s.travellers.companions ? ' + ' + t('summary.companionsShort', { n: s.travellers.companions }) : ''}</span>
       </div>
+      ${hosp && hn < n ? `<p class="stay-note">${icon('i-clinic', 16)}<span>${t('hotel.hospitalNote', { h: n - hn, o: hn })}</span></p>` : ''}
       ${carouselMarkup(db.hotels.map((h) => card(h, s)).join(''), 'carousel--hotel')}
       <label class="card-surface toggle-row transfer">
         <span class="transfer__icon">${icon('i-car', 26)}</span>

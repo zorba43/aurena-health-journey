@@ -63,7 +63,9 @@
     "hint": "Devam etmek için bir tedavi seçin",
     "subHint": "Devam etmek için bir işlem seçin",
     "twoVisits": "Genellikle iki ziyarette planlanır",
-    "demoPrice": "Demo fiyat"
+    "demoPrice": "Demo fiyat",
+    "stayBreakdown": "Hastanede {hospital} gece + otelde {o} gece",
+    "perTooth": "/ diş"
   },
   "doctor": {
     "title": "<em>Uzmanlarla</em> tanışın",
@@ -83,7 +85,9 @@
     "demoBanner": "Tüm uzman profilleri demo yer tutucudur — gerçek profiller klinik tarafından eklenecektir.",
     "hint": "Devam etmek için bir uzman seçin",
     "noPreference": "Tercihim yok — koordinatör eşleştirsin",
-    "noPreferenceName": "Koordinatör eşleştirmesi"
+    "noPreferenceName": "Koordinatör eşleştirmesi",
+    "affiliation": "Çalıştığı yer",
+    "teamTag": "Koordinatörünüz eşleştirir"
   },
   "dates": {
     "title": "Ne zaman <em>seyahat</em> etmek istersiniz?",
@@ -131,7 +135,9 @@
     "hint": "Devam etmek için bir otel ve oda seçin",
     "nightsBadge": "Konaklamanız: {n} gece",
     "warning": "Not",
-    "demo": "Demo otel"
+    "demo": "Demo otel",
+    "rateTbc": "Fiyat teyit edilecek",
+    "hospitalNote": "Hastanedeki {h} gece tedavinize dahildir — otel {o} gece için ayrılır."
   },
   "features": {
     "quietRoom": "Sessiz odalar",
@@ -147,7 +153,8 @@
     "poolRestriction": "Havuz ve deniz: ameliyat sonrası cerrahınızın onayını bekleyin",
     "noSpa": "Hamam ve sauna erken iyileşme döneminde uygun değildir",
     "noElevator": "Tarihi bina: yalnızca merdiven, asansör yok",
-    "distance": "Kliniğe yol daha uzun — VIP transfer önerilir"
+    "distance": "Kliniğe yol daha uzun — VIP transfer önerilir",
+    "adultsOnly": "Yalnızca yetişkinler ve 12 yaş üstü"
   },
   "summary": {
     "title": "<em>Tedavi pasaportunuz</em>",
@@ -235,7 +242,7 @@
     "cookieSettings": "Çerez ayarları",
     "licence": "Ruhsat",
     "disclaimer": "Bu site tıbbi tavsiye vermez. Tüm bilgiler genel niteliktedir ve bir hekimin bireysel muayenesinin yerini tutmaz. Sonuçlar kişiden kişiye değişir.",
-    "demoNote": "Gösterilen doktorlar, oteller, fiyatlar ve güven verileri demo yer tutucudur."
+    "demoNote": "Tedavi fiyatları başlangıç fiyatlarıdır — kesin teklif konsültasyondan sonra verilir. Otel fiyatları ve güven verileri henüz teyit edilmemiştir."
   },
   "legal": {
     "placeholderNote": "Yer tutucu metin — hukuk danışmanınca onaylanmış nihai metinle değiştirilecektir.",

@@ -1,405 +1,269 @@
 {
-  "_note": "DEMO content. Durations, stays and prices are illustrative placeholders and must be confirmed by the clinic. Set showPrice=false to hide the starting price of a category.",
-  "demo": true,
+  "_note": "Prices ('from') and hospital / hotel nights follow the partner clinic's price list (doktor.pptx, Dec 2026). Procedure durations are indicative. Set showPrice=false to hide the starting price of a category. hospitalNights: [min, max]; recommendedStayNights = max hospital nights + hotelNights.",
+  "demo": false,
   "treatments": [
     {
       "id": "dental",
       "icon": "t-dental",
       "tint": "#e6eee9",
-      "name": {
-        "en": "Dental Aesthetics",
-        "de": "Zahnästhetik",
-        "tr": "Diş Estetiği",
-        "ru": "Эстетическая стоматология"
-      },
-      "short": {
-        "en": "Dental",
-        "de": "Zähne",
-        "tr": "Diş",
-        "ru": "Зубы"
-      },
+      "name": { "en": "Dental Aesthetics", "de": "Zahnästhetik", "tr": "Diş Estetiği", "ru": "Эстетическая стоматология" },
+      "short": { "en": "Dental", "de": "Zähne", "tr": "Diş", "ru": "Зубы" },
       "desc": {
-        "en": "Implants, smile design and crowns, planned with digital scans and a clear two-stage schedule where needed.",
-        "de": "Implantate, Smile Design und Kronen – geplant mit digitalen Scans und, wo nötig, einem klaren Zwei-Phasen-Ablauf.",
-        "tr": "İmplant, gülüş tasarımı ve kaplamalar; dijital tarama ile ve gerektiğinde iki aşamalı net bir planla.",
-        "ru": "Импланты, дизайн улыбки и коронки — с цифровым сканированием и, при необходимости, чётким двухэтапным планом."
+        "en": "Implants, E.max crowns and veneers or a full Hollywood smile. Implants are planned in two short visits.",
+        "de": "Implantate, E.max-Kronen und Veneers oder ein komplettes Hollywood Smile. Implantate werden in zwei kurzen Aufenthalten geplant.",
+        "tr": "İmplant, E.max kron ve lamina ya da komple Hollywood gülüşü. İmplant tedavisi iki kısa ziyarette planlanır.",
+        "ru": "Импланты, коронки и виниры E.max или голливудская улыбка. Имплантация проходит в два коротких визита."
       },
-      "duration": {
-        "en": "2–3 h per session",
-        "de": "2–3 Std. pro Sitzung",
-        "tr": "Seans başı 2–3 saat",
-        "ru": "2–3 ч за сеанс"
-      },
-      "recommendedStayNights": 7,
-      "operationDay": 2,
+      "duration": { "en": "2–3 h per session", "de": "2–3 Std. pro Sitzung", "tr": "Seans başı 2–3 saat", "ru": "2–3 ч за сеанс" },
+      "hospitalNights": [0, 0],
+      "hotelNights": 4,
+      "recommendedStayNights": 4,
+      "operationDay": 1,
       "twoVisits": true,
       "secondVisitAfterMonths": 3,
+      "visitNote": {
+        "en": "Implants: 1st visit 3–4 days, 2nd visit 3–4 days after 3–4 months",
+        "de": "Implantate: 1. Aufenthalt 3–4 Tage, 2. Aufenthalt 3–4 Tage nach 3–4 Monaten",
+        "tr": "İmplant: 1. ziyaret 3–4 gün, 3–4 ay sonra 2. ziyaret 3–4 gün",
+        "ru": "Импланты: 1-й визит 3–4 дня, 2-й визит 3–4 дня через 3–4 месяца"
+      },
       "showPrice": true,
-      "priceFrom": 1500,
+      "priceFrom": 350,
       "subs": [
-        {
-          "id": "implant",
-          "name": {
-            "en": "Dental implants",
-            "de": "Zahnimplantate",
-            "tr": "İmplant",
-            "ru": "Зубные импланты"
-          },
-          "priceFrom": 1500,
-          "twoVisits": true
-        },
-        {
-          "id": "hollywood",
-          "name": {
-            "en": "Hollywood smile",
-            "de": "Hollywood Smile",
-            "tr": "Hollywood gülüşü",
-            "ru": "Голливудская улыбка"
-          },
-          "priceFrom": 2900,
-          "twoVisits": false
-        },
-        {
-          "id": "crowns",
-          "name": {
-            "en": "Crowns & veneers",
-            "de": "Kronen & Veneers",
-            "tr": "Kaplama & lamina",
-            "ru": "Коронки и виниры"
-          },
-          "priceFrom": 1200,
-          "twoVisits": false
-        }
+        { "id": "implant", "name": { "en": "Dental implant", "de": "Zahnimplantat", "tr": "İmplant", "ru": "Зубной имплант" }, "priceFrom": 450, "unit": "tooth", "twoVisits": true },
+        { "id": "crowns", "name": { "en": "E.max crowns & veneers", "de": "E.max-Kronen & Veneers", "tr": "E.max kron & lamina", "ru": "Коронки и виниры E.max" }, "priceFrom": 350, "unit": "tooth", "twoVisits": false },
+        { "id": "hollywood", "name": { "en": "Hollywood smile", "de": "Hollywood Smile", "tr": "Hollywood gülüşü", "ru": "Голливудская улыбка" }, "priceFrom": 3600, "twoVisits": false }
       ]
     },
     {
       "id": "hair",
       "icon": "t-hair",
       "tint": "#efe5d6",
-      "name": {
-        "en": "Hair Transplant",
-        "de": "Haartransplantation",
-        "tr": "Saç Ekimi",
-        "ru": "Пересадка волос"
-      },
-      "short": {
-        "en": "Hair",
-        "de": "Haare",
-        "tr": "Saç",
-        "ru": "Волосы"
-      },
+      "name": { "en": "Hair Transplant", "de": "Haartransplantation", "tr": "Saç Ekimi", "ru": "Пересадка волос" },
+      "short": { "en": "Hair", "de": "Haare", "tr": "Saç", "ru": "Волосы" },
       "desc": {
-        "en": "FUE or DHI techniques under local anaesthesia, with a hairline planned together with your specialist.",
-        "de": "FUE- oder DHI-Technik unter örtlicher Betäubung, mit einer gemeinsam geplanten Haarlinie.",
-        "tr": "Lokal anestezi altında FUE veya DHI tekniği; saç çizgisi uzmanınızla birlikte planlanır.",
-        "ru": "Методики FUE или DHI под местной анестезией; линию роста волос вы планируете вместе со специалистом."
+        "en": "DHI Pen technique under local anaesthesia for scalp or beard, with a hairline planned together with your specialist.",
+        "de": "DHI-Pen-Technik unter örtlicher Betäubung für Kopfhaar oder Bart, mit gemeinsam geplanter Haarlinie.",
+        "tr": "Lokal anestezi altında saç veya sakal için DHI Pen tekniği; saç çizgisi uzmanınızla birlikte planlanır.",
+        "ru": "Методика DHI Pen под местной анестезией для волос или бороды; линию роста вы планируете вместе со специалистом."
       },
-      "duration": {
-        "en": "6–8 h",
-        "de": "6–8 Std.",
-        "tr": "6–8 saat",
-        "ru": "6–8 ч"
-      },
+      "duration": { "en": "6–8 h", "de": "6–8 Std.", "tr": "6–8 saat", "ru": "6–8 ч" },
+      "hospitalNights": [0, 0],
+      "hotelNights": 3,
       "recommendedStayNights": 3,
       "operationDay": 1,
       "twoVisits": false,
+      "perk": { "en": "2 PRP sessions included as a gift", "de": "2 PRP-Behandlungen als Geschenk inklusive", "tr": "2 seans PRP hediye", "ru": "2 процедуры PRP в подарок" },
       "showPrice": true,
       "priceFrom": 1900,
       "subs": [
-        {
-          "id": "fue",
-          "name": {
-            "en": "FUE",
-            "de": "FUE",
-            "tr": "FUE",
-            "ru": "FUE"
-          },
-          "priceFrom": 1900
-        },
-        {
-          "id": "dhi",
-          "name": {
-            "en": "DHI",
-            "de": "DHI",
-            "tr": "DHI",
-            "ru": "DHI"
-          },
-          "priceFrom": 2400
-        },
-        {
-          "id": "beard",
-          "name": {
-            "en": "Beard & eyebrow",
-            "de": "Bart & Augenbrauen",
-            "tr": "Sakal & kaş",
-            "ru": "Борода и брови"
-          },
-          "priceFrom": 1500
-        }
-      ]
-    },
-    {
-      "id": "breast",
-      "icon": "t-breast",
-      "tint": "#f2e3df",
-      "name": {
-        "en": "Breast Aesthetics",
-        "de": "Brustästhetik",
-        "tr": "Göğüs Estetiği",
-        "ru": "Эстетика груди"
-      },
-      "short": {
-        "en": "Breast",
-        "de": "Brust",
-        "tr": "Göğüs",
-        "ru": "Грудь"
-      },
-      "desc": {
-        "en": "Augmentation, lift or reduction under general anaesthesia, with a structured recovery and follow-up plan.",
-        "de": "Vergrößerung, Straffung oder Verkleinerung in Vollnarkose, mit strukturierter Erholungs- und Nachsorgeplanung.",
-        "tr": "Genel anestezi altında büyütme, dikleştirme veya küçültme; yapılandırılmış iyileşme ve kontrol planıyla.",
-        "ru": "Увеличение, подтяжка или уменьшение под общим наркозом, со структурированным планом восстановления и контроля."
-      },
-      "duration": {
-        "en": "1.5–3 h",
-        "de": "1,5–3 Std.",
-        "tr": "1,5–3 saat",
-        "ru": "1,5–3 ч"
-      },
-      "recommendedStayNights": 7,
-      "operationDay": 2,
-      "twoVisits": false,
-      "showPrice": false,
-      "priceFrom": 3500,
-      "subs": [
-        {
-          "id": "augmentation",
-          "name": {
-            "en": "Augmentation",
-            "de": "Vergrößerung",
-            "tr": "Büyütme",
-            "ru": "Увеличение"
-          },
-          "priceFrom": 3500
-        },
-        {
-          "id": "lift",
-          "name": {
-            "en": "Lift",
-            "de": "Straffung",
-            "tr": "Dikleştirme",
-            "ru": "Подтяжка"
-          },
-          "priceFrom": 3800
-        },
-        {
-          "id": "reduction",
-          "name": {
-            "en": "Reduction",
-            "de": "Verkleinerung",
-            "tr": "Küçültme",
-            "ru": "Уменьшение"
-          },
-          "priceFrom": 3600
-        }
+        { "id": "dhi", "name": { "en": "DHI Pen hair transplant", "de": "DHI-Pen-Haartransplantation", "tr": "DHI Pen saç ekimi", "ru": "Пересадка волос DHI Pen" }, "priceFrom": 2100 },
+        { "id": "beard", "name": { "en": "Beard transplant", "de": "Barttransplantation", "tr": "Sakal ekimi", "ru": "Пересадка бороды" }, "priceFrom": 1900 }
       ]
     },
     {
       "id": "rhinoplasty",
       "icon": "t-rhino",
       "tint": "#ece6dc",
-      "name": {
-        "en": "Rhinoplasty",
-        "de": "Nasenkorrektur",
-        "tr": "Burun Estetiği",
-        "ru": "Ринопластика"
-      },
-      "short": {
-        "en": "Nose",
-        "de": "Nase",
-        "tr": "Burun",
-        "ru": "Нос"
-      },
+      "name": { "en": "Rhinoplasty", "de": "Nasenkorrektur", "tr": "Burun Estetiği", "ru": "Ринопластика" },
+      "short": { "en": "Nose", "de": "Nase", "tr": "Burun", "ru": "Нос" },
       "desc": {
         "en": "Aesthetic and functional nose surgery, with splint removal and check-up included in your stay.",
         "de": "Ästhetische und funktionelle Nasenchirurgie – Schienenentfernung und Kontrolle während Ihres Aufenthalts.",
         "tr": "Estetik ve fonksiyonel burun cerrahisi; atel çıkarma ve kontrol konaklamanız içinde planlanır.",
         "ru": "Эстетическая и функциональная операция на носу; снятие шины и контроль — в рамках вашего пребывания."
       },
-      "duration": {
-        "en": "2–3 h",
-        "de": "2–3 Std.",
-        "tr": "2–3 saat",
-        "ru": "2–3 ч"
-      },
-      "recommendedStayNights": 8,
+      "duration": { "en": "2–3 h", "de": "2–3 Std.", "tr": "2–3 saat", "ru": "2–3 ч" },
+      "hospitalNights": [1, 2],
+      "hotelNights": 5,
+      "recommendedStayNights": 7,
       "operationDay": 2,
       "twoVisits": false,
       "showPrice": true,
-      "priceFrom": 2800,
+      "priceFrom": 3700,
       "subs": [
-        {
-          "id": "rhino",
-          "name": {
-            "en": "Rhinoplasty",
-            "de": "Rhinoplastik",
-            "tr": "Rinoplasti",
-            "ru": "Ринопластика"
-          },
-          "priceFrom": 2800
-        },
-        {
-          "id": "septo",
-          "name": {
-            "en": "Septorhinoplasty",
-            "de": "Septorhinoplastik",
-            "tr": "Septorinoplasti",
-            "ru": "Септоринопластика"
-          },
-          "priceFrom": 3200
-        },
-        {
-          "id": "revision",
-          "name": {
-            "en": "Revision",
-            "de": "Revision",
-            "tr": "Revizyon",
-            "ru": "Ревизионная операция"
-          },
-          "priceFrom": 3900
-        }
+        { "id": "rhino", "name": { "en": "Rhinoplasty", "de": "Rhinoplastik", "tr": "Rinoplasti", "ru": "Ринопластика" }, "priceFrom": 3700 },
+        { "id": "septo", "name": { "en": "Septoplasty", "de": "Septumplastik", "tr": "Septoplasti", "ru": "Септопластика" }, "priceFrom": 3700 },
+        { "id": "revision", "name": { "en": "Revision rhinoplasty", "de": "Revisionsrhinoplastik", "tr": "Revizyon rinoplasti", "ru": "Ревизионная ринопластика" }, "priceFrom": 6000 }
       ]
     },
     {
-      "id": "eye",
-      "icon": "t-eye",
+      "id": "blepharoplasty",
+      "icon": "t-eyelid",
       "tint": "#e4ebee",
-      "name": {
-        "en": "Laser Eye Care",
-        "de": "Augenlaser",
-        "tr": "Göz Lazer",
-        "ru": "Лазерная коррекция зрения"
-      },
-      "short": {
-        "en": "Eyes",
-        "de": "Augen",
-        "tr": "Göz",
-        "ru": "Глаза"
-      },
+      "name": { "en": "Eyelid Surgery", "de": "Lidstraffung", "tr": "Göz Kapağı Estetiği", "ru": "Блефаропластика" },
+      "short": { "en": "Eyelids", "de": "Lider", "tr": "Göz kapağı", "ru": "Веки" },
       "desc": {
-        "en": "Laser vision correction or lens procedures after a detailed eye examination on the first day.",
-        "de": "Laser-Sehkorrektur oder Linsenverfahren nach einer ausführlichen Augenuntersuchung am ersten Tag.",
-        "tr": "İlk gün yapılan detaylı göz muayenesinin ardından lazer ile görme düzeltme veya mercek işlemleri.",
-        "ru": "Лазерная коррекция зрения или замена хрусталика после подробного обследования в первый день."
+        "en": "Upper, lower or full (circular) blepharoplasty for a rested, natural look around the eyes.",
+        "de": "Ober-, Unter- oder zirkuläre Lidstraffung für einen erholten, natürlichen Blick.",
+        "tr": "Üst, alt veya dairesel blefaroplasti ile göz çevresinde dinlenmiş, doğal bir görünüm.",
+        "ru": "Блефаропластика верхнего, нижнего века или круговая — для отдохнувшего, естественного взгляда."
       },
-      "duration": {
-        "en": "15–30 min",
-        "de": "15–30 Min.",
-        "tr": "15–30 dk",
-        "ru": "15–30 мин"
-      },
-      "recommendedStayNights": 4,
+      "duration": { "en": "1–3 h", "de": "1–3 Std.", "tr": "1–3 saat", "ru": "1–3 ч" },
+      "hospitalNights": [0, 0],
+      "hotelNights": 5,
+      "recommendedStayNights": 5,
       "operationDay": 1,
       "twoVisits": false,
       "showPrice": true,
-      "priceFrom": 1100,
+      "priceFrom": 1600,
       "subs": [
-        {
-          "id": "lasik",
-          "name": {
-            "en": "LASIK / Femto-LASIK",
-            "de": "LASIK / Femto-LASIK",
-            "tr": "LASIK / Femto-LASIK",
-            "ru": "LASIK / Фемто-LASIK"
-          },
-          "priceFrom": 1100
-        },
-        {
-          "id": "prk",
-          "name": {
-            "en": "PRK / No-touch",
-            "de": "PRK / No-Touch",
-            "tr": "PRK / No-touch",
-            "ru": "PRK / No-touch"
-          },
-          "priceFrom": 900
-        },
-        {
-          "id": "lens",
-          "name": {
-            "en": "Lens replacement",
-            "de": "Linsentausch",
-            "tr": "Mercek değişimi",
-            "ru": "Замена хрусталика"
-          },
-          "priceFrom": 2200
-        }
+        { "id": "upper", "name": { "en": "Upper eyelids", "de": "Oberlider", "tr": "Üst göz kapağı", "ru": "Верхние веки" }, "priceFrom": 1600 },
+        { "id": "lower", "name": { "en": "Lower eyelids", "de": "Unterlider", "tr": "Alt göz kapağı", "ru": "Нижние веки" }, "priceFrom": 1900 },
+        { "id": "circular", "name": { "en": "Upper & lower (circular)", "de": "Ober- & Unterlider (zirkulär)", "tr": "Üst & alt (dairesel)", "ru": "Круговая блефаропластика" }, "priceFrom": 3000 }
+      ]
+    },
+    {
+      "id": "facelift",
+      "icon": "t-face",
+      "tint": "#f0e7de",
+      "name": { "en": "Facelift", "de": "Facelift", "tr": "Yüz Germe", "ru": "Подтяжка лица" },
+      "short": { "en": "Face", "de": "Gesicht", "tr": "Yüz", "ru": "Лицо" },
+      "desc": {
+        "en": "Endoscopic lift of one facial third or a deep plane facelift, planned around your anatomy and proportions.",
+        "de": "Endoskopisches Lifting eines Gesichtsdrittels oder Deep-Plane-Facelift, abgestimmt auf Anatomie und Proportionen.",
+        "tr": "Yüzün bir bölümünde endoskopik germe veya deep plane yüz germe; anatominize ve oranlarınıza göre planlanır.",
+        "ru": "Эндоскопическая подтяжка одной трети лица или Deep Plane — с учётом анатомии и пропорций."
+      },
+      "duration": { "en": "2–5 h", "de": "2–5 Std.", "tr": "2–5 saat", "ru": "2–5 ч" },
+      "hospitalNights": [1, 1],
+      "hotelNights": 4,
+      "recommendedStayNights": 5,
+      "operationDay": 1,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 3500,
+      "subs": [
+        { "id": "endoscopic", "name": { "en": "Endoscopic lift (one third of the face)", "de": "Endoskopisches Lifting (ein Gesichtsdrittel)", "tr": "Endoskopik germe (yüzün üçte biri)", "ru": "Эндоскопическая подтяжка одной трети лица" }, "priceFrom": 3500 },
+        { "id": "deepplane", "name": { "en": "Deep plane facelift", "de": "Deep-Plane-Facelift", "tr": "Deep plane yüz germe", "ru": "Deep Plane" }, "priceFrom": 7500 }
+      ]
+    },
+    {
+      "id": "breast",
+      "icon": "t-breast",
+      "tint": "#f2e3df",
+      "name": { "en": "Breast Aesthetics", "de": "Brustästhetik", "tr": "Göğüs Estetiği", "ru": "Эстетика груди" },
+      "short": { "en": "Breast", "de": "Brust", "tr": "Göğüs", "ru": "Грудь" },
+      "desc": {
+        "en": "Augmentation with implants, lift or reduction under general anaesthesia, with a structured recovery plan.",
+        "de": "Vergrößerung mit Implantaten, Straffung oder Verkleinerung in Vollnarkose, mit strukturierter Erholungsplanung.",
+        "tr": "Genel anestezi altında implantla büyütme, dikleştirme veya küçültme; yapılandırılmış iyileşme planıyla.",
+        "ru": "Увеличение с имплантами, подтяжка или уменьшение под общим наркозом, со структурированным планом восстановления."
+      },
+      "duration": { "en": "1.5–3 h", "de": "1,5–3 Std.", "tr": "1,5–3 saat", "ru": "1,5–3 ч" },
+      "hospitalNights": [2, 2],
+      "hotelNights": 5,
+      "recommendedStayNights": 7,
+      "operationDay": 2,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 4000,
+      "subs": [
+        { "id": "augmentation", "name": { "en": "Augmentation with implants", "de": "Vergrößerung mit Implantaten", "tr": "İmplantla büyütme", "ru": "Увеличение с имплантами" }, "priceFrom": 4000 },
+        { "id": "lift", "name": { "en": "Breast lift", "de": "Bruststraffung", "tr": "Göğüs dikleştirme", "ru": "Подтяжка груди" }, "priceFrom": 4500 },
+        { "id": "reduction", "name": { "en": "Breast reduction", "de": "Brustverkleinerung", "tr": "Göğüs küçültme", "ru": "Уменьшение груди" }, "priceFrom": 4000 }
+      ]
+    },
+    {
+      "id": "abdominoplasty",
+      "icon": "t-abdomen",
+      "tint": "#ede4d8",
+      "name": { "en": "Tummy Tuck", "de": "Bauchdeckenstraffung", "tr": "Karın Germe", "ru": "Абдоминопластика" },
+      "short": { "en": "Tummy", "de": "Bauch", "tr": "Karın", "ru": "Живот" },
+      "desc": {
+        "en": "Abdominoplasty alone or combined with liposculpture for a firmer, re-contoured abdomen.",
+        "de": "Bauchdeckenstraffung allein oder kombiniert mit Liposculpturing für eine straffere Körpermitte.",
+        "tr": "Tek başına veya liposculpture ile birlikte karın germe; daha sıkı ve yeniden şekillenmiş bir karın bölgesi.",
+        "ru": "Абдоминопластика отдельно или вместе с липоскульптурированием — для подтянутого контура живота."
+      },
+      "duration": { "en": "2–4 h", "de": "2–4 Std.", "tr": "2–4 saat", "ru": "2–4 ч" },
+      "hospitalNights": [3, 3],
+      "hotelNights": 4,
+      "recommendedStayNights": 7,
+      "operationDay": 2,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 4500,
+      "subs": [
+        { "id": "abdo", "name": { "en": "Abdominoplasty", "de": "Abdominoplastik", "tr": "Abdominoplasti", "ru": "Абдоминопластика" }, "priceFrom": 4500 },
+        { "id": "lipoabdo", "name": { "en": "Abdominoplasty + liposculpture", "de": "Abdominoplastik + Liposculpturing", "tr": "Abdominoplasti + liposculpture", "ru": "Абдоминопластика + липоскульптурирование" }, "priceFrom": 6500 }
+      ]
+    },
+    {
+      "id": "liposuction",
+      "icon": "t-lipo",
+      "tint": "#e8e9e0",
+      "name": { "en": "Liposuction & BBL", "de": "Fettabsaugung & BBL", "tr": "Liposuction & BBL", "ru": "Липосакция и BBL" },
+      "short": { "en": "Lipo", "de": "Lipo", "tr": "Lipo", "ru": "Липо" },
+      "desc": {
+        "en": "Body contouring for one or several zones, or a Brazilian butt lift with your own fat.",
+        "de": "Körperkonturierung an einer oder mehreren Zonen oder Brazilian Butt Lift mit Eigenfett.",
+        "tr": "Bir veya birden fazla bölgede vücut şekillendirme ya da kendi yağınızla Brezilya popo kaldırma.",
+        "ru": "Коррекция контуров одной или нескольких зон либо BBL с собственным жиром."
+      },
+      "duration": { "en": "2–4 h", "de": "2–4 Std.", "tr": "2–4 saat", "ru": "2–4 ч" },
+      "hospitalNights": [2, 2],
+      "hotelNights": 1,
+      "recommendedStayNights": 3,
+      "operationDay": 1,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 2000,
+      "subs": [
+        { "id": "zone1", "name": { "en": "Liposuction — 1 zone", "de": "Fettabsaugung — 1 Zone", "tr": "Liposuction — 1 bölge", "ru": "Липосакция — 1 зона" }, "priceFrom": 2000 },
+        { "id": "zone23", "name": { "en": "Liposuction — 2–3 zones", "de": "Fettabsaugung — 2–3 Zonen", "tr": "Liposuction — 2–3 bölge", "ru": "Липосакция — 2–3 зоны" }, "priceFrom": 3000 },
+        { "id": "bbl", "name": { "en": "BBL (with fat injection)", "de": "BBL (mit Eigenfett)", "tr": "BBL (yağ enjeksiyonlu)", "ru": "BBL (с липофилингом)" }, "priceFrom": 4800 }
       ]
     },
     {
       "id": "bariatric",
       "icon": "t-bariatric",
       "tint": "#e9e7dc",
-      "name": {
-        "en": "Obesity Surgery",
-        "de": "Adipositaschirurgie",
-        "tr": "Obezite Cerrahisi",
-        "ru": "Хирургия ожирения"
-      },
-      "short": {
-        "en": "Bariatric",
-        "de": "Adipositas",
-        "tr": "Obezite",
-        "ru": "Бариатрия"
-      },
+      "name": { "en": "Obesity Surgery", "de": "Adipositaschirurgie", "tr": "Obezite Cerrahisi", "ru": "Хирургия ожирения" },
+      "short": { "en": "Bariatric", "de": "Adipositas", "tr": "Obezite", "ru": "Бариатрия" },
       "desc": {
-        "en": "Metabolic and bariatric procedures with pre-operative tests, dietitian support and a guided return home.",
-        "de": "Metabolische und bariatrische Eingriffe mit Voruntersuchungen, Ernährungsberatung und begleiteter Heimreise.",
-        "tr": "Ameliyat öncesi testler, diyetisyen desteği ve rehberli dönüş planıyla metabolik ve bariatrik işlemler.",
-        "ru": "Метаболические и бариатрические операции с предоперационными анализами, поддержкой диетолога и сопровождаемым возвращением домой."
+        "en": "Gastric sleeve, gastric bypass or an intragastric balloon, with pre-operative tests and dietitian support.",
+        "de": "Schlauchmagen, Magenbypass oder Magenballon – mit Voruntersuchungen und Ernährungsberatung.",
+        "tr": "Tüp mide, gastrik bypass veya mide balonu; ameliyat öncesi testler ve diyetisyen desteğiyle.",
+        "ru": "Рукавная резекция, шунтирование желудка или внутрижелудочный баллон — с анализами и поддержкой диетолога."
       },
-      "duration": {
-        "en": "1–3 h",
-        "de": "1–3 Std.",
-        "tr": "1–3 saat",
-        "ru": "1–3 ч"
-      },
+      "duration": { "en": "1–3 h", "de": "1–3 Std.", "tr": "1–3 saat", "ru": "1–3 ч" },
+      "hospitalNights": [3, 3],
+      "hotelNights": 3,
       "recommendedStayNights": 6,
-      "operationDay": 2,
+      "operationDay": 1,
       "twoVisits": false,
       "showPrice": true,
-      "priceFrom": 3900,
+      "priceFrom": 2500,
       "subs": [
-        {
-          "id": "sleeve",
-          "name": {
-            "en": "Gastric sleeve",
-            "de": "Schlauchmagen",
-            "tr": "Tüp mide",
-            "ru": "Рукавная резекция желудка"
-          },
-          "priceFrom": 3900
-        },
-        {
-          "id": "bypass",
-          "name": {
-            "en": "Gastric bypass",
-            "de": "Magenbypass",
-            "tr": "Gastrik bypass",
-            "ru": "Шунтирование желудка"
-          },
-          "priceFrom": 4600
-        },
-        {
-          "id": "balloon",
-          "name": {
-            "en": "Gastric balloon",
-            "de": "Magenballon",
-            "tr": "Mide balonu",
-            "ru": "Внутрижелудочный баллон"
-          },
-          "priceFrom": 2100
-        }
+        { "id": "sleeve", "name": { "en": "Gastric sleeve", "de": "Schlauchmagen", "tr": "Tüp mide", "ru": "Рукавная резекция желудка" }, "priceFrom": 3500 },
+        { "id": "bypass", "name": { "en": "Gastric bypass", "de": "Magenbypass", "tr": "Gastrik bypass", "ru": "Шунтирование желудка" }, "priceFrom": 4000 },
+        { "id": "balloon", "name": { "en": "Gastric balloon", "de": "Magenballon", "tr": "Mide balonu", "ru": "Внутрижелудочный баллон" }, "priceFrom": 2500 }
+      ]
+    },
+    {
+      "id": "gynecology",
+      "icon": "t-gyn",
+      "tint": "#f1e4e4",
+      "name": { "en": "Aesthetic Gynaecology", "de": "Ästhetische Gynäkologie", "tr": "Estetik Jinekoloji", "ru": "Эстетическая гинекология" },
+      "short": { "en": "Intimate", "de": "Intim", "tr": "Genital", "ru": "Интим" },
+      "desc": {
+        "en": "Vaginoplasty or labiaplasty, performed discreetly with a short hospital stay.",
+        "de": "Vaginoplastik oder Labioplastik – diskret, mit kurzem Klinikaufenthalt.",
+        "tr": "Vajinoplasti veya labioplasti; kısa hastane yatışıyla, gizlilik içinde.",
+        "ru": "Вагинопластика или лабиопластика — деликатно, с короткой госпитализацией."
+      },
+      "duration": { "en": "1–2 h", "de": "1–2 Std.", "tr": "1–2 saat", "ru": "1–2 ч" },
+      "hospitalNights": [1, 1],
+      "hotelNights": 2,
+      "recommendedStayNights": 3,
+      "operationDay": 1,
+      "twoVisits": false,
+      "showPrice": true,
+      "priceFrom": 2000,
+      "subs": [
+        { "id": "vaginoplasty", "name": { "en": "Vaginoplasty", "de": "Vaginoplastik", "tr": "Vajinoplasti", "ru": "Вагинопластика" }, "priceFrom": 2000 },
+        { "id": "labiaplasty", "name": { "en": "Labiaplasty", "de": "Labioplastik", "tr": "Labioplasti", "ru": "Лабиопластика" }, "priceFrom": 2500 }
       ]
     }
   ]

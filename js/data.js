@@ -12,6 +12,22 @@ export async function loadData() {
   db.hotels = h.hotels;
   db.activities = a.activities;
   db.activityNotes = a.notes;
+  pruneStale();
+}
+
+/** Drops saved selections that no longer exist (e.g. a returning visitor after the content was replaced). */
+function pruneStale() {
+  const s = store.get();
+  const patch = {};
+  const tr = getTreatment(s.treatment?.id);
+  if (s.treatment && (!tr || (s.treatment.sub && !getSub(tr, s.treatment.sub)))) patch.treatment = tr ? { id: tr.id, sub: null } : null;
+  const d = getDoctor(s.doctor);
+  if (s.doctor && (!d || !tr || !d.treatments.includes(tr.id))) patch.doctor = null;
+  const h = getHotel(s.hotel);
+  if (s.hotel && (!h || !getRoom(h, s.room))) { patch.hotel = null; patch.room = null; }
+  const acts = (s.activities || []).filter((id) => getActivity(id));
+  if (acts.length !== (s.activities || []).length) patch.activities = acts;
+  if (Object.keys(patch).length) store.set(patch);
 }
 
 export const getTreatment = (id) => db.treatments.find((x) => x.id === id);
@@ -23,6 +39,23 @@ export const doctorsFor = (treatmentId) => db.doctors.filter((d) => d.treatments
 
 export function nights(s = store.get()) {
   return s.dateIn && s.dateOut ? Math.max(0, diffDays(s.dateIn, s.dateOut)) : 0;
+}
+
+/** Hospital nights of the chosen treatment as [min, max] (included in the treatment price). */
+export function hospitalNights(s = store.get()) {
+  const h = getTreatment(s.treatment?.id)?.hospitalNights;
+  return Array.isArray(h) ? h : [h || 0, h || 0];
+}
+
+/**
+ * Nights the hotel room is needed. A patient travelling alone sleeps in hospital for the
+ * clinical nights (max of the range, as planned by the clinic); with companions the room is kept.
+ */
+export function hotelNights(s = store.get()) {
+  const n = nights(s);
+  if (!n) return 0;
+  if ((s.travellers?.companions || 0) > 0) return n;
+  return Math.max(1, n - hospitalNights(s)[1]);
 }
 
 /** Hotel rooms are priced per room per night; one room per two travellers. */
@@ -43,15 +76,15 @@ export function estimate(s = store.get()) {
   }
   const h = getHotel(s.hotel);
   const r = getRoom(h, s.room);
-  const n = nights(s);
+  const n = hotelNights(s);
   if (r && n) parts.push({ key: 'hotel', amount: r.pricePerNight * n * roomsNeeded(s), shown: true });
   if (s.transfer && t) parts.push({ key: 'transfer', amount: cfg.transferPrice, shown: true });
   const planned = scheduleActivities(s); // only activities that fit the current plan
   const acts = (s.activities || []).map(getActivity).filter((a) => a && planned[a.id]);
   if (acts.length) parts.push({ key: 'activities', amount: acts.reduce((a, x) => a + x.priceFrom, 0) * travellerCount(s), shown: true });
   if (!parts.length) return null;
-  const low = parts.reduce((a, p) => a + p.amount, 0);
-  return { low, high: Math.round((low * cfg.estimateSpread) / 50) * 50, parts, hidden: parts.some((p) => !p.shown) };
+  const total = parts.filter((p) => p.shown).reduce((a, p) => a + p.amount, 0);
+  return { total, parts, hidden: parts.some((p) => !p.shown) };
 }
 
 /** Treatment timeline milestones for the chosen dates: [{ key, date }]. */

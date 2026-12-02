@@ -1,7 +1,7 @@
 // Step 5 — "Treatment Passport" summary, estimated package, edit modals and request form.
 import { t, L, formatMoney, formatDate } from '../i18n.js';
 import { store } from '../store.js';
-import { db, getTreatment, getSub, getDoctor, doctorsFor, getHotel, getRoom, nights, estimate, timeline, isTwoVisit, getActivity, activityStatus, scheduleActivities } from '../data.js';
+import { db, getTreatment, getSub, getDoctor, doctorsFor, getHotel, getRoom, nights, hotelNights, estimate, timeline, isTwoVisit, getActivity, activityStatus, scheduleActivities } from '../data.js';
 import { stepShell } from '../components/stepShell.js';
 import { openModal } from '../components/modal.js';
 import { createCalendar } from '../components/calendar.js';
@@ -46,6 +46,12 @@ function activitiesField(s) {
   return field('activities', t('map.activities'), `<span class="pp__acts">${value}</span>`, sub);
 }
 
+/** "Room · ★★★★ · 12 min to clinic · area" — only the facts we actually have. */
+function hotelSub(h, r, withSize) {
+  return [r && L(r.name), h.stars ? '★'.repeat(h.stars) : '', h.minutesToClinic ? t('hotel.minutes', { n: h.minutesToClinic }) : h.area,
+    withSize && r?.size ? `${r.size} m²` : ''].filter(Boolean).join(' · ');
+}
+
 function passportHtml() {
   const s = store.get();
   const tr = getTreatment(s.treatment.id);
@@ -78,9 +84,9 @@ function passportHtml() {
 
       <div class="pp__grid">
         ${field('treatment', t('map.treatment'), `${L(tr.name)}`, sub ? L(sub.name) + (op ? ` · ${t('dates.tl.operation')} ${fmt(op.date, { day: 'numeric', month: 'short' })}` : '') : '')}
-        ${field('doctor', t('map.doctor'), `${esc(d.name)} <em class="demo-tag">DEMO</em>`, L(d.specialty))}
+        ${field('doctor', t('map.doctor'), `${esc(L(d.name))}${d.demo ? ' <em class="demo-tag">DEMO</em>' : ''}`, L(d.specialty))}
         ${field('dates', t('map.dates'), `${fmt(s.dateIn, { day: 'numeric', month: 'short' })} – ${fmt(s.dateOut)}`, `${t('common.nights', { n })} · ${people}${s.secondVisit && isTwoVisit() ? ' · ' + t('dates.secondVisit') : ''}`)}
-        ${field('hotel', t('map.hotel'), `${esc(h.name)} <em class="demo-tag">DEMO</em>`, `${L(r.name)} · ${'★'.repeat(h.stars)} · ${t('hotel.minutes', { n: h.minutesToClinic })}`)}
+        ${field('hotel', t('map.hotel'), `${esc(h.name)}${h.demo ? ' <em class="demo-tag">DEMO</em>' : ''}`, hotelSub(h, r))}
         ${field('transfer', t('hotel.transfer'), s.transfer ? t('common.yes') : t('common.no'), s.transfer ? t('hotel.transferDesc') : '', 'hotel')}
         ${activitiesField(s)}
       </div>
@@ -111,12 +117,9 @@ function passportHtml() {
 function estimateHtml() {
   const e = estimate();
   if (!e) return '';
-  const shownParts = e.parts.filter((p) => p.shown);
-  const low = shownParts.reduce((a, p) => a + p.amount, 0);
-  const high = Math.round((low * cfg.estimateSpread) / 50) * 50;
   return `
     <p class="side__h">${t('summary.estimate')} <em class="demo-tag">DEMO</em></p>
-    <p class="est__range"><span>${formatMoney(low)}</span><i>–</i><span>${formatMoney(high)}</span></p>
+    <p class="est__total">${formatMoney(e.total)}</p>
     <ul class="est__parts">
       ${e.parts.map((p) => `<li><span>${t('summary.part.' + p.key)}</span><b>${p.shown ? formatMoney(p.amount) : t('treatment.priceOnRequest')}</b></li>`).join('')}
     </ul>
@@ -219,8 +222,8 @@ function editDoctor(done) {
   const list = doctorsFor(s.treatment.id);
   openModal({
     title: t('summary.editDoctor'), wide: true,
-    html: `<p class="demo-banner">${icon('i-info', 16)}<span>${t('doctor.demoBanner')}</span></p>
-           ${optionList('doctor', list.map((d) => ({ id: d.id, title: esc(d.name), sub: L(d.specialty), aside: t('doctor.years', { n: d.years }) })), s.doctor)}`,
+    html: `${list.some((d) => d.demo) ? `<p class="demo-banner">${icon('i-info', 16)}<span>${t('doctor.demoBanner')}</span></p>` : ''}
+           ${optionList('doctor', list.map((d) => ({ id: d.id, title: esc(L(d.name)), sub: L(d.specialty), aside: d.years ? t('doctor.years', { n: d.years }) : '' })), s.doctor)}`,
     footer: `<button class="btn btn--ghost" data-close>${t('common.cancel')}</button><button class="btn btn--gold" data-save>${t('common.save')}</button>`,
     onMount(m) {
       bindOptStyles(m.panel);
@@ -275,10 +278,10 @@ function editDates(done) {
 
 function editHotel(done) {
   const s = store.get();
-  const n = nights(s);
+  const n = hotelNights(s);
   const items = db.hotels.flatMap((h) => h.rooms.map((r) => ({
     id: `${h.id}|${r.id}`, title: `${esc(h.name)} — ${L(r.name)}`,
-    sub: `${'★'.repeat(h.stars)} · ${t('hotel.minutes', { n: h.minutesToClinic })} · ${r.size} m²`,
+    sub: hotelSub(h, null, false) + (r.size ? ` · ${r.size} m²` : ''),
     aside: `${formatMoney(r.pricePerNight)} <small>${t('hotel.perNight')}</small><br><small>${t('common.nights', { n })}: ${formatMoney(r.pricePerNight * n)}</small>`
   })));
   openModal({
@@ -352,7 +355,7 @@ export function render(ctx) {
     const name = form.name?.value?.trim();
     const est = estimate();
     let msg = whatsappSummary() + `\n• ${t('summary.passportNo')}: ${store.get().ref}`;
-    if (est) msg += `\n• ${t('summary.estimate')}: ${$('.est__range', el)?.textContent.replace(/\s+/g, ' ').trim()}`;
+    if (est) msg += `\n• ${t('summary.estimate')}: ${$('.est__total', el)?.textContent.replace(/\s+/g, ' ').trim()}`;
     if (name) msg += `\n\n${name}`;
     a.href = waLink(msg);
   }

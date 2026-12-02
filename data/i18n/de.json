@@ -63,7 +63,9 @@
     "hint": "Wählen Sie eine Behandlung, um fortzufahren",
     "subHint": "Wählen Sie einen Eingriff, um fortzufahren",
     "twoVisits": "Meist in zwei Besuchen geplant",
-    "demoPrice": "Demo-Preis"
+    "demoPrice": "Demo-Preis",
+    "stayBreakdown": "{hospital} {h|Nacht|Nächte} in der Klinik + {o} {o|Nacht|Nächte} im Hotel",
+    "perTooth": "/ Zahn"
   },
   "doctor": {
     "title": "Lernen Sie die <em>Fachärzte</em> kennen",
@@ -83,7 +85,9 @@
     "demoBanner": "Alle Facharztprofile sind Demo-Platzhalter – echte Profile werden von der Klinik ergänzt.",
     "hint": "Wählen Sie einen Facharzt, um fortzufahren",
     "noPreference": "Keine Präferenz – die Koordination wählt aus",
-    "noPreferenceName": "Zuordnung durch Koordination"
+    "noPreferenceName": "Zuordnung durch Koordination",
+    "affiliation": "Tätigkeit",
+    "teamTag": "Zuteilung durch Ihren Koordinator"
   },
   "dates": {
     "title": "Wann möchten Sie <em>reisen</em>?",
@@ -131,7 +135,9 @@
     "hint": "Wählen Sie ein Hotel und ein Zimmer, um fortzufahren",
     "nightsBadge": "Ihr Aufenthalt: {n} {n|Nacht|Nächte}",
     "warning": "Hinweis",
-    "demo": "Demo-Hotel"
+    "demo": "Demo-Hotel",
+    "rateTbc": "Preis wird bestätigt",
+    "hospitalNote": "{h} {h|Nacht|Nächte} in der Klinik sind Teil der Behandlung – das Hotel wird für {o} {o|Nacht|Nächte} gebucht."
   },
   "features": {
     "quietRoom": "Ruhige Zimmer",
@@ -147,7 +153,8 @@
     "poolRestriction": "Pool & Meer: nach der OP erst nach Freigabe durch Ihren Chirurgen",
     "noSpa": "Hamam & Sauna in der frühen Erholungsphase nicht geeignet",
     "noElevator": "Historisches Gebäude: nur Treppen, kein Aufzug",
-    "distance": "Längere Fahrt zur Klinik – VIP-Transfer empfohlen"
+    "distance": "Längere Fahrt zur Klinik – VIP-Transfer empfohlen",
+    "adultsOnly": "Nur Erwachsene & ab 12 Jahren"
   },
   "summary": {
     "title": "Ihr <em>Behandlungspass</em>",
@@ -233,7 +240,7 @@
     "cookieSettings": "Cookie-Einstellungen",
     "licence": "Lizenz",
     "disclaimer": "Diese Website bietet keine medizinische Beratung. Alle Informationen sind allgemein und ersetzen keine individuelle ärztliche Untersuchung. Ergebnisse sind individuell verschieden.",
-    "demoNote": "Gezeigte Ärzte, Hotels, Preise und Vertrauensangaben sind Demo-Platzhalter."
+    "demoNote": "Behandlungspreise sind Ab-Preise – Ihr endgültiges Angebot folgt nach der Beratung. Hotelpreise und Vertrauensangaben werden noch bestätigt."
   },
   "legal": {
     "placeholderNote": "Platzhaltertext – wird durch den von der Rechtsberatung geprüften Endtext ersetzt.",
